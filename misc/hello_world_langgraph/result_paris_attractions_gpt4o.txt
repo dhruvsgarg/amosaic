@@ -1,0 +1,180 @@
+=== LangGraph Planner-Executor Workflow ===
+
+[GraphBuilder] Creating LangGraph...
+
+[GraphBuilder] Graph compiled successfully.
+[GraphBuilder] Static structure. For dynamic plans, planner output determines path.
+
+[Main] Starting graph execution...
+
+
+[Planner] Received input: Search for the top 3 tourist attractions in Paris and summarize each in two sentences.
+[Planner] Generated Plan:
+  Step 1: 1. Open a web browser and navigate to a reliable search engine, such as Google.
+  Step 2: 2. Enter the search query "top tourist attractions in Paris" and press Enter.
+  Step 3: 3. Review the first few search results and select a reputable source, such as a well-known travel website or a major publication.
+  Step 4: 4. Identify and list the top 3 tourist attractions in Paris mentioned in the chosen source.
+  Step 5: 5. Read the descriptions or details provided about each attraction in the source.
+  Step 6: 6. Summarize the main highlights of each attraction in two concise sentences.
+  Step 7: 7. Compile the summaries neatly for easy review.
+
+[Executor] Executing step 1: 1. Open a web browser and navigate to a reliable search engine, such as Google.
+[Executor] Output:
+I'm unable to physically open a web browser, but I can guide you through the process. Here’s how you can do it:
+
+1. Click on the web browser icon on your computer or device. Common browsers include Chrome, Firefox, Safari, or Edge.
+2. Once the browser is open, click on the address bar at the top of the window.
+3. Type in “www.google.com” and press Enter.
+4. You should now be on the Google search engine homepage. You can enter your search query in the search box. 
+
+Is there anything specific you'd like help with once you've opened the search engine?
+
+[Graph] Continuing to step 2
+
+[Executor] Executing step 2: 2. Enter the search query "top tourist attractions in Paris" and press Enter.
+[Executor] Output:
+Once you have Google open in your browser, follow these steps:
+
+1. Click on the search box in the center of the Google homepage.
+2. Type in the search query: `top tourist attractions in Paris`.
+3. Press the Enter key on your keyboard.
+
+This will display a list of search results related to the top tourist attractions in Paris. You can click on any of the links to explore more about each attraction. Common results will likely include the Eiffel Tower, Louvre Museum, Notre-Dame Cathedral, Montmartre, and others.
+
+[Graph] Continuing to step 3
+
+[Executor] Executing step 3: 3. Review the first few search results and select a reputable source, such as a well-known travel website or a major publication.
+[Executor] Output:
+To review the first few search results and select a reputable source for information on the top tourist attractions in Paris, consider the following steps:
+
+1. **Scan the Search Results:** Look at the titles and descriptions of the first few search results. Identify options from major travel websites or publications; these are often more reliable and offer well-researched information.
+
+2. **Check the URLs and Source Names:** Recognize URLs and names associated with credibility, such as:
+   - Lonely Planet
+   - National Geographic
+   - TripAdvisor
+   - Visit Paris (official tourism website)
+   - Condé Nast Traveler
+   - Time Out
+
+3. **Consider the Publication Date:** Make sure the information is current by looking at the publication or update date.
+
+4. **Select a Source:** Choose a source that not only appears trustworthy but also offers comprehensive details, including history, visitor tips, and current hours where applicable.
+
+For instance, "Lonely Planet: Paris Attractions" or "TripAdvisor: Top Things to Do in Paris" could be ideal choices because of their reputability and detailed guides.
+
+5. **Click on the Selected Link:** Open the source to delve deeper into the rich details provided on the tourist attractions. This should take you to a page where these attractions are elaborated upon with relevant visitor information.
+
+[Graph] Continuing to step 4
+
+[Executor] Executing step 4: 4. Identify and list the top 3 tourist attractions in Paris mentioned in the chosen source.
+[Executor] Output:
+To identify and list the top 3 tourist attractions in Paris from a chosen reputable source, follow these steps:
+
+1. **Access the Source:** Click on the chosen link (e.g., Lonely Planet or TripAdvisor) that was deemed reputable in the previous step.
+
+2. **Examine the Content:** Look through the content provided in the selected source. Often, these articles will list attractions in order of popularity or significance.
+
+3. **Identify the Top Attractions:** Find the section that lists the top tourist attractions based on visitor ratings, editorial choice, or overall significance.
+
+4. **List the Attractions:** Note the top three attractions that are prominently highlighted. These are typically the most recommended sites for visitors to Paris.
+
+Here are three examples of top tourist attractions in Paris that you might find:
+   
+- **Eiffel Tower:** An iconic symbol of Paris, this landmark offers breathtaking views over the city and is a must-visit for any traveler.
+  
+- **Louvre Museum:** One of the largest and most renowned museums in the world, it houses famous works such as the Mona Lisa and Venus de Milo.
+  
+- **Notre-Dame Cathedral:** Known for its gothic architecture and beautiful stained glass windows, this cathedral is a masterpiece of medieval architecture.
+
+These examples are commonly found in reputable travel sources and are highly recommended for their historical significance and popularity among tourists.
+
+[Graph] Continuing to step 5
+
+[Executor] Executing step 5: 5. Read the descriptions or details provided about each attraction in the source.
+[Executor] Output:
+To execute step 5, you'll need to revisit the source used in the previous step (such as Lonely Planet or TripAdvisor) to read the descriptions provided for each of the top tourist attractions identified in Paris. Here's a general approach to accomplishing this:
+
+1. **Return to the Source:** Navigate back to the website or article where you found the list of top tourist attractions in Paris.
+
+2. **Locate the Descriptions:** Find the section where each attraction is detailed. This typically includes a dedicated paragraph or section for each site.
+
+3. **Read Each Description:** Carefully go through the text provided for each attraction. The descriptions will often include information about the history, significance, key features, and reasons why it is recommended for tourists.
+
+4. **Note Key Details:** As you read, take note of interesting or essential facts about each site. This could include architectural details, visitor tips, opening hours, or special events associated with the location.
+
+Using the examples given, here is a mock detail reading exercise:
+
+- **Eiffel Tower:** The description might elaborate on its history, like its construction for the 1889 Exposition Universelle, its height (324 meters), and how it attracts nearly 7 million visitors annually. It might also mention attractions at its levels such as dining options and observation decks.
+
+- **Louvre Museum:** Details could include its status as the world's largest art museum with over 38,000 objects from prehistory to the 21st century. It might highlight notable collections or the Pyramid entrance designed by I.M. Pei.
+
+- **Notre-Dame Cathedral:** The description may cover its construction started in 1163, its famed gargoyles and towers, and ongoing restoration after the 2019 fire. Visitor tips like booking tours for the Treasury or attending a mass might be included.
+
+By completing this step, you gather comprehensive information that enriches the understanding of the attractions and helps potential visitors decide on their itinerary in Paris.
+
+[Graph] Continuing to step 6
+
+[Executor] Executing step 6: 6. Summarize the main highlights of each attraction in two concise sentences.
+[Executor] Output:
+Here is a summary of the main highlights for each attraction in Paris:
+
+- **Eiffel Tower:** Built for the 1889 Exposition Universelle, the Eiffel Tower stands at 324 meters tall and offers stunning panoramic views of Paris from its observation decks. It is a must-visit landmark, attracting nearly 7 million visitors annually and features dining options at its various levels.
+
+- **Louvre Museum:** As the world's largest art museum, the Louvre houses over 38,000 objects spanning from prehistory to the 21st century, including the iconic Mona Lisa. The museum's striking Pyramid entrance, designed by architect I.M. Pei, is an architectural attraction in itself.
+
+- **Notre-Dame Cathedral:** This Gothic masterpiece, which began construction in 1163, is renowned for its intricate gargoyles and magnificent towers, symbolizing centuries of architectural innovation. Despite its damage from the 2019 fire, ongoing restorations allow visitors to explore its rich history and potentially attend mass or guided tours.
+
+[Graph] Continuing to step 7
+
+[Executor] Executing step 7: 7. Compile the summaries neatly for easy review.
+[Executor] Output:
+Here is a neatly compiled summary of the main highlights for each attraction in Paris:
+
+1. **Eiffel Tower:**  
+   - Built for the 1889 Exposition Universelle.  
+   - Stands at 324 meters tall with panoramic views of Paris.  
+   - Must-visit landmark with nearly 7 million visitors annually.  
+   - Offers dining options at various levels.
+
+2. **Louvre Museum:**  
+   - World's largest art museum with over 38,000 objects.  
+   - Collections span from prehistory to the 21st century.  
+   - Home to the iconic Mona Lisa.  
+   - Features the striking Pyramid entrance by architect I.M. Pei.
+
+3. **Notre-Dame Cathedral:**  
+   - Gothic masterpiece with construction beginning in 1163.  
+   - Renowned for intricate gargoyles and magnificent towers.  
+   - Symbolizes centuries of architectural innovation.  
+   - Despite 2019 fire damage, ongoing restorations allow exploration of its rich history.  
+   - Possibility to attend mass or guided tours.  
+
+These summaries provide a quick overview of the key features and significance of each attraction in Paris.
+
+[Graph] All steps executed. Ending.
+
+=== Final Output ===
+Last Step Output:
+ Here is a neatly compiled summary of the main highlights for each attraction in Paris:
+
+1. **Eiffel Tower:**  
+   - Built for the 1889 Exposition Universelle.  
+   - Stands at 324 meters tall with panoramic views of Paris.  
+   - Must-visit landmark with nearly 7 million visitors annually.  
+   - Offers dining options at various levels.
+
+2. **Louvre Museum:**  
+   - World's largest art museum with over 38,000 objects.  
+   - Collections span from prehistory to the 21st century.  
+   - Home to the iconic Mona Lisa.  
+   - Features the striking Pyramid entrance by architect I.M. Pei.
+
+3. **Notre-Dame Cathedral:**  
+   - Gothic masterpiece with construction beginning in 1163.  
+   - Renowned for intricate gargoyles and magnificent towers.  
+   - Symbolizes centuries of architectural innovation.  
+   - Despite 2019 fire damage, ongoing restorations allow exploration of its rich history.  
+   - Possibility to attend mass or guided tours.  
+
+These summaries provide a quick overview of the key features and significance of each attraction in Paris.

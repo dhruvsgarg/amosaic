@@ -1,0 +1,37 @@
+=== LangGraph Planner-Executor Workflow ===
+
+[GraphBuilder] Creating LangGraph...
+
+[GraphBuilder] Graph compiled successfully.
+[GraphBuilder] Static structure. For dynamic plans, planner output determines path.
+
+[Main] Starting graph execution...
+
+
+[Planner] Received input: Tell me about the first nobel laureate from India.
+[Planner] Generated Plan:
+  Step 1: 1. Identify the first Nobel laureate from India.
+  Step 2: 2. Gather key information about the laureate, including their field of achievement, the year they won the Nobel Prize, and their contributions.
+  Step 3: 3. Summarize and present the gathered information in a concise manner.
+
+[Executor] Executing step 1: 1. Identify the first Nobel laureate from India.
+[Executor] Output:
+The first Nobel laureate from India was Rabindranath Tagore, who won the Nobel Prize in Literature in 1913.
+
+[Graph] Continuing to step 2
+
+[Executor] Executing step 2: 2. Gather key information about the laureate, including their field of achievement, the year they won the Nobel Prize, and their contributions.
+[Executor] Output:
+Rabindranath Tagore was awarded the Nobel Prize in Literature in 1913. He was recognized for his profound and sensitive portrayal of Indian culture through poetry and prose in his work "Gitanjali" (Song Offerings), which captivated the Western literary world. Tagore's poetry emphasized themes of universal humanity, spirituality, and nature, bridging Eastern and Western literary traditions. His work promoted a deeper understanding and appreciation of Indian culture and its rich philosophical heritage.
+
+[Graph] Continuing to step 3
+
+[Executor] Executing step 3: 3. Summarize and present the gathered information in a concise manner.
+[Executor] Output:
+Rabindranath Tagore received the Nobel Prize in Literature in 1913 for his work "Gitanjali" (Song Offerings). His poetry highlighted themes of universal humanity, spirituality, and nature, offering a profound portrayal of Indian culture. Tagore's writings bridged Eastern and Western literary traditions, enhancing global appreciation of India's philosophical heritage.
+
+[Graph] All steps executed. Ending.
+
+=== Final Output ===
+Last Step Output:
+ Rabindranath Tagore received the Nobel Prize in Literature in 1913 for his work "Gitanjali" (Song Offerings). His poetry highlighted themes of universal humanity, spirituality, and nature, offering a profound portrayal of Indian culture. Tagore's writings bridged Eastern and Western literary traditions, enhancing global appreciation of India's philosophical heritage.
