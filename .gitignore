@@ -1,0 +1,9 @@
+# Ignore vscode settings
+*.vscode
+
+# Ignore Python bytecode files
+*.pyc
+__pycache__/
+
+# Ragatouille specific files
+*.ragatouille
