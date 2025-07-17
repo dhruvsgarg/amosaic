@@ -1,1 +1,2 @@
-# Agent-Search-and-Reuse
+# AMosaic
+Create agentic workflows like a mosaic

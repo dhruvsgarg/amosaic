@@ -1,0 +1,1990 @@
+{
+  "brand": "gap",
+  "generated_at": "2025-07-14T08:39:59.024896",
+  "intent_count": 23,
+  "dialogues_per_intent": 5,
+  "total_dialogues": 115,
+  "intents": [
+    "PRODUCT_SPEC",
+    "CRAFTSMANSHIP",
+    "SUSTAINABILITY",
+    "EXCLUSIVITY",
+    "PERSONALIZE",
+    "PERFORMANCE",
+    "PRICE_PROMO",
+    "AVAILABILITY",
+    "BUNDLES",
+    "RESTOCK",
+    "FIT_ADVICE",
+    "STYLE_ADVICE",
+    "CROSS_SELL",
+    "DAILY_BASICS",
+    "TRENDSPOT",
+    "CARE_INSTR",
+    "WORNWEAR",
+    "ENV_IMPACT",
+    "SHIPPING_INFO",
+    "RETURNS_POLICY",
+    "STORE_SERVICES",
+    "CUSTOMER_HELP",
+    "LOYALTY_SUPPORT"
+  ],
+  "conversation_style_applied": true,
+  "conversations": [
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there! Just browsing through your site and found the Men's Classic Crew Tee."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! The Men's Classic Crew Tee is a go-to staple, perfect for everyday comfort. Can I assist you with any details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what materials are used for this tee?"
+        }
+      ],
+      "intent_label": "PRODUCT_SPEC"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm curious about the Women's Maxi Dress. It looks elegant!"
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi there! Our Women's Maxi Dress is designed with a flattering silhouette, perfect for mixing and matching with your wardrobe. How can I help today?"
+        },
+        {
+          "speaker": "user",
+          "text": "Could you tell me what fabric it's made of?"
+        }
+      ],
+      "intent_label": "PRODUCT_SPEC"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm looking at the Women's Performance Leggings for my workouts."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These leggings are designed for comfort and mobility, great for any fitness routine. Anything specific you'd like to know?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what's the material composition?"
+        }
+      ],
+      "intent_label": "PRODUCT_SPEC"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Men's Denim Trucker Jacket caught my eye."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! That's a classic piece perfect for layering, built to last with timeless style. Need more info on it?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what materials are used in the construction?"
+        }
+      ],
+      "intent_label": "PRODUCT_SPEC"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm checking out the Boys’ Oxford Shirt for my son."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! The Boys' Oxford Shirt is a classic, perfect for school and special occasions. Do you need details on anything?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, could you tell me what it's made from?"
+        }
+      ],
+      "intent_label": "PRODUCT_SPEC"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm interested in the Women’s Maxi Dress for a family gathering."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! This dress is a family favorite for its versatility and comfort. What can I help you with today?"
+        },
+        {
+          "speaker": "user",
+          "text": "I was wondering if it has any hand-stitched details?"
+        }
+      ],
+      "intent_label": "CRAFTSMANSHIP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, I’m considering the Men's Softshell Jacket for my outdoor adventures."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a versatile choice for any weather, designed with comfort in mind. Need specifics on its craftsmanship?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are there any unique construction techniques used?"
+        }
+      ],
+      "intent_label": "CRAFTSMANSHIP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there! I have my eye on the Women's Utility Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's stylish and perfect for a tailored fit. Can I help with more detailed insights?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, does it feature any special craftsmanship touches?"
+        }
+      ],
+      "intent_label": "CRAFTSMANSHIP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! The Men's Distressed Khaki Pants look cool."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These pants are versatile for a laid-back look and everyday wear. Need to know more about its design?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, do they include any specific construction methods?"
+        }
+      ],
+      "intent_label": "CRAFTSMANSHIP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Kids’ Quilted Vest seems perfect for my little one."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's great for layering and keeping warm. Can I provide details on its construction?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are there any unique stitching techniques?"
+        }
+      ],
+      "intent_label": "CRAFTSMANSHIP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm exploring eco-friendly options and saw the Women's Performance Leggings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These leggings are perfect for performance and comfort. Are you interested in their sustainability features?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are they made from recycled materials?"
+        }
+      ],
+      "intent_label": "SUSTAINABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I just found the Men's Zip-Up Hoodie and love it."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a warm, versatile piece perfect for layering. Interested in its environmental impact?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what's the eco-credentials of this hoodie?"
+        }
+      ],
+      "intent_label": "SUSTAINABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, curious about the Women’s Slim Fit Jeans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! Sleek and modern, these jeans are a go-to staple for comfort. How can I assist you today?"
+        },
+        {
+          "speaker": "user",
+          "text": "I'm interested in its sustainability aspects, does it have any?"
+        }
+      ],
+      "intent_label": "SUSTAINABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, looking at the Women's Scoop Neck Tee for some casual comfort."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's an effortless style choice, great for mixing and matching. Need more info on its environmental impact?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, is this tee produced sustainably?"
+        }
+      ],
+      "intent_label": "SUSTAINABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm looking at the Men's Graphic Tee for some bold style."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi there! Perfect for casual outings and everyday comfort. Interested in its eco-credentials?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, is this tee eco-friendly?"
+        }
+      ],
+      "intent_label": "SUSTAINABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm looking at the Women's Braided Leather Belt."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! This belt adds an elegant touch to any outfit and is a family favorite. Interested in exclusivity details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Is this belt part of any limited edition or capsule collection?"
+        }
+      ],
+      "intent_label": "EXCLUSIVITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Women’s Slim Fit Jeans caught my eye."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! These jeans offer a sleek, modern look perfect for young professionals. Wondering about any special editions?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are these jeans part of any exclusive release?"
+        }
+      ],
+      "intent_label": "EXCLUSIVITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello there! Interested in the Men's Denim Trucker Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a classic and versatile choice. Curious about any exclusivity or VIP access?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, is it available in a limited edition?"
+        }
+      ],
+      "intent_label": "EXCLUSIVITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm checking out the Women's Maxi Dress for an event."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and versatile, perfect for any occasion. Interested in exclusive details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, does this dress come in any special capsule collection?"
+        }
+      ],
+      "intent_label": "EXCLUSIVITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Denim Trucker Jacket looks great."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a timeless staple, perfect for layering. Curious about its exclusivity?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, is this jacket part of any limited series?"
+        }
+      ],
+      "intent_label": "EXCLUSIVITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm interested in the Women's Maxi Dress for a special occasion."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a stylish choice that can be dressed up or down. Are you looking to personalize it?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, can I get a custom fitting or any bespoke services for this dress?"
+        }
+      ],
+      "intent_label": "PERSONALIZE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, I love the Men's Softshell Jacket for my outdoor trips."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! This jacket offers comfort and durability for all your adventures. Curious about personalization options?"
+        },
+        {
+          "speaker": "user",
+          "text": "Exactly, can it be monogrammed?"
+        }
+      ],
+      "intent_label": "PERSONALIZE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm considering the Women’s Slim Fit Jeans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These jeans are sleek and modern, a perfect fit for young professionals. Interested in personalizing them?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, is there a custom fitting service available?"
+        }
+      ],
+      "intent_label": "PERSONALIZE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, I'm checking out the Women's Utility Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a stylish, tailored piece perfect for any day. Are you interested in personalizing it?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, can I customize it with a monogram?"
+        }
+      ],
+      "intent_label": "PERSONALIZE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm eyeing the Men's Distressed Khaki Pants."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These pants are perfect for a laid-back look and everyday comfort. Looking for customization options?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are there bespoke fitting services available?"
+        }
+      ],
+      "intent_label": "PERSONALIZE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I’m considering the Women's Performance Leggings for my workouts."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These leggings offer comfort and mobility, ideal for activewear. Need more info on their performance?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are they sweat-wicking and do they have four-way stretch?"
+        }
+      ],
+      "intent_label": "PERFORMANCE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Men's Softshell Jacket looks perfect for outdoor activities."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's built to last, offering weather resistance and versatility. Curious about its technical specs?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, is it waterproof?"
+        }
+      ],
+      "intent_label": "PERFORMANCE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm interested in the Women's Vintage Soft Sweatshirt."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! Our sweatshirt is cozy and perfect for layering year-round. Interested in its performance features?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, does it have any insulation properties?"
+        }
+      ],
+      "intent_label": "PERFORMANCE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I’m looking at the Men's Zip-Up Hoodie for a cozy layering option."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a warm, comfortable piece that's versatile for any day. Need details on its performance?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, is the fleece lining insulating?"
+        }
+      ],
+      "intent_label": "PERFORMANCE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, exploring the Women's Performance Leggings for my fitness routine."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! Designed for comfort and mobility, these leggings are a perfect fit for workout enthusiasts. Interested in their technical aspects?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, do they allow for breathability?"
+        }
+      ],
+      "intent_label": "PERFORMANCE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there! The Men's Modern Khaki Chino looks sharp."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! They're versatile for both office and casual wear. Curious about the pricing?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are they currently on sale?"
+        }
+      ],
+      "intent_label": "PRICE_PROMO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm interested in the Women's Utility Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and versatile, perfect for young professionals. Need details on pricing?"
+        },
+        {
+          "speaker": "user",
+          "text": "Certainly, what's the sale price for this jacket?"
+        }
+      ],
+      "intent_label": "PRICE_PROMO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm checking out the Women's Scoop Neck Tee for casual wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi there! A versatile piece, perfect for layering and everyday comfort. Wondering about any sales or discounts?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, do you have any promo codes available?"
+        }
+      ],
+      "intent_label": "PRICE_PROMO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Graphic Tee looks great for casual outings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish, comfortable, and perfect for everyday wear. Interested in pricing details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, is it discounted right now?"
+        }
+      ],
+      "intent_label": "PRICE_PROMO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm looking at the Women's Vintage Soft Sweatshirt."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's cozy and perfect for layering year-round. Curious about its current price?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, is there any sale going on for this sweatshirt?"
+        }
+      ],
+      "intent_label": "PRICE_PROMO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm looking at the Women's Slim Fit Jeans for daily wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These jeans are sleek and modern, perfect for young professionals. Need info on stock status?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, are they currently available in-store?"
+        }
+      ],
+      "intent_label": "AVAILABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Classic Straight Jeans look like a solid choice."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi there! These jeans are timeless and durable, perfect for everyday wear. Curious about availability?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, are they in stock right now?"
+        }
+      ],
+      "intent_label": "AVAILABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm checking out the Women's Maxi Dress for an event."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and versatile, ideal for casual and formal events. Interested in availability details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, is it available for purchase?"
+        }
+      ],
+      "intent_label": "AVAILABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! The Men's Zip-Up Hoodie seems perfect for everyday wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's warm and versatile, ideal for layering. Need info on its availability?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, is it in stock?"
+        }
+      ],
+      "intent_label": "AVAILABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, interested in the Men's Softshell Jacket for my outdoor activities."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's weather-resistant and perfect for any adventure. Curious about its availability?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, is it available right now?"
+        }
+      ],
+      "intent_label": "AVAILABILITY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, the Kids’ Quilted Vest looks cozy for layering."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's perfect for keeping warm in cool weather. Interested in bundle deals?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, do you offer any multipacks?"
+        }
+      ],
+      "intent_label": "BUNDLES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! The Men's Distressed Khaki Pants caught my attention."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're versatile for a laid-back look. Curious about bundle offers?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, are they part of any value packs?"
+        }
+      ],
+      "intent_label": "BUNDLES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello there! I'm looking at the Women's Scoop Neck Tee."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a versatile piece for everyday comfort. Interested in bundle options?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, is there a BOGO offer on these tees?"
+        }
+      ],
+      "intent_label": "BUNDLES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Graphic Tee looks stylish for casual outings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's perfect for a bold, casual look. Need info on bundle deals?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, are there any multipacks available?"
+        }
+      ],
+      "intent_label": "BUNDLES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm considering the Women's Vintage Soft Sweatshirt for cozy layering."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's comfortable and perfect for everyday wear. Interested in bundle savings?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, do you offer any value packs?"
+        }
+      ],
+      "intent_label": "BUNDLES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm eyeing the Women's Maxi Dress for a formal event."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's elegant and versatile, perfect for any occasion. Curious about restock dates?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, do you know when it will be restocked?"
+        }
+      ],
+      "intent_label": "RESTOCK"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! The Men's Softshell Jacket seems like a good fit for my outdoor plans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's weather-resistant and perfect for adventures. Need info on restocking?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, when will it be available again?"
+        }
+      ],
+      "intent_label": "RESTOCK"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Women's Utility Jacket looks stylish for casual wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's tailored and versatile, perfect for every day. Curious about restock info?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, any idea on the restock date?"
+        }
+      ],
+      "intent_label": "RESTOCK"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, checking out the Men's Denim Trucker Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a classic staple, perfect for layering. Interested in restock details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, when will it be back in stock?"
+        }
+      ],
+      "intent_label": "RESTOCK"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm looking at the Women's Performance Leggings for my fitness regime."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These leggings offer comfort and mobility, great for workouts. Interested in restock information?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, when will they be restocked?"
+        }
+      ],
+      "intent_label": "RESTOCK"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Women's Utility Jacket caught my eye, perfect for everyday outings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and versatile, ideal for young professionals. Curious about fit advice?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what size should I go for, medium or large?"
+        }
+      ],
+      "intent_label": "FIT_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm interested in the Kids’ Quilted Vest for my daughter."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It’s warm and perfect for layering in cool weather. Need sizing guidance?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, what size would be best for a 6-year-old?"
+        }
+      ],
+      "intent_label": "FIT_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm looking at the Women's Performance Leggings for my daily workouts."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! These leggings are designed for comfort and mobility. Interested in sizing advice?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, how do they fit compared to regular leggings?"
+        }
+      ],
+      "intent_label": "FIT_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm considering the Men's Distressed Khaki Pants for casual outings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're perfect for a versatile, laid-back look. Need help with size selection?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, should I get a 32 or 34 waist?"
+        }
+      ],
+      "intent_label": "FIT_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Women's Maxi Dress looks elegant for any occasion."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a versatile, stylish choice great for formal events. Looking for fit recommendations?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, does it run true to size?"
+        }
+      ],
+      "intent_label": "FIT_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm interested in the Women's Scoop Neck Tee."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a versatile, comfortable staple perfect for mix-and-match. Need style advice?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what can I pair it with for a casual day out?"
+        }
+      ],
+      "intent_label": "STYLE_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Men's Graphic Tee looks great for casual wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and bold, great for a casual outing. Looking for outfit suggestions?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, how should I style it?"
+        }
+      ],
+      "intent_label": "STYLE_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm checking out the Women's Vintage Soft Sweatshirt for cozy layering."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's comfortable and versatile, ideal for everyday wear. Need suggestions on how to wear it?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what can I pair it with to keep cozy?"
+        }
+      ],
+      "intent_label": "STYLE_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm looking at the Men's Denim Trucker Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a classic piece great for layering. Interested in styling tips?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, how can I style it for fall?"
+        }
+      ],
+      "intent_label": "STYLE_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there! The Men's Modern Khaki Chino looks sharp."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! They're versatile and perfect for both office and casual wear. Need outfit pairing advice?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, what goes well with these chinos?"
+        }
+      ],
+      "intent_label": "STYLE_ADVICE"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm interested in the Women's Utility Jacket for everyday wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and versatile, perfect for mix-and-match. Need complimentary recommendations?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what would pair well with this jacket?"
+        }
+      ],
+      "intent_label": "CROSS_SELL"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Classic Crew Tee looks like a solid choice."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi there! It's a go-to staple perfect for everyday comfort. Looking for other products to go with it?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what should I buy to complement it?"
+        }
+      ],
+      "intent_label": "CROSS_SELL"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! The Women's Slim Fit Jeans look sleek and modern."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! These jeans are stylish and comfortable. Interested in some upsell prompts?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what items complement these jeans?"
+        }
+      ],
+      "intent_label": "CROSS_SELL"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, considering the Women's Maxi Dress for a special event."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's elegant and versatile, perfect for any occasion. Need recommendations on what to pair with it?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, what complements this dress well?"
+        }
+      ],
+      "intent_label": "CROSS_SELL"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Men's Denim Trucker Jacket caught my eye."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a timeless staple ideal for layering. Interested in finding matching items?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what pairs best with this jacket?"
+        }
+      ],
+      "intent_label": "CROSS_SELL"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm browsing for some everyday essentials and saw the Men's Classic Crew Tee."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a go-to staple for everyday comfort and perfect for mix-and-match. Need daily basics advice?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what other essentials would you recommend?"
+        }
+      ],
+      "intent_label": "DAILY_BASICS"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there! The Women's Scoop Neck Tee looks versatile."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's perfect for layering and everyday comfort. Interested in core wardrobe essentials?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what are some everyday basics that pair well with it?"
+        }
+      ],
+      "intent_label": "DAILY_BASICS"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! The Men's Graphic Tee looks stylish for casual outings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's bold yet comfortable, perfect for everyday wear. Need advice on other daily basics?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, what essentials should I consider?"
+        }
+      ],
+      "intent_label": "DAILY_BASICS"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! The Women's Performance Leggings seem ideal for my workouts."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're designed for comfort and mobility, perfect for fitness enthusiasts. Looking for everyday essentials?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what are some basic activewear items?"
+        }
+      ],
+      "intent_label": "DAILY_BASICS"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, I'm interested in the Men's Zip-Up Hoodie for cozy layering."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's warm and versatile, great for everyday comfort. Curious about other daily staples?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what are other mix-and-match essentials?"
+        }
+      ],
+      "intent_label": "DAILY_BASICS"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there! I'm checking out the Men's Softshell Jacket for upcoming trips."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's durable and weather-resistant, perfect for outdoor enthusiasts. Want to know what's trending this season?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what's hot right now?"
+        }
+      ],
+      "intent_label": "TRENDSPOT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Women's Maxi Dress looks elegant and versatile."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a stylish choice for any occasion. Interested in what's trending for spring events?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what's making waves this season?"
+        }
+      ],
+      "intent_label": "TRENDSPOT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! The Women's Utility Jacket caught my attention."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's tailored and stylish, perfect for versatile wear. Curious about trend insights?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what's trending this fall?"
+        }
+      ],
+      "intent_label": "TRENDSPOT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm considering the Men's Distressed Khaki Pants for a casual look."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're comfortable and perfect for everyday wear. Need insights on current trends?"
+        },
+        {
+          "speaker": "user",
+          "text": "Certainly, what's the latest trend in casual pants?"
+        }
+      ],
+      "intent_label": "TRENDSPOT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, the Men's Denim Trucker Jacket looks classic and timeless."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a staple for layering, great for young professionals. Interested in what's trending for fall layering?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, what's popular this season?"
+        }
+      ],
+      "intent_label": "TRENDSPOT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm looking at the Women's Performance Leggings for my workouts."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're ideal for comfort and performance during activities. Need care instructions?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, how should I wash them to maintain their stretch?"
+        }
+      ],
+      "intent_label": "CARE_INSTR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, I’m considering the Men's Softshell Jacket for my outdoor adventures."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's versatile and weather-resistant, built to last. Interested in care tips?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, how do I clean it without damaging its features?"
+        }
+      ],
+      "intent_label": "CARE_INSTR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello there! The Women's Maxi Dress looks elegant."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's stylish and perfect for mix-and-match. Curious about maintenance instructions?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, could you tell me how to wash it?"
+        }
+      ],
+      "intent_label": "CARE_INSTR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm checking out the Men's Classic Straight Jeans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're timeless and durable, perfect for everyday wear. Interested in care tips?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, how do I wash them to keep the denim looking fresh?"
+        }
+      ],
+      "intent_label": "CARE_INSTR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there! The Men's Graphic Tee looks stylish."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's perfect for casual outings and everyday comfort. Need care advice?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, how should I wash this tee to maintain the graphic?"
+        }
+      ],
+      "intent_label": "CARE_INSTR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm browsing the Women's Maxi Dress for my upcoming events."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's perfect for both casual and formal settings. Curious about worn wear services?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, do you offer any repair services for this dress?"
+        }
+      ],
+      "intent_label": "WORNWEAR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Softshell Jacket seems durable for my outdoor plans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's designed for versatility and comfort. Interested in our resale or upcycling programs?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, can it be upcycled?"
+        }
+      ],
+      "intent_label": "WORNWEAR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm looking at the Women's Utility Jacket for a stylish look."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's tailored and versatile, perfect for any occasion. Curious about worn wear services?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, is there a repair service for the jacket?"
+        }
+      ],
+      "intent_label": "WORNWEAR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm checking out the Men's Denim Trucker Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a classic, versatile piece, great for layering. Interested in worn wear options?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, do you offer any repair or resale services?"
+        }
+      ],
+      "intent_label": "WORNWEAR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, the Women's Slim Fit Jeans looks perfect for daily wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! They're sleek and modern, ideal for young professionals. Interested in our worn wear programs?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, can these jeans be repaired or upcycled?"
+        }
+      ],
+      "intent_label": "WORNWEAR"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm interested in the Women's Performance Leggings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're perfect for comfort and mobility during workouts. Need information on their environmental impact?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what's the carbon footprint of these leggings?"
+        }
+      ],
+      "intent_label": "ENV_IMPACT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Zip-Up Hoodie looks great for layering."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's warm and versatile, ideal for everyday comfort. Curious about environmental impact?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what's the lifecycle impact of this hoodie?"
+        }
+      ],
+      "intent_label": "ENV_IMPACT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm checking out the Women's Utility Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's stylish and versatile, great for mix-and-match outfits. Interested in its environmental aspects?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, how does this jacket impact the environment?"
+        }
+      ],
+      "intent_label": "ENV_IMPACT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm looking at the Men's Softshell Jacket for my adventures."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a durable and versatile piece. Curious about its environmental footprint?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, what's the carbon footprint of this jacket?"
+        }
+      ],
+      "intent_label": "ENV_IMPACT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, I'm checking out the Women's Maxi Dress."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's elegant and versatile, ideal for any occasion. Interested in environmental impact details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what's the lifecycle impact of this dress?"
+        }
+      ],
+      "intent_label": "ENV_IMPACT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm interested in the Men's Modern Khaki Chino for casual wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're versatile and perfect for both casual and office settings. Need shipping information?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what are the delivery options?"
+        }
+      ],
+      "intent_label": "SHIPPING_INFO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, the Women's Maxi Dress looks elegant and versatile."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's ideal for both casual and formal events. Interested in shipping details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, how long will it take to ship?"
+        }
+      ],
+      "intent_label": "SHIPPING_INFO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm checking out the Men's Denim Trucker Jacket for fall layering."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a classic piece perfect for young professionals. Need info on shipping options?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, do you offer international shipping?"
+        }
+      ],
+      "intent_label": "SHIPPING_INFO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm interested in the Women's Vintage Soft Sweatshirt for cozy wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's comfortable and versatile, great for everyday layering. Curious about shipping timelines?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what's the estimated delivery time?"
+        }
+      ],
+      "intent_label": "SHIPPING_INFO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Softshell Jacket looks ideal for my outdoor plans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's built to last and perfect for any adventure. Interested in shipping information?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what delivery options are available?"
+        }
+      ],
+      "intent_label": "SHIPPING_INFO"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm considering the Women's Maxi Dress for an upcoming event."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and versatile, perfect for both casual and formal occasions. Need returns policy details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what’s the return window for this dress?"
+        }
+      ],
+      "intent_label": "RETURNS_POLICY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, the Men's Softshell Jacket seems great for outdoor activities."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's weather-resistant and versatile, ideal for any adventure. Interested in return policies?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, can I get a refund if it doesn't fit?"
+        }
+      ],
+      "intent_label": "RETURNS_POLICY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm looking at the Women's Utility Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's stylish and perfect for mix-and-match outfits. Need information on return policies?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, what's the exchange policy for this jacket?"
+        }
+      ],
+      "intent_label": "RETURNS_POLICY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! The Men's Graphic Tee looks great for casual outings."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's stylish and comfortable, perfect for everyday wear. Interested in returns policy?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what’s the warranty on this tee?"
+        }
+      ],
+      "intent_label": "RETURNS_POLICY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, I'm considering the Women's Scoop Neck Tee for casual comfort."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's versatile and perfect for everyday wear. Need returns policy information?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, what are the refund options if it doesn't fit?"
+        }
+      ],
+      "intent_label": "RETURNS_POLICY"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm searching for the Women’s Maxi Dress for an event."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's a stylish choice, perfect for any occasion. Need help finding store services?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, do you offer alterations in-store?"
+        }
+      ],
+      "intent_label": "STORE_SERVICES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, looking at the Men's Denim Trucker Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a classic piece ideal for layering. Curious about store services information?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, can I pick it up in-store?"
+        }
+      ],
+      "intent_label": "STORE_SERVICES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! The Women's Slim Fit Jeans look sleek and modern."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! They're comfortable and perfect for young professionals. Interested in store services?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, is there a store near me?"
+        }
+      ],
+      "intent_label": "STORE_SERVICES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm considering the Men's Classic Straight Jeans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're timeless and durable, perfect for everyday wear. Need in-store services info?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, do you offer in-store pickup?"
+        }
+      ],
+      "intent_label": "STORE_SERVICES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, the Women's Vintage Soft Sweatshirt seems cozy."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's comfortable and perfect for year-round layering. Curious about store services?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, can I get it altered in-store?"
+        }
+      ],
+      "intent_label": "STORE_SERVICES"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi! I'm curious about the Women's Braided Leather Belt."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's elegant and versatile, perfect for any outfit. Need assistance with customer support?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, how can I contact customer service?"
+        }
+      ],
+      "intent_label": "CUSTOMER_HELP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Softshell Jacket looks perfect for my outdoor plans."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's durable and weather-resistant, great for any adventure. Need help with customer support?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, do you have a support line I can call?"
+        }
+      ],
+      "intent_label": "CUSTOMER_HELP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm checking out the Women's Utility Jacket."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's stylish and versatile, great for mix-and-match wear. Interested in customer help services?"
+        },
+        {
+          "speaker": "user",
+          "text": "Definitely, what’s the best way to reach support?"
+        }
+      ],
+      "intent_label": "CUSTOMER_HELP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there, I'm interested in the Men's Modern Khaki Chino."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're versatile and perfect for both office and casual wear. Need customer support assistance?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, how can I get in touch with customer service?"
+        }
+      ],
+      "intent_label": "CUSTOMER_HELP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey! The Women's Maxi Dress looks elegant for formal events."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's perfect for any occasion, offering versatile style. Need help with customer support?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, how can I reach your support team?"
+        }
+      ],
+      "intent_label": "CUSTOMER_HELP"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi there! I'm looking at the Women's Scoop Neck Tee for casual wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's versatile and perfect for layering. Interested in loyalty program details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, how do I earn loyalty points?"
+        }
+      ],
+      "intent_label": "LOYALTY_SUPPORT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey, the Men's Graphic Tee looks stylish and bold."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! It's perfect for casual outings and everyday comfort. Need info on loyalty programs?"
+        },
+        {
+          "speaker": "user",
+          "text": "Absolutely, how can I redeem loyalty points?"
+        }
+      ],
+      "intent_label": "LOYALTY_SUPPORT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hello! I'm interested in the Women's Maxi Dress for a special occasion."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a stylish and versatile choice, perfect for any event. Curious about loyalty program benefits?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, what do I get as a loyalty member?"
+        }
+      ],
+      "intent_label": "LOYALTY_SUPPORT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hi, I'm considering the Women's Slim Fit Jeans for daily wear."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hello! They're sleek and modern, ideal for young professionals. Interested in loyalty support?"
+        },
+        {
+          "speaker": "user",
+          "text": "Sure, how can I join the loyalty program?"
+        }
+      ],
+      "intent_label": "LOYALTY_SUPPORT"
+    },
+    {
+      "dialogue": [
+        {
+          "speaker": "user",
+          "text": "Hey there, the Men's Classic Crew Tee looks like a solid choice."
+        },
+        {
+          "speaker": "bot",
+          "text": "Hi! It's a go-to staple perfect for everyday comfort. Need help with loyalty program details?"
+        },
+        {
+          "speaker": "user",
+          "text": "Yes, how do I accumulate points?"
+        }
+      ],
+      "intent_label": "LOYALTY_SUPPORT"
+    }
+  ]
+}

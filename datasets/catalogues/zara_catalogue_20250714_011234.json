@@ -1,0 +1,2406 @@
+{
+  "brand": "zara",
+  "generated_at": "2025-07-14T01:12:34.469777",
+  "products": [
+    {
+      "Product ID": "001/456/789-WH",
+      "Name": "Women's TRF Cropped Denim Jacket",
+      "Description": "Trendy cropped denim jacket with a boxy fit, perfect for layering.",
+      "Core Features": "100% cotton; raw hem; oversized fit; machine wash",
+      "Marketing Tags": [
+        "trend-led",
+        "affordable",
+        "layering",
+        "streetwear"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "002/123/456-BL",
+      "Name": "Men's Slim Fit Chinos",
+      "Description": "Classic slim fit chinos with a slight stretch for added comfort.",
+      "Core Features": "98% cotton, 2% elastane; zip fly; front and back pockets",
+      "Marketing Tags": [
+        "classic",
+        "comfortable",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": 29.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "003/789/123-GR",
+      "Name": "Kids' Graphic T-Shirt",
+      "Description": "Fun graphic T-shirt for kids featuring playful prints and vibrant colors.",
+      "Core Features": "100% cotton; crew neck; regular fit; machine washable",
+      "Marketing Tags": [
+        "fun",
+        "colorful",
+        "casual",
+        "comfortable"
+      ],
+      "Price & Currency": {
+        "MSRP": 15.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "004/456/789-RD",
+      "Name": "Women's Join Life Organic Cotton Dress",
+      "Description": "Elegant midi dress crafted from organic cotton with a flattering silhouette.",
+      "Core Features": "100% organic cotton; V-neck; button front; midi length",
+      "Marketing Tags": [
+        "sustainable",
+        "elegant",
+        "organic",
+        "seasonal"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "accessibility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "005/123/456-BK",
+      "Name": "Men's Casual Leather Sneakers",
+      "Description": "Stylish leather sneakers with a minimalist design, suitable for everyday wear.",
+      "Core Features": "100% leather upper; rubber sole; lace-up closure",
+      "Marketing Tags": [
+        "stylish",
+        "minimalist",
+        "comfortable",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 69.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "006/789/123-YL",
+      "Name": "Kids' Yellow Raincoat",
+      "Description": "Bright and cheerful raincoat for kids, perfect for rainy days.",
+      "Core Features": "Water-resistant polyester; hooded; snap button closure",
+      "Marketing Tags": [
+        "water-resistant",
+        "colorful",
+        "practical",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "007/456/789-PK",
+      "Name": "Women's TRF Oversized Hoodie",
+      "Description": "Comfy oversized hoodie with a trendy streetwear vibe, perfect for casual outings.",
+      "Core Features": "80% cotton, 20% polyester; kangaroo pocket; drawstring hood",
+      "Marketing Tags": [
+        "comfy",
+        "streetwear",
+        "oversized",
+        "casual"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": 29.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "008/123/456-WH",
+      "Name": "Men's Classic White Shirt",
+      "Description": "Timeless white shirt with a modern fit, suitable for both formal and casual settings.",
+      "Core Features": "100% cotton; button-down collar; regular fit",
+      "Marketing Tags": [
+        "timeless",
+        "versatile",
+        "classic",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "009/789/123-OR",
+      "Name": "Kids' Orange Puffer Vest",
+      "Description": "Warm and stylish puffer vest for kids, ideal for layering during cooler months.",
+      "Core Features": "Polyester fill; zip closure; sleeveless",
+      "Marketing Tags": [
+        "warm",
+        "stylish",
+        "layering",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "010/456/789-GR",
+      "Name": "Women's Join Life Linen Blend Pants",
+      "Description": "Relaxed fit linen blend pants, perfect for a chic and sustainable wardrobe.",
+      "Core Features": "55% linen, 45% cotton; elastic waistband; wide leg",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "relaxed",
+        "breathable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": 39.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "011/123/456-BL",
+      "Name": "Men's Knit Beanie",
+      "Description": "Cozy knit beanie with a classic fit, ideal for cold weather.",
+      "Core Features": "100% acrylic; ribbed knit; one size fits all",
+      "Marketing Tags": [
+        "cozy",
+        "classic",
+        "warm",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "012/789/123-WH",
+      "Name": "Kids' White Sneakers",
+      "Description": "Stylish white sneakers for kids, offering comfort and durability.",
+      "Core Features": "Synthetic upper; rubber sole; lace-up",
+      "Marketing Tags": [
+        "stylish",
+        "durable",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "013/456/789-BL",
+      "Name": "Women's TRF High Waist Jeans",
+      "Description": "High-waisted jeans with a skinny fit, perfect for a modern look.",
+      "Core Features": "98% cotton, 2% elastane; zip fly; five-pocket style",
+      "Marketing Tags": [
+        "modern",
+        "high-waisted",
+        "skinny",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 45.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "014/123/456-GR",
+      "Name": "Men's Join Life Recycled Polyester Jacket",
+      "Description": "Eco-friendly jacket crafted from recycled polyester, combining style and sustainability.",
+      "Core Features": "100% recycled polyester; zip closure; front pockets",
+      "Marketing Tags": [
+        "sustainable",
+        "stylish",
+        "eco-friendly",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 79.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life FW24"
+    },
+    {
+      "Product ID": "015/789/123-BK",
+      "Name": "Kids' Black Joggers",
+      "Description": "Comfortable joggers for kids, designed for play and relaxation.",
+      "Core Features": "Cotton blend; elastic waistband; side pockets",
+      "Marketing Tags": [
+        "comfortable",
+        "durable",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 20.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "016/456/789-RD",
+      "Name": "Women's TRF Velvet Mini Skirt",
+      "Description": "Luxurious velvet mini skirt with a hint of stretch, perfect for evening outings.",
+      "Core Features": "95% polyester, 5% elastane; zip closure; mini length",
+      "Marketing Tags": [
+        "luxurious",
+        "evening",
+        "trendy",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": 25.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "017/123/456-BL",
+      "Name": "Men's Denim Jacket",
+      "Description": "Classic denim jacket with a modern twist, featuring a slim fit and distressed details.",
+      "Core Features": "100% cotton; button front; chest pockets",
+      "Marketing Tags": [
+        "classic",
+        "modern",
+        "distressed",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": 49.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "018/789/123-PK",
+      "Name": "Kids' Pink Hoodie",
+      "Description": "Soft and cozy pink hoodie for kids, perfect for everyday wear.",
+      "Core Features": "Cotton blend; kangaroo pocket; hooded",
+      "Marketing Tags": [
+        "cozy",
+        "soft",
+        "casual",
+        "comfortable"
+      ],
+      "Price & Currency": {
+        "MSRP": 22.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "019/456/789-WH",
+      "Name": "Women's Join Life Organic Cotton T-Shirt",
+      "Description": "Basic organic cotton T-shirt, a wardrobe staple with a sustainable focus.",
+      "Core Features": "100% organic cotton; crew neck; regular fit",
+      "Marketing Tags": [
+        "sustainable",
+        "basic",
+        "organic",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "accessibility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "020/123/456-BK",
+      "Name": "Men's Leather Belt",
+      "Description": "Classic leather belt with a sleek buckle, suitable for both casual and formal outfits.",
+      "Core Features": "100% leather; metal buckle; adjustable length",
+      "Marketing Tags": [
+        "classic",
+        "versatile",
+        "durable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "021/789/123-GR",
+      "Name": "Kids' Green Puffer Jacket",
+      "Description": "Warm and cozy puffer jacket for kids, ideal for winter adventures.",
+      "Core Features": "Polyester fill; zip closure; hooded",
+      "Marketing Tags": [
+        "warm",
+        "cozy",
+        "durable",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 45.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "022/456/789-BL",
+      "Name": "Women's TRF Graphic Sweatshirt",
+      "Description": "Trendy graphic sweatshirt with a relaxed fit, perfect for casual outings.",
+      "Core Features": "80% cotton, 20% polyester; ribbed cuffs; relaxed fit",
+      "Marketing Tags": [
+        "trendy",
+        "graphic",
+        "relaxed",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": 29.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "023/123/456-RD",
+      "Name": "Men's Red Plaid Shirt",
+      "Description": "Classic plaid shirt with a modern fit, suitable for layering or standalone.",
+      "Core Features": "100% cotton; button front; chest pocket",
+      "Marketing Tags": [
+        "classic",
+        "plaid",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "024/789/123-BK",
+      "Name": "Kids' Black Boots",
+      "Description": "Durable black boots for kids, perfect for outdoor play and adventures.",
+      "Core Features": "Synthetic upper; rubber sole; lace-up",
+      "Marketing Tags": [
+        "durable",
+        "comfortable",
+        "stylish",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "025/456/789-PK",
+      "Name": "Women's Join Life Recycled Polyester Top",
+      "Description": "Eco-friendly top crafted from recycled polyester with a chic design.",
+      "Core Features": "100% recycled polyester; scoop neck; short sleeves",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "eco-friendly",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "026/123/456-BL",
+      "Name": "Men's Wool Blend Coat",
+      "Description": "Elegant wool blend coat with a tailored fit, perfect for formal occasions.",
+      "Core Features": "50% wool, 50% polyester; button front; fully lined",
+      "Marketing Tags": [
+        "elegant",
+        "tailored",
+        "formal",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 99.9,
+        "SalePrice": 79.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "027/789/123-WH",
+      "Name": "Kids' White Polo Shirt",
+      "Description": "Classic white polo shirt for kids, offering comfort and style.",
+      "Core Features": "100% cotton; button placket; ribbed collar",
+      "Marketing Tags": [
+        "classic",
+        "comfortable",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "028/456/789-BL",
+      "Name": "Women's TRF Faux Leather Jacket",
+      "Description": "Chic faux leather jacket with a biker-inspired design, perfect for edgy looks.",
+      "Core Features": "100% polyurethane; zip closure; side pockets",
+      "Marketing Tags": [
+        "chic",
+        "edgy",
+        "biker",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": 49.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "029/123/456-GY",
+      "Name": "Men's Grey Sweatpants",
+      "Description": "Comfortable and versatile grey sweatpants, perfect for lounging or workouts.",
+      "Core Features": "Cotton blend; elastic waistband; side pockets",
+      "Marketing Tags": [
+        "comfortable",
+        "versatile",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "030/789/123-BL",
+      "Name": "Kids' Blue Denim Shorts",
+      "Description": "Stylish denim shorts for kids, perfect for summer adventures.",
+      "Core Features": "100% cotton; zip fly; five-pocket style",
+      "Marketing Tags": [
+        "stylish",
+        "comfortable",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 22.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "031/456/789-WH",
+      "Name": "Women's Join Life Linen Shirt",
+      "Description": "Breathable linen shirt with a relaxed fit, perfect for a sustainable wardrobe.",
+      "Core Features": "100% linen; button front; relaxed fit",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "relaxed",
+        "chic"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "032/123/456-BK",
+      "Name": "Men's Black Bomber Jacket",
+      "Description": "Trendy bomber jacket with a sleek design, suitable for casual and semi-formal settings.",
+      "Core Features": "100% polyester; zip closure; ribbed cuffs",
+      "Marketing Tags": [
+        "trendy",
+        "sleek",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 69.9,
+        "SalePrice": 59.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "033/789/123-RD",
+      "Name": "Kids' Red Quilted Jacket",
+      "Description": "Warm quilted jacket for kids, perfect for chilly days.",
+      "Core Features": "Polyester fill; button closure; front pockets",
+      "Marketing Tags": [
+        "warm",
+        "quilted",
+        "stylish",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "034/456/789-BL",
+      "Name": "Women's TRF Distressed Jeans",
+      "Description": "Fashion-forward distressed jeans with a skinny fit, perfect for casual outings.",
+      "Core Features": "98% cotton, 2% elastane; zip fly; distressed details",
+      "Marketing Tags": [
+        "fashion-forward",
+        "distressed",
+        "skinny",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": 39.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "035/123/456-GR",
+      "Name": "Men's Join Life Organic Cotton Sweatshirt",
+      "Description": "Sustainable sweatshirt crafted from organic cotton, offering comfort and style.",
+      "Core Features": "100% organic cotton; ribbed cuffs; regular fit",
+      "Marketing Tags": [
+        "sustainable",
+        "comfortable",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life FW24"
+    },
+    {
+      "Product ID": "036/789/123-BK",
+      "Name": "Kids' Black Leggings",
+      "Description": "Comfortable black leggings for kids, perfect for play and everyday wear.",
+      "Core Features": "Cotton blend; elastic waistband; full length",
+      "Marketing Tags": [
+        "comfortable",
+        "versatile",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 15.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "037/456/789-PK",
+      "Name": "Women's TRF Cropped Sweater",
+      "Description": "Trendy cropped sweater with a relaxed fit, perfect for layering.",
+      "Core Features": "80% cotton, 20% polyester; ribbed hem; relaxed fit",
+      "Marketing Tags": [
+        "trendy",
+        "cropped",
+        "layering",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": 29.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "038/123/456-WH",
+      "Name": "Men's White Henley Shirt",
+      "Description": "Classic Henley shirt with a modern fit, offering versatility and comfort.",
+      "Core Features": "100% cotton; button placket; regular fit",
+      "Marketing Tags": [
+        "classic",
+        "versatile",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "039/789/123-BL",
+      "Name": "Kids' Blue Hooded Jacket",
+      "Description": "Stylish hooded jacket for kids, perfect for outdoor play.",
+      "Core Features": "Polyester; zip closure; hooded",
+      "Marketing Tags": [
+        "stylish",
+        "practical",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "040/456/789-RD",
+      "Name": "Women's Join Life Recycled Polyester Dress",
+      "Description": "Eco-friendly dress crafted from recycled polyester, featuring a chic design.",
+      "Core Features": "100% recycled polyester; V-neck; midi length",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "eco-friendly",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "041/123/456-BL",
+      "Name": "Men's Blue Puffer Jacket",
+      "Description": "Warm and trendy puffer jacket, ideal for winter weather.",
+      "Core Features": "Polyester fill; zip closure; hooded",
+      "Marketing Tags": [
+        "warm",
+        "trendy",
+        "stylish",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 79.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "042/789/123-GR",
+      "Name": "Kids' Green Cargo Pants",
+      "Description": "Durable cargo pants for kids, perfect for outdoor adventures.",
+      "Core Features": "Cotton blend; elastic waistband; side pockets",
+      "Marketing Tags": [
+        "durable",
+        "practical",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "043/456/789-BK",
+      "Name": "Women's TRF Faux Fur Coat",
+      "Description": "Luxurious faux fur coat with a chic design, perfect for winter outings.",
+      "Core Features": "100% polyester; open front; fully lined",
+      "Marketing Tags": [
+        "luxurious",
+        "chic",
+        "trendy",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 89.9,
+        "SalePrice": 69.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "044/123/456-WH",
+      "Name": "Men's White Linen Shirt",
+      "Description": "Breathable linen shirt with a classic fit, perfect for summer.",
+      "Core Features": "100% linen; button front; regular fit",
+      "Marketing Tags": [
+        "breathable",
+        "classic",
+        "summer",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "045/789/123-BL",
+      "Name": "Kids' Blue Rain Boots",
+      "Description": "Waterproof rain boots for kids, perfect for rainy days.",
+      "Core Features": "Synthetic upper; rubber sole; pull-on style",
+      "Marketing Tags": [
+        "waterproof",
+        "durable",
+        "practical",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "046/456/789-GR",
+      "Name": "Women's Join Life Organic Cotton Leggings",
+      "Description": "Sustainable leggings crafted from organic cotton, offering comfort and style.",
+      "Core Features": "95% organic cotton, 5% elastane; elastic waistband; full length",
+      "Marketing Tags": [
+        "sustainable",
+        "comfortable",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "047/123/456-BK",
+      "Name": "Men's Black Chinos",
+      "Description": "Versatile black chinos with a slim fit, suitable for both casual and formal occasions.",
+      "Core Features": "98% cotton, 2% elastane; zip fly; front and back pockets",
+      "Marketing Tags": [
+        "versatile",
+        "slim fit",
+        "classic",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "048/789/123-WH",
+      "Name": "Kids' White Sandals",
+      "Description": "Comfortable and stylish white sandals for kids, perfect for summer.",
+      "Core Features": "Synthetic upper; rubber sole; adjustable straps",
+      "Marketing Tags": [
+        "comfortable",
+        "stylish",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "049/456/789-BL",
+      "Name": "Women's TRF Denim Skirt",
+      "Description": "Trendy denim skirt with a high-waisted fit, perfect for casual outings.",
+      "Core Features": "100% cotton; zip fly; five-pocket style",
+      "Marketing Tags": [
+        "trendy",
+        "high-waisted",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "050/123/456-GY",
+      "Name": "Men's Grey Hoodie",
+      "Description": "Comfortable grey hoodie with a classic fit, perfect for layering.",
+      "Core Features": "Cotton blend; kangaroo pocket; drawstring hood",
+      "Marketing Tags": [
+        "comfortable",
+        "classic",
+        "layering",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": 29.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "051/789/123-BK",
+      "Name": "Kids' Black Graphic T-Shirt",
+      "Description": "Fun graphic T-shirt for kids, featuring playful prints and vibrant colors.",
+      "Core Features": "100% cotton; crew neck; regular fit; machine washable",
+      "Marketing Tags": [
+        "fun",
+        "colorful",
+        "casual",
+        "comfortable"
+      ],
+      "Price & Currency": {
+        "MSRP": 15.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "052/456/789-BL",
+      "Name": "Women's Join Life Recycled Polyester Blouse",
+      "Description": "Eco-friendly blouse crafted from recycled polyester, featuring a chic design.",
+      "Core Features": "100% recycled polyester; button front; regular fit",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "eco-friendly",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "053/123/456-BK",
+      "Name": "Men's Black Trench Coat",
+      "Description": "Classic trench coat with a tailored fit, perfect for formal occasions.",
+      "Core Features": "50% wool, 50% polyester; button front; fully lined",
+      "Marketing Tags": [
+        "classic",
+        "tailored",
+        "formal",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 99.9,
+        "SalePrice": 79.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "054/789/123-WH",
+      "Name": "Kids' White Sweatshirt",
+      "Description": "Soft and comfortable white sweatshirt for kids, perfect for casual wear.",
+      "Core Features": "Cotton blend; ribbed cuffs; regular fit",
+      "Marketing Tags": [
+        "soft",
+        "comfortable",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "055/456/789-GR",
+      "Name": "Women's TRF Oversized T-Shirt",
+      "Description": "Trendy oversized T-shirt with a relaxed fit, perfect for casual outings.",
+      "Core Features": "100% cotton; crew neck; relaxed fit",
+      "Marketing Tags": [
+        "trendy",
+        "oversized",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "056/123/456-RD",
+      "Name": "Men's Red Puffer Vest",
+      "Description": "Stylish puffer vest with a sleek design, perfect for layering during cooler months.",
+      "Core Features": "Polyester fill; zip closure; sleeveless",
+      "Marketing Tags": [
+        "stylish",
+        "sleek",
+        "layering",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "057/789/123-BL",
+      "Name": "Kids' Blue Denim Jacket",
+      "Description": "Classic denim jacket for kids, perfect for layering and casual wear.",
+      "Core Features": "100% cotton; button front; chest pockets",
+      "Marketing Tags": [
+        "classic",
+        "layering",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "058/456/789-BL",
+      "Name": "Women's Join Life Organic Cotton Blouse",
+      "Description": "Sustainable blouse crafted from organic cotton, offering comfort and style.",
+      "Core Features": "100% organic cotton; button front; regular fit",
+      "Marketing Tags": [
+        "sustainable",
+        "comfortable",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "059/123/456-BK",
+      "Name": "Men's Black Leather Jacket",
+      "Description": "Classic leather jacket with a modern fit, perfect for a stylish look.",
+      "Core Features": "100% leather; zip closure; side pockets",
+      "Marketing Tags": [
+        "classic",
+        "stylish",
+        "durable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 129.9,
+        "SalePrice": 99.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "060/789/123-WH",
+      "Name": "Kids' White Sneakers",
+      "Description": "Stylish white sneakers for kids, offering comfort and durability.",
+      "Core Features": "Synthetic upper; rubber sole; lace-up",
+      "Marketing Tags": [
+        "stylish",
+        "durable",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "061/456/789-BK",
+      "Name": "Women's TRF High Waisted Shorts",
+      "Description": "Trendy high-waisted shorts with a relaxed fit, perfect for summer outings.",
+      "Core Features": "100% cotton; zip fly; five-pocket style",
+      "Marketing Tags": [
+        "trendy",
+        "high-waisted",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "062/123/456-WH",
+      "Name": "Men's White T-Shirt",
+      "Description": "Classic white T-shirt with a modern fit, offering versatility and comfort.",
+      "Core Features": "100% cotton; crew neck; regular fit",
+      "Marketing Tags": [
+        "classic",
+        "versatile",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "063/789/123-GR",
+      "Name": "Kids' Green Sweatshirt",
+      "Description": "Soft and cozy green sweatshirt for kids, perfect for casual wear.",
+      "Core Features": "Cotton blend; ribbed cuffs; regular fit",
+      "Marketing Tags": [
+        "soft",
+        "cozy",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "064/456/789-RD",
+      "Name": "Women's Join Life Linen Blend Dress",
+      "Description": "Sustainable dress crafted from a linen blend, offering a chic design.",
+      "Core Features": "55% linen, 45% cotton; V-neck; midi length",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "eco-friendly",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "065/123/456-BL",
+      "Name": "Men's Blue Denim Jeans",
+      "Description": "Classic denim jeans with a slim fit, offering comfort and style.",
+      "Core Features": "98% cotton, 2% elastane; zip fly; five-pocket style",
+      "Marketing Tags": [
+        "classic",
+        "slim fit",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "066/789/123-BK",
+      "Name": "Kids' Black Joggers",
+      "Description": "Comfortable joggers for kids, designed for play and relaxation.",
+      "Core Features": "Cotton blend; elastic waistband; side pockets",
+      "Marketing Tags": [
+        "comfortable",
+        "durable",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 20.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "067/456/789-PK",
+      "Name": "Women's TRF Graphic T-Shirt",
+      "Description": "Trendy graphic T-shirt with a relaxed fit, perfect for casual outings.",
+      "Core Features": "100% cotton; crew neck; relaxed fit",
+      "Marketing Tags": [
+        "trendy",
+        "graphic",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "068/123/456-BK",
+      "Name": "Men's Black Cargo Shorts",
+      "Description": "Versatile cargo shorts with a relaxed fit, perfect for casual wear.",
+      "Core Features": "100% cotton; zip fly; side pockets",
+      "Marketing Tags": [
+        "versatile",
+        "relaxed",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "069/789/123-WH",
+      "Name": "Kids' White Polo Shirt",
+      "Description": "Classic white polo shirt for kids, offering comfort and style.",
+      "Core Features": "100% cotton; button placket; ribbed collar",
+      "Marketing Tags": [
+        "classic",
+        "comfortable",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "070/456/789-BL",
+      "Name": "Women's Join Life Recycled Polyester Top",
+      "Description": "Eco-friendly top crafted from recycled polyester with a chic design.",
+      "Core Features": "100% recycled polyester; scoop neck; short sleeves",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "eco-friendly",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "071/123/456-RD",
+      "Name": "Men's Red Plaid Shirt",
+      "Description": "Classic plaid shirt with a modern fit, suitable for layering or standalone.",
+      "Core Features": "100% cotton; button front; chest pocket",
+      "Marketing Tags": [
+        "classic",
+        "plaid",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "072/789/123-BK",
+      "Name": "Kids' Black Boots",
+      "Description": "Durable black boots for kids, perfect for outdoor play and adventures.",
+      "Core Features": "Synthetic upper; rubber sole; lace-up",
+      "Marketing Tags": [
+        "durable",
+        "comfortable",
+        "stylish",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "073/456/789-RD",
+      "Name": "Women's TRF Velvet Mini Skirt",
+      "Description": "Luxurious velvet mini skirt with a hint of stretch, perfect for evening outings.",
+      "Core Features": "95% polyester, 5% elastane; zip closure; mini length",
+      "Marketing Tags": [
+        "luxurious",
+        "evening",
+        "trendy",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": 25.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "074/123/456-BL",
+      "Name": "Men's Denim Jacket",
+      "Description": "Classic denim jacket with a modern twist, featuring a slim fit and distressed details.",
+      "Core Features": "100% cotton; button front; chest pockets",
+      "Marketing Tags": [
+        "classic",
+        "modern",
+        "distressed",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": 49.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "075/789/123-PK",
+      "Name": "Kids' Pink Hoodie",
+      "Description": "Soft and cozy pink hoodie for kids, perfect for everyday wear.",
+      "Core Features": "Cotton blend; kangaroo pocket; hooded",
+      "Marketing Tags": [
+        "cozy",
+        "soft",
+        "casual",
+        "comfortable"
+      ],
+      "Price & Currency": {
+        "MSRP": 22.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "076/456/789-WH",
+      "Name": "Women's Join Life Organic Cotton T-Shirt",
+      "Description": "Basic organic cotton T-shirt, a wardrobe staple with a sustainable focus.",
+      "Core Features": "100% organic cotton; crew neck; regular fit",
+      "Marketing Tags": [
+        "sustainable",
+        "basic",
+        "organic",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "accessibility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "077/123/456-BK",
+      "Name": "Men's Leather Belt",
+      "Description": "Classic leather belt with a sleek buckle, suitable for both casual and formal outfits.",
+      "Core Features": "100% leather; metal buckle; adjustable length",
+      "Marketing Tags": [
+        "classic",
+        "versatile",
+        "durable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "078/789/123-GR",
+      "Name": "Kids' Green Puffer Jacket",
+      "Description": "Warm and cozy puffer jacket for kids, ideal for winter adventures.",
+      "Core Features": "Polyester fill; zip closure; hooded",
+      "Marketing Tags": [
+        "warm",
+        "cozy",
+        "durable",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 45.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "079/456/789-BL",
+      "Name": "Women's TRF Graphic Sweatshirt",
+      "Description": "Trendy graphic sweatshirt with a relaxed fit, perfect for casual outings.",
+      "Core Features": "80% cotton, 20% polyester; ribbed cuffs; relaxed fit",
+      "Marketing Tags": [
+        "trendy",
+        "graphic",
+        "relaxed",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": 29.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "080/123/456-RD",
+      "Name": "Men's Red Plaid Shirt",
+      "Description": "Classic plaid shirt with a modern fit, suitable for layering or standalone.",
+      "Core Features": "100% cotton; button front; chest pocket",
+      "Marketing Tags": [
+        "classic",
+        "plaid",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "081/789/123-BK",
+      "Name": "Kids' Black Boots",
+      "Description": "Durable black boots for kids, perfect for outdoor play and adventures.",
+      "Core Features": "Synthetic upper; rubber sole; lace-up",
+      "Marketing Tags": [
+        "durable",
+        "comfortable",
+        "stylish",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "082/456/789-PK",
+      "Name": "Women's Join Life Recycled Polyester Top",
+      "Description": "Eco-friendly top crafted from recycled polyester with a chic design.",
+      "Core Features": "100% recycled polyester; scoop neck; short sleeves",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "eco-friendly",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "083/123/456-BL",
+      "Name": "Men's Wool Blend Coat",
+      "Description": "Elegant wool blend coat with a tailored fit, perfect for formal occasions.",
+      "Core Features": "50% wool, 50% polyester; button front; fully lined",
+      "Marketing Tags": [
+        "elegant",
+        "tailored",
+        "formal",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 99.9,
+        "SalePrice": 79.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "084/789/123-WH",
+      "Name": "Kids' White Polo Shirt",
+      "Description": "Classic white polo shirt for kids, offering comfort and style.",
+      "Core Features": "100% cotton; button placket; ribbed collar",
+      "Marketing Tags": [
+        "classic",
+        "comfortable",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Spring 2024"
+    },
+    {
+      "Product ID": "085/456/789-BL",
+      "Name": "Women's TRF Faux Leather Jacket",
+      "Description": "Chic faux leather jacket with a biker-inspired design, perfect for edgy looks.",
+      "Core Features": "100% polyurethane; zip closure; side pockets",
+      "Marketing Tags": [
+        "chic",
+        "edgy",
+        "biker",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": 49.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "086/123/456-GY",
+      "Name": "Men's Grey Sweatpants",
+      "Description": "Comfortable and versatile grey sweatpants, perfect for lounging or workouts.",
+      "Core Features": "Cotton blend; elastic waistband; side pockets",
+      "Marketing Tags": [
+        "comfortable",
+        "versatile",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 25.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "087/789/123-BL",
+      "Name": "Kids' Blue Denim Shorts",
+      "Description": "Stylish denim shorts for kids, perfect for summer adventures.",
+      "Core Features": "100% cotton; zip fly; five-pocket style",
+      "Marketing Tags": [
+        "stylish",
+        "comfortable",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 22.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Summer 2024"
+    },
+    {
+      "Product ID": "088/456/789-WH",
+      "Name": "Women's Join Life Linen Shirt",
+      "Description": "Breathable linen shirt with a relaxed fit, perfect for a sustainable wardrobe.",
+      "Core Features": "100% linen; button front; relaxed fit",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "relaxed",
+        "chic"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "089/123/456-BK",
+      "Name": "Men's Black Bomber Jacket",
+      "Description": "Trendy bomber jacket with a sleek design, suitable for casual and semi-formal settings.",
+      "Core Features": "100% polyester; zip closure; ribbed cuffs",
+      "Marketing Tags": [
+        "trendy",
+        "sleek",
+        "versatile",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 69.9,
+        "SalePrice": 59.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "090/789/123-RD",
+      "Name": "Kids' Red Quilted Jacket",
+      "Description": "Warm quilted jacket for kids, perfect for chilly days.",
+      "Core Features": "Polyester fill; button closure; front pockets",
+      "Marketing Tags": [
+        "warm",
+        "quilted",
+        "stylish",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "091/456/789-BL",
+      "Name": "Women's TRF Distressed Jeans",
+      "Description": "Fashion-forward distressed jeans with a skinny fit, perfect for casual outings.",
+      "Core Features": "98% cotton, 2% elastane; zip fly; distressed details",
+      "Marketing Tags": [
+        "fashion-forward",
+        "distressed",
+        "skinny",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": 39.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "092/123/456-GR",
+      "Name": "Men's Join Life Organic Cotton Sweatshirt",
+      "Description": "Sustainable sweatshirt crafted from organic cotton, offering comfort and style.",
+      "Core Features": "100% organic cotton; ribbed cuffs; regular fit",
+      "Marketing Tags": [
+        "sustainable",
+        "comfortable",
+        "stylish",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 49.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life FW24"
+    },
+    {
+      "Product ID": "093/789/123-BK",
+      "Name": "Kids' Black Leggings",
+      "Description": "Comfortable black leggings for kids, perfect for play and everyday wear.",
+      "Core Features": "Cotton blend; elastic waistband; full length",
+      "Marketing Tags": [
+        "comfortable",
+        "versatile",
+        "casual",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 15.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "094/456/789-PK",
+      "Name": "Women's TRF Cropped Sweater",
+      "Description": "Trendy cropped sweater with a relaxed fit, perfect for layering.",
+      "Core Features": "80% cotton, 20% polyester; ribbed hem; relaxed fit",
+      "Marketing Tags": [
+        "trendy",
+        "cropped",
+        "layering",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 39.9,
+        "SalePrice": 29.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "095/123/456-WH",
+      "Name": "Men's White Henley Shirt",
+      "Description": "Classic Henley shirt with a modern fit, offering versatility and comfort.",
+      "Core Features": "100% cotton; button placket; regular fit",
+      "Marketing Tags": [
+        "classic",
+        "versatile",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fast-fashion seekers",
+      "Brand Values": [
+        "accessibility",
+        "speed-to-market"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "096/789/123-BL",
+      "Name": "Kids' Blue Hooded Jacket",
+      "Description": "Stylish hooded jacket for kids, perfect for outdoor play.",
+      "Core Features": "Polyester; zip closure; hooded",
+      "Marketing Tags": [
+        "stylish",
+        "practical",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "097/456/789-RD",
+      "Name": "Women's Join Life Recycled Polyester Dress",
+      "Description": "Eco-friendly dress crafted from recycled polyester, featuring a chic design.",
+      "Core Features": "100% recycled polyester; V-neck; midi length",
+      "Marketing Tags": [
+        "sustainable",
+        "chic",
+        "eco-friendly",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "eco-aware shoppers",
+      "Brand Values": [
+        "sustainability",
+        "trend agility"
+      ],
+      "Collection/Season": "Join Life SS24"
+    },
+    {
+      "Product ID": "098/123/456-BL",
+      "Name": "Men's Blue Puffer Jacket",
+      "Description": "Warm and trendy puffer jacket, ideal for winter weather.",
+      "Core Features": "Polyester fill; zip closure; hooded",
+      "Marketing Tags": [
+        "warm",
+        "trendy",
+        "stylish",
+        "practical"
+      ],
+      "Price & Currency": {
+        "MSRP": 79.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban style enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    },
+    {
+      "Product ID": "099/789/123-GR",
+      "Name": "Kids' Green Cargo Pants",
+      "Description": "Durable cargo pants for kids, perfect for outdoor adventures.",
+      "Core Features": "Cotton blend; elastic waistband; side pockets",
+      "Marketing Tags": [
+        "durable",
+        "practical",
+        "comfortable",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 29.9,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "parents seeking value",
+      "Brand Values": [
+        "accessibility",
+        "trend agility"
+      ],
+      "Collection/Season": "Fall 2024"
+    },
+    {
+      "Product ID": "100/456/789-BK",
+      "Name": "Women's TRF Faux Fur Coat",
+      "Description": "Luxurious faux fur coat with a chic design, perfect for winter outings.",
+      "Core Features": "100% polyester; open front; fully lined",
+      "Marketing Tags": [
+        "luxurious",
+        "chic",
+        "trendy",
+        "affordable"
+      ],
+      "Price & Currency": {
+        "MSRP": 89.9,
+        "SalePrice": 69.9,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "youth streetwear enthusiasts",
+      "Brand Values": [
+        "trend agility",
+        "accessibility"
+      ],
+      "Collection/Season": "Winter 2024"
+    }
+  ]
+}

@@ -1,0 +1,1641 @@
+{
+  "brand": "gucci",
+  "generated_at": "2025-07-14T00:59:28.405568",
+  "products": [
+    {
+      "Product ID": "645213 A7M0N 1000",
+      "Name": "Gucci GG Marmont Leather Belt",
+      "Description": "A versatile black leather belt with the iconic GG Marmont buckle.",
+      "Core Features": "Leather; GG buckle; 3.7 cm width; Made in Italy.",
+      "Marketing Tags": [
+        "luxury",
+        "craftsmanship",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 480.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage",
+        "innovation"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "474575 G9VWT 1078",
+      "Name": "Gucci Ace Embroidered Sneaker",
+      "Description": "Low-top sneaker with iconic Gucci bee embroidery.",
+      "Core Features": "White leather; Gucci bee embroidery; rubber sole; lace-up closure.",
+      "Marketing Tags": [
+        "luxury",
+        "iconic",
+        "trendy"
+      ],
+      "Price & Currency": {
+        "MSRP": 620.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Resort 2023"
+    },
+    {
+      "Product ID": "598184 H9D0N 1000",
+      "Name": "Gucci Horsebit 1955 Shoulder Bag",
+      "Description": "A timeless black leather bag featuring the classic Gucci horsebit detail.",
+      "Core Features": "Black leather; horsebit detail; adjustable strap; 25 x 18 x 8 cm.",
+      "Marketing Tags": [
+        "luxury",
+        "timeless",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 2650.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "Limited Edition",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Archive Reissue"
+    },
+    {
+      "Product ID": "602278 XJB1L 9098",
+      "Name": "Gucci GG Wool Scarf",
+      "Description": "Soft wool scarf with GG pattern, perfect for cold weather.",
+      "Core Features": "Wool; GG pattern; fringed ends; 180 x 30 cm.",
+      "Marketing Tags": [
+        "luxury",
+        "seasonal",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 520.0,
+        "SalePrice": 470.0,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "innovation"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "645452 J8400 8064",
+      "Name": "Gucci GG Supreme Sling Bag",
+      "Description": "Compact sling bag with GG Supreme canvas and leather trim.",
+      "Core Features": "GG Supreme canvas; leather trim; zipper closure; adjustable strap.",
+      "Marketing Tags": [
+        "luxury",
+        "compact",
+        "trendy"
+      ],
+      "Price & Currency": {
+        "MSRP": 1200.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "496096 XDBBR 8745",
+      "Name": "Gucci Princetown Leather Slipper",
+      "Description": "Signature leather slipper with fur lining and horsebit detail.",
+      "Core Features": "Leather; fur lining; horsebit detail; slip-on style.",
+      "Marketing Tags": [
+        "luxury",
+        "comfortable",
+        "iconic"
+      ],
+      "Price & Currency": {
+        "MSRP": 995.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "662334 GYD00 8077",
+      "Name": "Gucci GG Marmont Mini Bag",
+      "Description": "Mini bag in beige leather with the GG Marmont emblem.",
+      "Core Features": "Leather; GG Marmont emblem; chain strap; 16 x 10 x 5 cm.",
+      "Marketing Tags": [
+        "luxury",
+        "iconic",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 1590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Summer 2023"
+    },
+    {
+      "Product ID": "421882 KQWDT 8609",
+      "Name": "Gucci GG Canvas Baseball Cap",
+      "Description": "Baseball cap in GG canvas with adjustable strap.",
+      "Core Features": "Canvas; GG pattern; adjustable strap; cotton lining.",
+      "Marketing Tags": [
+        "luxury",
+        "trendy",
+        "casual"
+      ],
+      "Price & Currency": {
+        "MSRP": 370.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "innovation"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "368783 J8400 1000",
+      "Name": "Gucci GG Leather Wallet",
+      "Description": "Compact GG leather wallet with multiple card slots.",
+      "Core Features": "Leather; GG logo; multiple card slots; coin pocket.",
+      "Marketing Tags": [
+        "luxury",
+        "compact",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "648934 H9D0T 1000",
+      "Name": "Gucci GG Wool Knit Hat",
+      "Description": "Warm wool knit hat with GG logo detail.",
+      "Core Features": "Wool; GG logo; ribbed knit; one size fits all.",
+      "Marketing Tags": [
+        "luxury",
+        "seasonal",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 350.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "innovation"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "681120 J8D00 8064",
+      "Name": "Gucci GG Supreme Duffel Bag",
+      "Description": "Large duffel bag with GG Supreme canvas and leather accents.",
+      "Core Features": "GG Supreme canvas; leather accents; zipper closure; multiple pockets.",
+      "Marketing Tags": [
+        "luxury",
+        "spacious",
+        "travel"
+      ],
+      "Price & Currency": {
+        "MSRP": 2400.0,
+        "SalePrice": 2200.0,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Summer 2023"
+    },
+    {
+      "Product ID": "604292 HVK00 1000",
+      "Name": "Gucci Interlocking G Watch",
+      "Description": "Elegant watch featuring the interlocking G motif on the dial.",
+      "Core Features": "Stainless steel; quartz movement; 36 mm diameter; water resistant.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "timeless"
+      ],
+      "Price & Currency": {
+        "MSRP": 1200.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage",
+        "innovation"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "602953 J8400 1000",
+      "Name": "Gucci GG Leather Card Holder",
+      "Description": "Slim leather card holder with GG logo detail.",
+      "Core Features": "Leather; GG logo; multiple card slots; slim design.",
+      "Marketing Tags": [
+        "luxury",
+        "compact",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 320.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "422766 J8400 1000",
+      "Name": "Gucci GG Leather Gloves",
+      "Description": "Elegant leather gloves with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; lined with cashmere.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "seasonal"
+      ],
+      "Price & Currency": {
+        "MSRP": 690.0,
+        "SalePrice": 620.0,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "619315 KQWDT 8609",
+      "Name": "Gucci GG Canvas Tote Bag",
+      "Description": "Spacious tote bag in GG canvas with leather trim.",
+      "Core Features": "GG canvas; leather trim; spacious interior; magnetic closure.",
+      "Marketing Tags": [
+        "luxury",
+        "spacious",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Summer 2023"
+    },
+    {
+      "Product ID": "470270 J8400 1000",
+      "Name": "Gucci GG Leather Keychain",
+      "Description": "Chic leather keychain with GG logo detail.",
+      "Core Features": "Leather; GG logo; metal ring; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "compact",
+        "chic"
+      ],
+      "Price & Currency": {
+        "MSRP": 290.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "597158 J8400 1000",
+      "Name": "Gucci GG Leather Briefcase",
+      "Description": "Elegant leather briefcase with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; multiple compartments; top handle.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "professional"
+      ],
+      "Price & Currency": {
+        "MSRP": 2500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "Limited Edition",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Archive Reissue"
+    },
+    {
+      "Product ID": "602268 J8400 1000",
+      "Name": "Gucci GG Leather Luggage Tag",
+      "Description": "Stylish leather luggage tag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "travel"
+      ],
+      "Price & Currency": {
+        "MSRP": 210.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Summer 2023"
+    },
+    {
+      "Product ID": "648699 J8400 1000",
+      "Name": "Gucci GG Leather Backpack",
+      "Description": "Functional leather backpack with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; adjustable straps; spacious interior.",
+      "Marketing Tags": [
+        "luxury",
+        "functional",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 2200.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "603707 J8400 1000",
+      "Name": "Gucci GG Leather Messenger Bag",
+      "Description": "Compact leather messenger bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; multiple pockets.",
+      "Marketing Tags": [
+        "luxury",
+        "compact",
+        "functional"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "672283 J8400 1000",
+      "Name": "Gucci GG Leather Clutch",
+      "Description": "Elegant leather clutch with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; zipper closure; slim design.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 950.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "601857 J8400 1000",
+      "Name": "Gucci GG Leather Crossbody Bag",
+      "Description": "Chic leather crossbody bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 1500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "670605 J8400 1000",
+      "Name": "Gucci GG Leather Phone Case",
+      "Description": "Stylish leather phone case with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits most smartphones.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 290.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601239 J8400 1000",
+      "Name": "Gucci GG Leather Passport Cover",
+      "Description": "Elegant leather passport cover with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard passports.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "travel"
+      ],
+      "Price & Currency": {
+        "MSRP": 350.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Summer 2023"
+    },
+    {
+      "Product ID": "601891 J8400 1000",
+      "Name": "Gucci GG Leather Cosmetic Case",
+      "Description": "Chic leather cosmetic case with GG logo detail.",
+      "Core Features": "Leather; GG logo; zipper closure; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601458 J8400 1000",
+      "Name": "Gucci GG Leather Sunglasses Case",
+      "Description": "Stylish leather sunglasses case with GG logo detail.",
+      "Core Features": "Leather; GG logo; snap closure; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 320.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601780 J8400 1000",
+      "Name": "Gucci GG Leather Laptop Sleeve",
+      "Description": "Elegant leather laptop sleeve with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; zipper closure; fits 13-inch laptops.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 950.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601691 J8400 1000",
+      "Name": "Gucci GG Leather Tablet Case",
+      "Description": "Stylish leather tablet case with GG logo detail.",
+      "Core Features": "Leather; GG logo; zipper closure; fits standard tablets.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601830 J8400 1000",
+      "Name": "Gucci GG Leather ID Holder",
+      "Description": "Elegant leather ID holder with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard ID cards.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 290.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601945 J8400 1000",
+      "Name": "Gucci GG Leather Money Clip",
+      "Description": "Chic leather money clip with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard currency.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 250.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601615 J8400 1000",
+      "Name": "Gucci GG Leather Belt Bag",
+      "Description": "Stylish leather belt bag with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; adjustable strap; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 990.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601904 J8400 1000",
+      "Name": "Gucci GG Leather Handbag",
+      "Description": "Elegant leather handbag with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; top handle; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 2000.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "601526 J8400 1000",
+      "Name": "Gucci GG Leather Shoulder Bag",
+      "Description": "Chic leather shoulder bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; chain strap; magnetic closure.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601739 J8400 1000",
+      "Name": "Gucci GG Leather Tote Bag",
+      "Description": "Spacious leather tote bag with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; spacious interior; top handle.",
+      "Marketing Tags": [
+        "luxury",
+        "spacious",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 2200.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601484 J8400 1000",
+      "Name": "Gucci GG Leather Satchel",
+      "Description": "Elegant leather satchel with GG logo detail.",
+      "Core Features": "Leather; GG logo; top handle; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 2000.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601672 J8400 1000",
+      "Name": "Gucci GG Leather Hobo Bag",
+      "Description": "Chic leather hobo bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; top handle; magnetic closure.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601548 J8400 1000",
+      "Name": "Gucci GG Leather Crossbody Bag",
+      "Description": "Stylish leather crossbody bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 1500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601837 J8400 1000",
+      "Name": "Gucci GG Leather Backpack",
+      "Description": "Functional leather backpack with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; adjustable straps; spacious interior.",
+      "Marketing Tags": [
+        "luxury",
+        "functional",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 2200.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601502 J8400 1000",
+      "Name": "Gucci GG Leather Briefcase",
+      "Description": "Elegant leather briefcase with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; multiple compartments; top handle.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "professional"
+      ],
+      "Price & Currency": {
+        "MSRP": 2500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "Limited Edition",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Archive Reissue"
+    },
+    {
+      "Product ID": "601654 J8400 1000",
+      "Name": "Gucci GG Leather Messenger Bag",
+      "Description": "Compact leather messenger bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; multiple pockets.",
+      "Marketing Tags": [
+        "luxury",
+        "compact",
+        "functional"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601724 J8400 1000",
+      "Name": "Gucci GG Leather Clutch",
+      "Description": "Elegant leather clutch with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; zipper closure; slim design.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 950.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "601849 J8400 1000",
+      "Name": "Gucci GG Leather Crossbody Bag",
+      "Description": "Chic leather crossbody bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 1500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601693 J8400 1000",
+      "Name": "Gucci GG Leather Phone Case",
+      "Description": "Stylish leather phone case with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits most smartphones.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 290.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601915 J8400 1000",
+      "Name": "Gucci GG Leather Passport Cover",
+      "Description": "Elegant leather passport cover with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard passports.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "travel"
+      ],
+      "Price & Currency": {
+        "MSRP": 350.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Summer 2023"
+    },
+    {
+      "Product ID": "601831 J8400 1000",
+      "Name": "Gucci GG Leather Cosmetic Case",
+      "Description": "Chic leather cosmetic case with GG logo detail.",
+      "Core Features": "Leather; GG logo; zipper closure; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601477 J8400 1000",
+      "Name": "Gucci GG Leather Sunglasses Case",
+      "Description": "Stylish leather sunglasses case with GG logo detail.",
+      "Core Features": "Leather; GG logo; snap closure; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 320.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601782 J8400 1000",
+      "Name": "Gucci GG Leather Laptop Sleeve",
+      "Description": "Elegant leather laptop sleeve with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; zipper closure; fits 13-inch laptops.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 950.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601694 J8400 1000",
+      "Name": "Gucci GG Leather Tablet Case",
+      "Description": "Stylish leather tablet case with GG logo detail.",
+      "Core Features": "Leather; GG logo; zipper closure; fits standard tablets.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601832 J8400 1000",
+      "Name": "Gucci GG Leather ID Holder",
+      "Description": "Elegant leather ID holder with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard ID cards.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 290.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601946 J8400 1000",
+      "Name": "Gucci GG Leather Money Clip",
+      "Description": "Chic leather money clip with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard currency.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 250.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601616 J8400 1000",
+      "Name": "Gucci GG Leather Belt Bag",
+      "Description": "Stylish leather belt bag with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; adjustable strap; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 990.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601905 J8400 1000",
+      "Name": "Gucci GG Leather Handbag",
+      "Description": "Elegant leather handbag with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; top handle; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 2000.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "601527 J8400 1000",
+      "Name": "Gucci GG Leather Shoulder Bag",
+      "Description": "Chic leather shoulder bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; chain strap; magnetic closure.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601740 J8400 1000",
+      "Name": "Gucci GG Leather Tote Bag",
+      "Description": "Spacious leather tote bag with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; spacious interior; top handle.",
+      "Marketing Tags": [
+        "luxury",
+        "spacious",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 2200.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601485 J8400 1000",
+      "Name": "Gucci GG Leather Satchel",
+      "Description": "Elegant leather satchel with GG logo detail.",
+      "Core Features": "Leather; GG logo; top handle; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 2000.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601673 J8400 1000",
+      "Name": "Gucci GG Leather Hobo Bag",
+      "Description": "Chic leather hobo bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; top handle; magnetic closure.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "classic"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601549 J8400 1000",
+      "Name": "Gucci GG Leather Crossbody Bag",
+      "Description": "Stylish leather crossbody bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 1500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601838 J8400 1000",
+      "Name": "Gucci GG Leather Backpack",
+      "Description": "Functional leather backpack with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; adjustable straps; spacious interior.",
+      "Marketing Tags": [
+        "luxury",
+        "functional",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 2200.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601503 J8400 1000",
+      "Name": "Gucci GG Leather Briefcase",
+      "Description": "Elegant leather briefcase with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; multiple compartments; top handle.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "professional"
+      ],
+      "Price & Currency": {
+        "MSRP": 2500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "Limited Edition",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Archive Reissue"
+    },
+    {
+      "Product ID": "601655 J8400 1000",
+      "Name": "Gucci GG Leather Messenger Bag",
+      "Description": "Compact leather messenger bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; multiple pockets.",
+      "Marketing Tags": [
+        "luxury",
+        "compact",
+        "functional"
+      ],
+      "Price & Currency": {
+        "MSRP": 1800.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601725 J8400 1000",
+      "Name": "Gucci GG Leather Clutch",
+      "Description": "Elegant leather clutch with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; zipper closure; slim design.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 950.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion collectors",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Winter 2023"
+    },
+    {
+      "Product ID": "601850 J8400 1000",
+      "Name": "Gucci GG Leather Crossbody Bag",
+      "Description": "Chic leather crossbody bag with GG logo detail.",
+      "Core Features": "Leather; GG logo; adjustable strap; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 1500.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601694 J8400 1000",
+      "Name": "Gucci GG Leather Phone Case",
+      "Description": "Stylish leather phone case with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits most smartphones.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 290.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601916 J8400 1000",
+      "Name": "Gucci GG Leather Passport Cover",
+      "Description": "Elegant leather passport cover with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard passports.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "travel"
+      ],
+      "Price & Currency": {
+        "MSRP": 350.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Summer 2023"
+    },
+    {
+      "Product ID": "601832 J8400 1000",
+      "Name": "Gucci GG Leather Cosmetic Case",
+      "Description": "Chic leather cosmetic case with GG logo detail.",
+      "Core Features": "Leather; GG logo; zipper closure; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601478 J8400 1000",
+      "Name": "Gucci GG Leather Sunglasses Case",
+      "Description": "Stylish leather sunglasses case with GG logo detail.",
+      "Core Features": "Leather; GG logo; snap closure; compact design.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 320.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601783 J8400 1000",
+      "Name": "Gucci GG Leather Laptop Sleeve",
+      "Description": "Elegant leather laptop sleeve with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; zipper closure; fits 13-inch laptops.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 950.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601695 J8400 1000",
+      "Name": "Gucci GG Leather Tablet Case",
+      "Description": "Stylish leather tablet case with GG logo detail.",
+      "Core Features": "Leather; GG logo; zipper closure; fits standard tablets.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 590.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601833 J8400 1000",
+      "Name": "Gucci GG Leather ID Holder",
+      "Description": "Elegant leather ID holder with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard ID cards.",
+      "Marketing Tags": [
+        "luxury",
+        "elegant",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 290.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban professionals",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    },
+    {
+      "Product ID": "601947 J8400 1000",
+      "Name": "Gucci GG Leather Money Clip",
+      "Description": "Chic leather money clip with GG logo detail.",
+      "Core Features": "Leather; GG logo; slim design; fits standard currency.",
+      "Marketing Tags": [
+        "luxury",
+        "chic",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 250.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "fashion enthusiasts",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Spring 2023"
+    },
+    {
+      "Product ID": "601617 J8400 1000",
+      "Name": "Gucci GG Leather Belt Bag",
+      "Description": "Stylish leather belt bag with GG logo embossing.",
+      "Core Features": "Leather; GG embossing; adjustable strap; zipper closure.",
+      "Marketing Tags": [
+        "luxury",
+        "stylish",
+        "compact"
+      ],
+      "Price & Currency": {
+        "MSRP": 990.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "urban adventurers",
+      "Brand Values": [
+        "craftsmanship",
+        "heritage"
+      ],
+      "Collection/Season": "Fall 2023"
+    }
+  ]
+}

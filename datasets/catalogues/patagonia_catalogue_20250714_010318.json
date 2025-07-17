@@ -1,0 +1,1832 @@
+{
+  "brand": "patagonia",
+  "generated_at": "2025-07-14T01:03:18.742986",
+  "products": [
+    {
+      "Product ID": "M's Nano Puff Jacket-84212-BLK-S",
+      "Name": "Men’s Nano Puff® Jacket",
+      "Description": "Lightweight, packable insulated jacket ideal for cold, dry conditions.",
+      "Core Features": "100% recycled polyester shell; PrimaLoft® Gold Insulation Eco; 8 oz fill; packable into chest pocket; machine washable.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "warm",
+        "packable"
+      ],
+      "Price & Currency": {
+        "MSRP": 249.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's Nano Puff Jacket-84217-FEA-M",
+      "Name": "Women’s Nano Puff® Jacket",
+      "Description": "Warm, windproof, and water-resistant jacket for versatile use.",
+      "Core Features": "100% recycled polyester shell; PrimaLoft® Gold Insulation Eco; 8 oz fill; packable into chest pocket; machine washable.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "warm",
+        "packable"
+      ],
+      "Price & Currency": {
+        "MSRP": 249.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Down Sweater-84674-BLK-L",
+      "Name": "Men’s Down Sweater",
+      "Description": "Windproof and warm, the perfect warmth for just about everything.",
+      "Core Features": "100% recycled polyester shell; 800-fill-power Advanced Global Traceable Down; windproof and water-resistant.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "windproof",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 279.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "traceability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's Down Sweater-84683-BRY-S",
+      "Name": "Women’s Down Sweater",
+      "Description": "A lightweight, windproof down jacket for all-around warmth and comfort.",
+      "Core Features": "100% recycled polyester shell; 800-fill-power Advanced Global Traceable Down; windproof and water-resistant.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "lightweight",
+        "packable"
+      ],
+      "Price & Currency": {
+        "MSRP": 279.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "traceability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's Better Sweater Fleece Jacket-25527-STN-M",
+      "Name": "Men’s Better Sweater® Fleece Jacket",
+      "Description": "A cozy fleece jacket made of recycled polyester for versatile warmth.",
+      "Core Features": "100% recycled polyester fleece; Fair Trade Certified™ sewn; soft and warm.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "cozy",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 139.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's Better Sweater Fleece Jacket-25542-PLU-L",
+      "Name": "Women’s Better Sweater® Fleece Jacket",
+      "Description": "A warm and cozy fleece jacket for everyday comfort and style.",
+      "Core Features": "100% recycled polyester fleece; Fair Trade Certified™ sewn; soft and warm.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "cozy",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 139.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Torrentshell 3L Jacket-85240-NENA-L",
+      "Name": "Men’s Torrentshell 3L Jacket",
+      "Description": "A versatile and durable waterproof jacket for all-weather protection.",
+      "Core Features": "3-layer H2No® Performance Standard shell; 100% recycled nylon; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "durable"
+      ],
+      "Price & Currency": {
+        "MSRP": 149.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Torrentshell 3L Jacket-85245-COB-M",
+      "Name": "Women’s Torrentshell 3L Jacket",
+      "Description": "A practical waterproof jacket for hiking and outdoor adventures.",
+      "Core Features": "3-layer H2No® Performance Standard shell; 100% recycled nylon; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "durable"
+      ],
+      "Price & Currency": {
+        "MSRP": 149.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Capilene Cool Daily Shirt-45217-BLK-L",
+      "Name": "Men’s Capilene® Cool Daily Shirt",
+      "Description": "Lightweight and breathable shirt ideal for high-output activities.",
+      "Core Features": "100% recycled polyester; moisture-wicking; quick-drying; machine washable.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "lightweight",
+        "quick-drying"
+      ],
+      "Price & Currency": {
+        "MSRP": 45.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Capilene Cool Daily Shirt-45220-CLF-M",
+      "Name": "Women’s Capilene® Cool Daily Shirt",
+      "Description": "A versatile, performance-driven shirt for warm weather activities.",
+      "Core Features": "100% recycled polyester; moisture-wicking; quick-drying; machine washable.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "versatile",
+        "quick-drying"
+      ],
+      "Price & Currency": {
+        "MSRP": 45.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's Quandary Pants-55175-FGE-32",
+      "Name": "Men’s Quandary Pants",
+      "Description": "Versatile hiking pants made for mobility and comfort on the trail.",
+      "Core Features": "95% nylon (65% recycled) and 5% spandex; DWR (durable water repellent) finish; lightweight and quick-drying.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "durable",
+        "quick-drying"
+      ],
+      "Price & Currency": {
+        "MSRP": 89.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Quandary Pants-55180-BLK-28",
+      "Name": "Women’s Quandary Pants",
+      "Description": "Lightweight and durable pants designed for hiking and travel.",
+      "Core Features": "95% nylon (65% recycled) and 5% spandex; DWR (durable water repellent) finish; lightweight and quick-drying.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "versatile",
+        "quick-drying"
+      ],
+      "Price & Currency": {
+        "MSRP": 89.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's R1 TechFace Hoody-83576-FGE-L",
+      "Name": "Men’s R1® TechFace Hoody",
+      "Description": "A technical fleece hoody for warmth and breathability during high-output activities.",
+      "Core Features": "92% recycled polyester/8% spandex; durable and breathable; soft interior for warmth.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "durable",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 179.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's R1 TechFace Hoody-83581-PLU-M",
+      "Name": "Women’s R1® TechFace Hoody",
+      "Description": "Warm and breathable hoody designed for high-output activities in cold conditions.",
+      "Core Features": "92% recycled polyester/8% spandex; durable and breathable; soft interior for warmth.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "versatile",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 179.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Synchilla Snap-T Fleece Pullover-25450-NENA-L",
+      "Name": "Men’s Synchilla® Snap-T® Fleece Pullover",
+      "Description": "Classic fleece pullover providing soft warmth and comfort.",
+      "Core Features": "100% recycled polyester fleece; lightweight and compressible; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "classic",
+        "cozy"
+      ],
+      "Price & Currency": {
+        "MSRP": 129.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's Synchilla Snap-T Fleece Pullover-25455-COB-M",
+      "Name": "Women’s Synchilla® Snap-T® Fleece Pullover",
+      "Description": "Warm and classic fleece pullover for everyday comfort.",
+      "Core Features": "100% recycled polyester fleece; lightweight and compressible; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "classic",
+        "cozy"
+      ],
+      "Price & Currency": {
+        "MSRP": 129.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's Baggies Shorts-57021-NVY-L",
+      "Name": "Men’s Baggies™ Shorts - 5”",
+      "Description": "Versatile, quick-drying shorts perfect for water or leisure activities.",
+      "Core Features": "100% recycled nylon; DWR finish; quick-drying and lightweight.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "quick-drying",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 65.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "water sports enthusiasts",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Baggies Shorts-57026-RSE-M",
+      "Name": "Women’s Baggies™ Shorts - 5”",
+      "Description": "Comfortable shorts ideal for water activities and casual wear.",
+      "Core Features": "100% recycled nylon; DWR finish; quick-drying and lightweight.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "quick-drying",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 55.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "water sports enthusiasts",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's R2 TechFace Jacket-83627-BLK-L",
+      "Name": "Men’s R2® TechFace Jacket",
+      "Description": "Durable and warm fleece jacket for cold-weather activities.",
+      "Core Features": "94% polyester (77% recycled)/6% spandex; durable and breathable; soft interior for warmth.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "durable",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 169.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's R2 TechFace Jacket-83632-PLU-M",
+      "Name": "Women’s R2® TechFace Jacket",
+      "Description": "Warm and durable fleece jacket for cold-weather performance.",
+      "Core Features": "94% polyester (77% recycled)/6% spandex; durable and breathable; soft interior for warmth.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "durable",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 169.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Lightweight Synchilla Snap-T Pullover-25455-GRY-L",
+      "Name": "Men’s Lightweight Synchilla® Snap-T® Pullover",
+      "Description": "Classic and lightweight fleece pullover for versatile warmth.",
+      "Core Features": "100% recycled polyester fleece; lightweight and compressible; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "classic",
+        "cozy"
+      ],
+      "Price & Currency": {
+        "MSRP": 119.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's Lightweight Synchilla Snap-T Pullover-25460-BLU-M",
+      "Name": "Women’s Lightweight Synchilla® Snap-T® Pullover",
+      "Description": "Warm and lightweight fleece pullover for everyday use.",
+      "Core Features": "100% recycled polyester fleece; lightweight and compressible; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "classic",
+        "cozy"
+      ],
+      "Price & Currency": {
+        "MSRP": 119.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's Micro Puff Hoody-84030-FEA-L",
+      "Name": "Men’s Micro Puff® Hoody",
+      "Description": "Ultralight and packable hoody offering warmth and wind protection.",
+      "Core Features": "100% recycled nylon ripstop; PlumaFill insulation; ultralight and packable.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "warm",
+        "packable"
+      ],
+      "Price & Currency": {
+        "MSRP": 329.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's Micro Puff Hoody-84035-PLU-M",
+      "Name": "Women’s Micro Puff® Hoody",
+      "Description": "Warm and ultralight hoody for maximum warmth with minimal bulk.",
+      "Core Features": "100% recycled nylon ripstop; PlumaFill insulation; ultralight and packable.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "warm",
+        "packable"
+      ],
+      "Price & Currency": {
+        "MSRP": 329.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's Storm Racer Jacket-84926-BLK-L",
+      "Name": "Men’s Storm Racer Jacket",
+      "Description": "A minimalist, waterproof jacket designed for trail running.",
+      "Core Features": "100% recycled nylon ripstop; H2No® Performance Standard shell; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 249.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Storm Racer Jacket-84931-FEA-M",
+      "Name": "Women’s Storm Racer Jacket",
+      "Description": "Lightweight and waterproof jacket for fast-paced outdoor activities.",
+      "Core Features": "100% recycled nylon ripstop; H2No® Performance Standard shell; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 249.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Slope Runner Endurance Vest-49510-BLK-M",
+      "Name": "Men’s Slope Runner Endurance Vest",
+      "Description": "A lightweight running vest for hydration and gear storage on the trail.",
+      "Core Features": "100% recycled polyester; breathable mesh; multiple storage pockets.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "breathable",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 169.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Slope Runner Endurance Vest-49515-FEA-S",
+      "Name": "Women’s Slope Runner Endurance Vest",
+      "Description": "A versatile running vest designed for hydration and gear storage.",
+      "Core Features": "100% recycled polyester; breathable mesh; multiple storage pockets.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "breathable",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 169.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's R3 Yulex Front-Zip Full Suit-88400-BLK-L",
+      "Name": "Men’s R3® Yulex® Front-Zip Full Suit",
+      "Description": "A high-performance wetsuit for cold water surfing with natural rubber.",
+      "Core Features": "85% Yulex® natural rubber/15% synthetic rubber; 3mm thickness; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "durable",
+        "flexible"
+      ],
+      "Price & Currency": {
+        "MSRP": 529.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "water sports enthusiasts",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's R3 Yulex Front-Zip Full Suit-88405-FEA-M",
+      "Name": "Women’s R3® Yulex® Front-Zip Full Suit",
+      "Description": "Warm and flexible wetsuit designed for cold water surfing adventures.",
+      "Core Features": "85% Yulex® natural rubber/15% synthetic rubber; 3mm thickness; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "durable",
+        "flexible"
+      ],
+      "Price & Currency": {
+        "MSRP": 529.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "water sports enthusiasts",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's P-6 Logo Trucker Hat-38289-NENA",
+      "Name": "Men’s P-6 Logo Trucker Hat",
+      "Description": "Classic trucker hat with Patagonia’s iconic logo for everyday wear.",
+      "Core Features": "100% organic cotton front; recycled polyester mesh back; adjustable snap closure.",
+      "Marketing Tags": [
+        "sustainable",
+        "classic",
+        "breathable",
+        "adjustable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's P-6 Logo Trucker Hat-38294-COB",
+      "Name": "Women’s P-6 Logo Trucker Hat",
+      "Description": "Breathable and stylish trucker hat with Patagonia’s signature logo.",
+      "Core Features": "100% organic cotton front; recycled polyester mesh back; adjustable snap closure.",
+      "Marketing Tags": [
+        "sustainable",
+        "classic",
+        "breathable",
+        "adjustable"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Fitz Roy Trout Sticker-37018-MULTI",
+      "Name": "Fitz Roy Trout Sticker",
+      "Description": "Durable sticker featuring the iconic Fitz Roy Trout design.",
+      "Core Features": "Weatherproof vinyl; 3.75” x 4.75”; suitable for outdoor use.",
+      "Marketing Tags": [
+        "durable",
+        "weatherproof",
+        "iconic",
+        "stylish"
+      ],
+      "Price & Currency": {
+        "MSRP": 3.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "outdoor enthusiasts",
+      "Brand Values": [
+        "environmentalism",
+        "durability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Black Hole Duffel Bag 55L-49342-BLK",
+      "Name": "Black Hole® Duffel Bag 55L",
+      "Description": "Rugged and highly weather-resistant duffel bag for travel and gear storage.",
+      "Core Features": "100% recycled polyester ripstop; weather-resistant; 55L capacity.",
+      "Marketing Tags": [
+        "sustainable",
+        "durable",
+        "weather-resistant",
+        "spacious"
+      ],
+      "Price & Currency": {
+        "MSRP": 139.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "travelers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Black Hole Duffel Bag 70L-49347-NENA",
+      "Name": "Black Hole® Duffel Bag 70L",
+      "Description": "Spacious and durable duffel bag for extended travel and gear hauling.",
+      "Core Features": "100% recycled polyester ripstop; weather-resistant; 70L capacity.",
+      "Marketing Tags": [
+        "sustainable",
+        "durable",
+        "spacious",
+        "weather-resistant"
+      ],
+      "Price & Currency": {
+        "MSRP": 159.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "travelers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Refugio Day Pack 26L-47912-BLK",
+      "Name": "Refugio Day Pack 26L",
+      "Description": "Versatile daypack with ample storage for daily essentials and travel.",
+      "Core Features": "100% recycled polyester; padded laptop sleeve; breathable mesh shoulder straps.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "durable",
+        "comfortable"
+      ],
+      "Price & Currency": {
+        "MSRP": 89.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Refugio Day Pack 26L-47917-NENA",
+      "Name": "Refugio Day Pack 26L",
+      "Description": "Durable and versatile daypack for daily use and travel.",
+      "Core Features": "100% recycled polyester; padded laptop sleeve; breathable mesh shoulder straps.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "durable",
+        "comfortable"
+      ],
+      "Price & Currency": {
+        "MSRP": 89.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Ultralight Black Hole Mini Hip Pack-49447-BLK",
+      "Name": "Ultralight Black Hole® Mini Hip Pack",
+      "Description": "Compact and convenient hip pack for essentials on the go.",
+      "Core Features": "100% recycled nylon; weather-resistant; packable into its own pocket.",
+      "Marketing Tags": [
+        "sustainable",
+        "compact",
+        "durable",
+        "weather-resistant"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "travelers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Ultralight Black Hole Mini Hip Pack-49452-NENA",
+      "Name": "Ultralight Black Hole® Mini Hip Pack",
+      "Description": "Lightweight and packable hip pack for carrying essentials.",
+      "Core Features": "100% recycled nylon; weather-resistant; packable into its own pocket.",
+      "Marketing Tags": [
+        "sustainable",
+        "compact",
+        "durable",
+        "weather-resistant"
+      ],
+      "Price & Currency": {
+        "MSRP": 35.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "travelers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Iron Forge Hemp Canvas Ranch Jacket-27805-BRN-L",
+      "Name": "Men’s Iron Forge Hemp® Canvas Ranch Jacket",
+      "Description": "Durable and burly work jacket made with a hemp blend for rugged use.",
+      "Core Features": "55% industrial hemp/27% recycled polyester/18% organic cotton; durable; windproof.",
+      "Marketing Tags": [
+        "sustainable",
+        "durable",
+        "rugged",
+        "windproof"
+      ],
+      "Price & Currency": {
+        "MSRP": 199.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "outdoor workers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's Iron Forge Hemp Canvas Barn Coat-27810-BRN-M",
+      "Name": "Women’s Iron Forge Hemp® Canvas Barn Coat",
+      "Description": "A sturdy and durable coat for work and outdoor chores.",
+      "Core Features": "55% industrial hemp/27% recycled polyester/18% organic cotton; durable; windproof.",
+      "Marketing Tags": [
+        "sustainable",
+        "durable",
+        "rugged",
+        "windproof"
+      ],
+      "Price & Currency": {
+        "MSRP": 199.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "outdoor workers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Outdoor Everyday Socks-50166-GRY-L",
+      "Name": "Men’s Outdoor Everyday Socks",
+      "Description": "Comfortable and durable socks for hiking and everyday use.",
+      "Core Features": "55% RWS-certified merino wool/43% nylon/2% spandex; durable construction; soft and warm.",
+      "Marketing Tags": [
+        "sustainable",
+        "comfortable",
+        "durable",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's Outdoor Everyday Socks-50171-PLU-M",
+      "Name": "Women’s Outdoor Everyday Socks",
+      "Description": "Durable and comfortable socks for hiking and everyday wear.",
+      "Core Features": "55% RWS-certified merino wool/43% nylon/2% spandex; durable construction; soft and warm.",
+      "Marketing Tags": [
+        "sustainable",
+        "comfortable",
+        "durable",
+        "warm"
+      ],
+      "Price & Currency": {
+        "MSRP": 19.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's R1 Air Full-Zip Hoody-40545-NVY-L",
+      "Name": "Men’s R1® Air Full-Zip Hoody",
+      "Description": "Highly breathable and quick-drying fleece hoody for high-output activities.",
+      "Core Features": "100% recycled polyester jacquard fleece; breathable and quick-drying; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "quick-drying",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 159.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's R1 Air Full-Zip Hoody-40550-BLU-M",
+      "Name": "Women’s R1® Air Full-Zip Hoody",
+      "Description": "Breathable and quick-drying fleece hoody for high-output activities in cooler weather.",
+      "Core Features": "100% recycled polyester jacquard fleece; breathable and quick-drying; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "quick-drying",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 159.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's Long-Sleeved Capilene Cool Daily Shirt-45190-FEA-L",
+      "Name": "Men’s Long-Sleeved Capilene® Cool Daily Shirt",
+      "Description": "Versatile and lightweight long-sleeve shirt for a wide range of activities.",
+      "Core Features": "100% recycled polyester; moisture-wicking; quick-drying; machine washable.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "versatile",
+        "quick-drying"
+      ],
+      "Price & Currency": {
+        "MSRP": 55.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Long-Sleeved Capilene Cool Daily Shirt-45195-CLF-M",
+      "Name": "Women’s Long-Sleeved Capilene® Cool Daily Shirt",
+      "Description": "Lightweight and breathable long-sleeve shirt for active use.",
+      "Core Features": "100% recycled polyester; moisture-wicking; quick-drying; machine washable.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "versatile",
+        "quick-drying"
+      ],
+      "Price & Currency": {
+        "MSRP": 55.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's Lightweight All-Wear Hemp Shorts - 8”-55136-BLK-32",
+      "Name": "Men’s Lightweight All-Wear Hemp Shorts - 8”",
+      "Description": "Durable shorts made with a hemp blend for comfort and mobility.",
+      "Core Features": "76% organic cotton/24% hemp; lightweight and breathable; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "durable",
+        "breathable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Lightweight All-Wear Hemp Shorts - 6”-55141-KHA-28",
+      "Name": "Women’s Lightweight All-Wear Hemp Shorts - 6”",
+      "Description": "Lightweight shorts made with a hemp blend for comfort and style.",
+      "Core Features": "76% organic cotton/24% hemp; lightweight and breathable; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "durable",
+        "breathable"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's Calcite Jacket-84985-BLK-L",
+      "Name": "Men’s Calcite Jacket",
+      "Description": "Lightweight, packable shell for alpine climbing and mountaineering.",
+      "Core Features": "GORE-TEX Paclite® Plus fabric; 100% recycled polyester; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 299.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "alpine climbers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Calcite Jacket-84990-FEA-M",
+      "Name": "Women’s Calcite Jacket",
+      "Description": "Versatile and lightweight shell for alpine adventures.",
+      "Core Features": "GORE-TEX Paclite® Plus fabric; 100% recycled polyester; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 299.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "alpine climbers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Insulated Powder Bowl Jacket-31391-BLK-L",
+      "Name": "Men’s Insulated Powder Bowl Jacket",
+      "Description": "Warm and durable jacket for skiing and snowboarding in cold conditions.",
+      "Core Features": "GORE-TEX fabric; 60-g Thermogreen® insulation; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "durable",
+        "waterproof"
+      ],
+      "Price & Currency": {
+        "MSRP": 479.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's Insulated Powder Bowl Jacket-31396-FEA-M",
+      "Name": "Women’s Insulated Powder Bowl Jacket",
+      "Description": "Durable and warm jacket designed for skiing and snowboarding.",
+      "Core Features": "GORE-TEX fabric; 60-g Thermogreen® insulation; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "durable",
+        "waterproof"
+      ],
+      "Price & Currency": {
+        "MSRP": 479.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's Capilene Air Hoody-43665-BLK-L",
+      "Name": "Men’s Capilene® Air Hoody",
+      "Description": "Warm, breathable, and odor-resistant hoody for high-output activities.",
+      "Core Features": "51% RWS-certified merino wool/49% recycled polyester; breathable and lightweight; seamless 3-D knit.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "warm",
+        "odor-resistant"
+      ],
+      "Price & Currency": {
+        "MSRP": 149.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's Capilene Air Hoody-43670-PLU-M",
+      "Name": "Women’s Capilene® Air Hoody",
+      "Description": "Lightweight and breathable hoody for high-output activities in cold weather.",
+      "Core Features": "51% RWS-certified merino wool/49% recycled polyester; breathable and lightweight; seamless 3-D knit.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "warm",
+        "odor-resistant"
+      ],
+      "Price & Currency": {
+        "MSRP": 149.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's Nano Puff Vest-84241-BLK-L",
+      "Name": "Men’s Nano Puff® Vest",
+      "Description": "Lightweight and packable vest offering core warmth with minimal bulk.",
+      "Core Features": "100% recycled polyester shell; PrimaLoft® Gold Insulation Eco; packable into its own pocket.",
+      "Marketing Tags": [
+        "sustainable",
+        "lightweight",
+        "warm",
+        "packable"
+      ],
+      "Price & Currency": {
+        "MSRP": 199.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "backcountry skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's Nano Puff Vest-84246-FEA-M",
+      "Name": "Women’s Nano Puff® Vest",
+      "Description": "Warm, windproof, and water-resistant vest for versatile use.",
+      "Core Features": "100% recycled polyester shell; PrimaLoft® Gold Insulation Eco; packable into its own pocket.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "warm",
+        "packable"
+      ],
+      "Price & Currency": {
+        "MSRP": 199.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Better Sweater Vest-25881-NENA-L",
+      "Name": "Men’s Better Sweater® Vest",
+      "Description": "A warm and versatile fleece vest for everyday wear.",
+      "Core Features": "100% recycled polyester fleece; Fair Trade Certified™ sewn; soft and warm.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "versatile",
+        "cozy"
+      ],
+      "Price & Currency": {
+        "MSRP": 109.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's Better Sweater Vest-25886-COB-M",
+      "Name": "Women’s Better Sweater® Vest",
+      "Description": "Cozy and warm fleece vest for versatile use in cooler conditions.",
+      "Core Features": "100% recycled polyester fleece; Fair Trade Certified™ sewn; soft and warm.",
+      "Marketing Tags": [
+        "sustainable",
+        "warm",
+        "versatile",
+        "cozy"
+      ],
+      "Price & Currency": {
+        "MSRP": 109.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "everyday commuters",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Airshed Pro Pullover-24141-BLK-L",
+      "Name": "Men’s Airshed Pro Pullover",
+      "Description": "Ultralight and breathable pullover for high-output activities.",
+      "Core Features": "100% recycled polyester; lightweight and breathable; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "lightweight",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 129.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Airshed Pro Pullover-24146-FEA-M",
+      "Name": "Women’s Airshed Pro Pullover",
+      "Description": "Lightweight and breathable pullover for high-output activities.",
+      "Core Features": "100% recycled polyester; lightweight and breathable; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "lightweight",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 129.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's Nano-Air Light Hybrid Vest-84340-BLK-L",
+      "Name": "Men’s Nano-Air® Light Hybrid Vest",
+      "Description": "Breathable and lightly insulated vest for high-output activities.",
+      "Core Features": "100% recycled polyester shell; FullRange® insulation; breathable and stretchable.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "versatile",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 149.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "W's Nano-Air Light Hybrid Vest-84345-FEA-M",
+      "Name": "Women’s Nano-Air® Light Hybrid Vest",
+      "Description": "Lightweight and breathable vest for active use in cooler conditions.",
+      "Core Features": "100% recycled polyester shell; FullRange® insulation; breathable and stretchable.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "versatile",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 149.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Fall 2025"
+    },
+    {
+      "Product ID": "M's Houdini Air Jacket-24141-NENA-L",
+      "Name": "Men’s Houdini® Air Jacket",
+      "Description": "Ultralight and breathable jacket for high-output activities.",
+      "Core Features": "100% nylon ripstop; breathable and wind-resistant; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "lightweight",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 169.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Houdini Air Jacket-24146-PLU-M",
+      "Name": "Women’s Houdini® Air Jacket",
+      "Description": "Lightweight and breathable jacket for high-output activities.",
+      "Core Features": "100% nylon ripstop; breathable and wind-resistant; Fair Trade Certified™ sewn.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "lightweight",
+        "versatile"
+      ],
+      "Price & Currency": {
+        "MSRP": 169.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "trail runners",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "M's Granite Crest Jacket-85391-BLK-L",
+      "Name": "Men’s Granite Crest Jacket",
+      "Description": "Durable and waterproof jacket for hiking and everyday wear.",
+      "Core Features": "H2No® Performance Standard shell; 100% recycled nylon; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "durable"
+      ],
+      "Price & Currency": {
+        "MSRP": 249.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Granite Crest Jacket-85396-FEA-M",
+      "Name": "Women’s Granite Crest Jacket",
+      "Description": "Waterproof and durable jacket for versatile use in the outdoors.",
+      "Core Features": "H2No® Performance Standard shell; 100% recycled nylon; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "durable"
+      ],
+      "Price & Currency": {
+        "MSRP": 249.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Stormstride Jacket-85291-BLK-L",
+      "Name": "Men’s Stormstride Jacket",
+      "Description": "Waterproof and breathable jacket designed for ski touring.",
+      "Core Features": "3-layer H2No® Performance Standard shell; 100% recycled polyester; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "durable"
+      ],
+      "Price & Currency": {
+        "MSRP": 449.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "W's Stormstride Jacket-85296-FEA-M",
+      "Name": "Women’s Stormstride Jacket",
+      "Description": "Durable and waterproof jacket for ski touring and alpine adventures.",
+      "Core Features": "3-layer H2No® Performance Standard shell; 100% recycled polyester; waterproof and breathable.",
+      "Marketing Tags": [
+        "sustainable",
+        "waterproof",
+        "breathable",
+        "durable"
+      ],
+      "Price & Currency": {
+        "MSRP": 449.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "skiers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "repairability"
+      ],
+      "Collection/Season": "Winter 2025"
+    },
+    {
+      "Product ID": "M's Quandary Convertible Pants-55190-BLK-32",
+      "Name": "Men’s Quandary Convertible Pants",
+      "Description": "Versatile hiking pants that convert to shorts for changing conditions.",
+      "Core Features": "95% nylon (65% recycled) and 5% spandex; DWR finish; lightweight and quick-drying.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "quick-drying",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 99.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "W's Quandary Convertible Pants-55195-FEA-28",
+      "Name": "Women’s Quandary Convertible Pants",
+      "Description": "Convertible pants designed for hiking and outdoor adventures.",
+      "Core Features": "95% nylon (65% recycled) and 5% spandex; DWR finish; lightweight and quick-drying.",
+      "Marketing Tags": [
+        "sustainable",
+        "versatile",
+        "quick-drying",
+        "lightweight"
+      ],
+      "Price & Currency": {
+        "MSRP": 99.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "hikers",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Spring 2026"
+    },
+    {
+      "Product ID": "M's Tropic Comfort Hoody II-52250-BLU-L",
+      "Name": "Men’s Tropic Comfort Hoody II",
+      "Description": "Lightweight and breathable hoody for sun protection on the water.",
+      "Core Features": "94% polyester (35% recycled)/6% spandex; UPF 50+ sun protection; lightweight and quick-drying.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "lightweight",
+        "sun-protective"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "water sports enthusiasts",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    },
+    {
+      "Product ID": "W's Tropic Comfort Hoody II-52255-FEA-M",
+      "Name": "Women’s Tropic Comfort Hoody II",
+      "Description": "Breathable and sun-protective hoody for water activities.",
+      "Core Features": "94% polyester (35% recycled)/6% spandex; UPF 50+ sun protection; lightweight and quick-drying.",
+      "Marketing Tags": [
+        "sustainable",
+        "breathable",
+        "lightweight",
+        "sun-protective"
+      ],
+      "Price & Currency": {
+        "MSRP": 59.0,
+        "SalePrice": null,
+        "Currency": "USD"
+      },
+      "Availability": "In Stock",
+      "Target Segment": "water sports enthusiasts",
+      "Brand Values": [
+        "environmentalism",
+        "durability",
+        "Fair Trade"
+      ],
+      "Collection/Season": "Summer 2025"
+    }
+  ]
+}
