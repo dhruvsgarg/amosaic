@@ -1,0 +1,54 @@
+id: "gap_intent_classifier"
+version: "1.0.0"
+description: "BERT-based 23-way intent classifier fine-tuned for Gap brand"
+brand: "gap"
+capabilities: ["intent_classifier"]
+specialization: "Casual everyday clothing, basic wardrobe essentials, affordable fashion, family apparel"
+target_demographics: "Middle-income families, working professionals, students, casual shoppers, value-conscious consumers"
+brand_values: "Accessibility, comfort, versatility, inclusivity, everyday style, democratic fashion"
+typical_products: "Jeans, t-shirts, hoodies, khakis, dresses, kids clothing, baby clothes, basics, work attire"
+seasonal_focus: "Year-round basics with seasonal color updates, back-to-school, holiday collections"
+price_range: "Affordable ($15-$80 per item), positioned as accessible quality for everyday wear"
+geographic_markets: "Primarily North American with international expansion, suburban mall presence"
+accessibility_metrics: "Wide size range, frequent sales, outlet stores, family-friendly pricing"
+customer_sentiment: "Reliable for basics, associated with American casual style and family values"
+common_intents: "Size availability, sale information, store locations, basic fit questions, kids sizing"
+input_schema:
+  type: object
+  properties:
+    user_input: {type: string}
+output_schema:
+  type: object
+  properties:
+    intent: {type: integer}
+component_path: "workload/brand_concierge/components/intent_classifier.py"
+model_path: "workload/brand_concierge/models/roberta_intent_gap/best_model"
+
+# Performance Metrics and Statistics
+performance_stats:
+  accuracy: 0.892
+  precision: 0.887
+  recall: 0.889
+  f1_score: 0.888
+  training_time_hours: 11.6
+  inference_latency_ms: 38.7
+  model_size_mb: 435.1
+  throughput_requests_per_second: 220
+  memory_usage_mb: 847
+
+# Historical Performance Data
+performance_history:
+  last_7_days:
+    avg_latency_ms: 36.4
+    error_rate_percent: 2.8
+    total_requests: 34291
+    successful_predictions: 33332
+  last_30_days:
+    avg_latency_ms: 37.9
+    error_rate_percent: 2.9
+    total_requests: 142847
+    successful_predictions: 138703
+
+# Learned Metadata (filled in by IR retrain)
+mu_plus: [0.18, 0.12, 0.38, 0.64, 0.31, 0.87, 0.16, 0.41, 0.57, 0.76, 0.24, 0.59, 0.13, 0.41, 0.67, 0.29, 0.52, 0.76, 0.18, 0.45, 0.63, 0.33, 0.71]
+cluster_weights: {planning: 0.2, reasoning: 0.3, classification: 0.5} 

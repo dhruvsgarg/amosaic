@@ -1,0 +1,15 @@
+# Registry configuration for brand concierge workload
+card_directory: "workload/brand_concierge/cards"
+component_directory: "workload/brand_concierge/components"
+model_directory: "workload/brand_concierge/models"
+
+# Additional configuration for the brand concierge
+brands:
+  - "zara"
+  - "patagonia"
+  - "gucci"
+  - "gap"
+
+# Default parameters
+default_model_type: "roberta"
+intent_classes: 23 

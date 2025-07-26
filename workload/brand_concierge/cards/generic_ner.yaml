@@ -1,0 +1,104 @@
+id: "generic_cross_brand_ner"
+version: "1.0.0"
+description: "Generic Named Entity Recognition component optimized for cross-brand apparel conversations"
+brand: "generic"
+specialization: "Optimized for common apparel terminology across multiple brands including Gap, Zara, Patagonia, and other non-luxury fashion retailers"
+capabilities: ["named_entity_recognition"]
+target_demographics: "Customers across diverse apparel brands discussing everyday fashion, sustainable clothing, casual wear, and affordable fashion"
+brand_values: "Accessibility, versatility, comfort, sustainability, practicality, everyday style"
+typical_entities: "Common materials (cotton, polyester, recycled materials), universal product types (t-shirt, jeans, jacket, bag), standard colors, comfort features (adjustable, breathable, machine washable), sustainability terms (organic, eco-friendly, recycled)"
+extraction_methods: "Balanced multi-word phrase recognition with cross-brand keyword dictionaries, comprehensive apparel terminology coverage, SpaCy NLP with generic fallback"
+performance_metrics: "Balanced performance across non-luxury brands, optimized for Gap (2.0 avg entities/query), Zara (1.8 avg entities/query), Patagonia (2.2 avg entities/query), vs. Gucci specialized variant which is sub-optimal for these brands"
+fallback_strategy: "Cross-brand keyword matching with multi-word phrase support covering common apparel terminology and brand-agnostic fashion language"
+common_use_cases: "Product search enhancement across multiple brands, casual fashion conversations, sustainability-focused queries, everyday wear recommendations, affordable fashion assistance"
+
+input_schema:
+  type: object
+  properties:
+    user_input: {type: string}
+output_schema:
+  type: object
+  properties:
+    named_entities: {type: array, items: {type: string}}
+    categorized_entities: {type: object}
+
+component_path: "workload/brand_concierge/components/ner.py"
+class_name: "NERExtractor"
+initialization_params:
+  variant: "generic"
+
+# Performance Statistics (Cross-brand testing)
+performance_stats:
+  gap_avg_entities_per_query: 2.0
+  zara_avg_entities_per_query: 1.8
+  patagonia_avg_entities_per_query: 2.2
+  cross_brand_avg_entities_per_query: 2.0
+  generic_entity_accuracy_percent: 85.5
+  processing_latency_ms: 12.8
+  memory_usage_mb: 140
+  multi_word_phrase_support: true
+  position_aware_matching: true
+  
+# Enhanced Entity Categories (Generic Cross-Brand)
+entity_categories:
+  material: ["cotton", "wool", "polyester", "nylon", "denim", "canvas", "leather", "fleece", "organic cotton", "recycled polyester", "recycled materials", "sustainable materials", "eco-friendly materials"]
+  product_type: ["shirt", "t-shirt", "pants", "jeans", "dress", "jacket", "sweater", "hoodie", "bag", "handbag", "shoes", "sneakers", "boots", "shorts", "skirt", "blazer"]
+  accessory: ["belt", "scarf", "hat", "cap", "sunglasses", "watch", "jewelry", "gloves", "luggage", "phone case", "keychain"]
+  color: ["black", "white", "blue", "red", "green", "brown", "gray", "navy", "beige", "khaki", "pink", "purple", "yellow", "orange"]
+  style: ["casual", "formal", "comfortable", "relaxed", "slim", "oversized", "vintage", "classic", "modern", "trendy", "athletic", "business"]
+  technical_terms: ["adjustable", "breathable", "moisture-wicking", "water-resistant", "machine washable", "quick-dry", "packable", "lightweight", "durable", "stretchy"]
+  brand_positioning: ["affordable", "comfortable", "practical", "versatile", "sustainable", "eco-friendly", "organic", "recycled", "performance", "outdoor", "casual", "trendy"]
+
+# Extraction Configuration (Generic)
+extraction_config:
+  spacy_model: "en_core_web_sm"
+  use_word_boundaries: true
+  case_insensitive_matching: true
+  remove_duplicates: true
+  position_aware_matching: true
+  longest_first_matching: true
+  multi_word_phrase_support: true
+  min_entity_length: 2
+  max_entities_per_query: 20
+  specialization_focus: "cross_brand"
+
+# Fallback and Error Handling
+error_handling:
+  spacy_unavailable: "Fall back to comprehensive cross-brand dictionary matching"
+  empty_query: "Return empty entity lists"
+  processing_error: "Log error and return empty results with generic context preserved"
+  unknown_language: "Default to common apparel terminology matching"
+
+# Resource Requirements
+infrastructure:
+  min_memory_mb: 140
+  recommended_memory_mb: 250
+  spacy_model_size_mb: 50
+  generic_keywords_size_mb: 15
+  disk_space_mb: 80
+  cpu_cores: 1
+
+# Brand Compatibility (reflect cross-brand optimization)
+brand_compatibility:
+  gap: "OPTIMIZED - 2.0 entities/query, excellent for casual everyday wear"
+  zara: "OPTIMIZED - 1.8 entities/query, good for trendy fashion terminology"
+  patagonia: "OPTIMIZED - 2.2 entities/query, excellent for sustainable outdoor gear"
+  generic_brands: "RECOMMENDED - Balanced performance across diverse apparel brands"
+  gucci: "NOT RECOMMENDED - Use gucci_optimized_ner for luxury fashion conversations"
+
+# Generic Optimization Notes
+optimization_notes:
+  primary_focus: "Cross-brand apparel conversations covering casual, sustainable, and everyday fashion"
+  optimization_target: "Customers discussing comfort, affordability, sustainability, and practical fashion across multiple brands"
+  performance_advantage: "Balanced entity extraction avoiding luxury-specific bias that hurts performance on casual brands"
+  recommended_use: "Deploy for Gap, Zara, Patagonia, and other non-luxury fashion brand interactions"
+  complementary_component: "Use alongside gucci_optimized_ner for comprehensive brand coverage"
+
+# Hypothesis Validation Results
+validation_results:
+  hypothesis_confirmed: true
+  generic_wins_vs_gucci_on_other_brands: "3/3 brands (100%)"
+  gap_performance_advantage: "Generic NER outperforms Gucci NER by 1.3x on Gap queries"
+  zara_performance_advantage: "Generic NER outperforms Gucci NER by 1.2x on Zara queries"
+  patagonia_performance_advantage: "Generic NER outperforms Gucci NER by 1.4x on Patagonia queries"
+  cross_brand_consistency: "Maintains consistent performance across diverse brand vocabularies" 

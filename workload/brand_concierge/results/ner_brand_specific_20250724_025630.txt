@@ -1,0 +1,259 @@
+🚀 COMPREHENSIVE 4-BUCKET NER TESTING SUITE (REAL CONVERSATIONS)
+===========================================================================
+🧪 TESTING 4-BUCKET NER ON REAL CONVERSATIONS
+======================================================================
+Loading real customer conversations from test sets...
+Randomly sampling 30 conversations per brand and concatenating user messages...
+
+📂 GUCCI: Loaded 100 conversations
+📂 ZARA: Loaded 100 conversations
+📂 PATAGONIA: Loaded 100 conversations
+📂 GAP: Loaded 100 conversations
+
+Testing all 4 NER variants on real conversation data...
+Updated Hypothesis: Each specialized variant performs best for its target brand
+
+🏷️  TESTING GUCCI (100 conversations)
+--------------------------------------------------
+Conversation 1: I’m interested in a luxury accessory that can elevate my travel experience. It s...
+  🔹 Generic   ( 0): []
+  🔹 Gucci     ( 3): ['craftsmanship', 'travel', 'luxury']
+  🔹 Zara      ( 1): ['practical']
+  🔹 Patagonia ( 0): []
+
+Conversation 2: I’m interested in acquiring a timeless yet distinctive luxury piece. I’m looking...
+  🔹 Generic   ( 0): []
+  🔹 Gucci     ( 4): ['craftsmanship', 'exclusive', 'timeless', 'luxury']
+  🔹 Zara      ( 1): ['timeless']
+  🔹 Patagonia ( 0): []
+
+Conversation 3: I’m looking for something that stands out as luxurious and reflects impeccable c...
+  🔹 Generic   ( 0): []
+  🔹 Gucci     ( 1): ['craftsmanship']
+  🔹 Zara      ( 1): ['luxurious']
+  🔹 Patagonia ( 0): []
+
+Conversation 4: I’d like to find a timeless piece that represents Italian luxury and artistry. I...
+  🔹 Generic   ( 1): ['leather']
+  🔹 Gucci     ( 4): ['exclusive', 'timeless', 'leather', 'luxury']
+  🔹 Zara      ( 2): ['timeless', 'leather']
+  🔹 Patagonia ( 1): ['leather']
+
+Conversation 5: I’m looking for a luxury accessory that showcases impeccable attention to detail...
+  🔹 Generic   ( 1): ['leather']
+  🔹 Gucci     ( 5): ['attention to detail', 'craftsmanship', 'functional', 'leather', '...']
+  🔹 Zara      ( 1): ['leather']
+  🔹 Patagonia ( 2): ['accessories', 'leather']
+
+  📊 GUCCI Results (on 100 real conversations):
+        Generic  : 1.1 entities/conv (relevance: 100.0%, unique: 17)
+     🏆 Gucci    : 4.1 entities/conv (relevance: 100.0%, unique: 46)
+        Zara     : 2.0 entities/conv (relevance: 100.0%, unique: 30)
+        Patagonia: 1.9 entities/conv (relevance: 100.0%, unique: 26)
+     • Winner: Gucci NER ✅ Expected
+
+🏷️  TESTING ZARA (100 conversations)
+--------------------------------------------------
+Conversation 1: I’m searching for comfortable and practical tops for my kids this season. I thin...
+  🔹 Generic   ( 4): ['comfortable', 'white', 'size', 'soft']
+  🔹 Gucci     ( 4): ['comfortable', 'white', 'size', 'soft']
+  🔹 Zara      ( 5): ['comfortable', 'practical', 'white', 'size', '...']
+  🔹 Patagonia ( 4): ['comfortable', 'white', 'size', 'soft']
+
+Conversation 2: I'm looking to update my wardrobe for the season, but I want pieces that can be ...
+  🔹 Generic   ( 2): ['formal', 'casual']
+  🔹 Gucci     ( 4): ['versatile', 'stylish', 'formal', 'casual']
+  🔹 Zara      ( 5): ['versatile', 'layering', 'stylish', 'formal', '...']
+  🔹 Patagonia ( 5): ['accessories', 'versatile', 'stylish', 'formal', '...']
+
+Conversation 3: I want to make sure my wardrobe stays current and reflects the latest trends. I’...
+  🔹 Generic   ( 2): ['formal', 'casual']
+  🔹 Gucci     ( 3): ['versatile', 'formal', 'casual']
+  🔹 Zara      ( 3): ['versatile', 'formal', 'casual']
+  🔹 Patagonia ( 3): ['versatile', 'formal', 'casual']
+
+Conversation 4: I’m updating my wardrobe with versatile staples that can transition between seas...
+  🔹 Generic   ( 2): ['jacket', 'denim']
+  🔹 Gucci     ( 4): ['versatile', 'timeless', 'jacket', 'denim']
+  🔹 Zara      ( 4): ['versatile', 'timeless', 'jacket', 'denim']
+  🔹 Patagonia ( 3): ['versatile', 'jacket', 'denim']
+
+Conversation 5: I’m looking to embrace this season’s color palette in my outfits. I’m drawn to e...
+  🔹 Generic   ( 0): []
+  🔹 Gucci     ( 2): ['seasonal', 'chic']
+  🔹 Zara      ( 3): ['seasonal', 'layering', 'chic']
+  🔹 Patagonia ( 1): ['chic']
+
+  📊 ZARA Results (on 100 real conversations):
+        Generic  : 1.4 entities/conv (relevance: 100.0%, unique: 44)
+        Gucci    : 2.4 entities/conv (relevance: 100.0%, unique: 55)
+     🏆 Zara     : 3.1 entities/conv (relevance: 100.0%, unique: 77)
+        Patagonia: 2.2 entities/conv (relevance: 100.0%, unique: 56)
+     • Winner: Zara NER ✅ Expected
+
+🏷️  TESTING PATAGONIA (100 conversations)
+--------------------------------------------------
+Conversation 1: I'm looking for outdoor gear that's high-performance and eco-conscious for my ne...
+  🔹 Generic   ( 1): ['stretch']
+  🔹 Gucci     ( 1): ['stretch']
+  🔹 Zara      ( 1): ['stretch']
+  🔹 Patagonia ( 3): ['durability', 'climbing', 'stretch']
+
+Conversation 2: I'm shopping for outdoor gear for a camping trip this fall. It's important that ...
+  🔹 Generic   ( 1): ['recycled']
+  🔹 Gucci     ( 1): ['recycled']
+  🔹 Zara      ( 2): ['sustainability', 'recycled']
+  🔹 Patagonia ( 3): ['repairability', 'recycled', 'camping']
+
+Conversation 3: I’m shopping for outdoor gear that combines premium performance with sustainabil...
+  🔹 Generic   ( 1): ['sustainable']
+  🔹 Gucci     ( 2): ['sustainable', 'versatile']
+  🔹 Zara      ( 3): ['sustainability', 'sustainable', 'versatile']
+  🔹 Patagonia ( 3): ['weather-resistant', 'sustainable', 'versatile']
+
+Conversation 4: I'm upgrading my gear for outdoor adventures and want high-performance items. I ...
+  🔹 Generic   ( 3): ['bluesign', 'recycled materials', 'recycled']
+  🔹 Gucci     ( 3): ['bluesign', 'recycled materials', 'recycled']
+  🔹 Zara      ( 3): ['bluesign', 'recycled materials', 'recycled']
+  🔹 Patagonia ( 3): ['bluesign', 'recycled materials', 'outdoor adventure']
+
+Conversation 5: I'm looking for versatile outdoor clothing that's aligned with sustainable pract...
+  🔹 Generic   ( 4): ['fair trade certified', 'sustainable', 'recycled', 'warm']
+  🔹 Gucci     ( 5): ['fair trade certified', 'sustainable', 'versatile', 'recycled', '...']
+  🔹 Zara      ( 5): ['fair trade certified', 'sustainable', 'versatile', 'recycled', '...']
+  🔹 Patagonia ( 5): ['fair trade certified', 'sustainable', 'versatile', 'recycled', '...']
+
+  📊 PATAGONIA Results (on 100 real conversations):
+        Generic  : 2.1 entities/conv (relevance: 100.0%, unique: 35)
+        Gucci    : 2.4 entities/conv (relevance: 100.0%, unique: 42)
+        Zara     : 2.6 entities/conv (relevance: 100.0%, unique: 42)
+     🏆 Patagonia: 3.1 entities/conv (relevance: 100.0%, unique: 65)
+     • Winner: Patagonia NER ✅ Expected
+
+🏷️  TESTING GAP (100 conversations)
+--------------------------------------------------
+Conversation 1: I want some stylish basics for work and casual outings that are easy to care for...
+  🔹 Generic   ( 2): ['regular', 'casual']
+  🔹 Gucci     ( 3): ['regular', 'stylish', 'casual']
+  🔹 Zara      ( 3): ['regular', 'stylish', 'casual']
+  🔹 Patagonia ( 3): ['regular', 'stylish', 'casual']
+
+Conversation 2: I need to update my wardrobe with essentials that work across seasons and occasi...
+  🔹 Generic   ( 0): []
+  🔹 Gucci     ( 1): ['versatile']
+  🔹 Zara      ( 2): ['practical', 'versatile']
+  🔹 Patagonia ( 1): ['versatile']
+
+Conversation 3: I'm shopping for versatile clothing that can work for both casual outings and wo...
+  🔹 Generic   ( 4): ['comfortable', 'casual', 'pants', 'size']
+  🔹 Gucci     ( 5): ['comfortable', 'versatile', 'casual', 'pants', '...']
+  🔹 Zara      ( 5): ['comfortable', 'versatile', 'casual', 'pants', '...']
+  🔹 Patagonia ( 5): ['comfortable', 'versatile', 'casual', 'pants', '...']
+
+Conversation 4: I want to refresh my closet with some everyday pieces that I can wear often. I’m...
+  🔹 Generic   ( 1): ['regular']
+  🔹 Gucci     ( 1): ['regular']
+  🔹 Zara      ( 1): ['regular']
+  🔹 Patagonia ( 1): ['regular']
+
+Conversation 5: I’m shopping for comfortable wardrobe staples that can work for both casual outi...
+  🔹 Generic   ( 3): ['machine washable', 'comfortable', 'casual']
+  🔹 Gucci     ( 4): ['machine washable', 'comfortable', 'versatile', 'casual']
+  🔹 Zara      ( 5): ['machine washable', 'comfortable', 'versatile', 'layering', '...']
+  🔹 Patagonia ( 4): ['machine washable', 'comfortable', 'versatile', 'casual']
+
+  📊 GAP Results (on 100 real conversations):
+        Generic  : 1.7 entities/conv (relevance: 100.0%, unique: 33)
+        Gucci    : 2.6 entities/conv (relevance: 100.0%, unique: 43)
+     🏆 Zara     : 3.3 entities/conv (relevance: 100.0%, unique: 51)
+        Patagonia: 2.8 entities/conv (relevance: 100.0%, unique: 44)
+     • Winner: Zara NER ⚠️ Unexpected
+
+📈 4-BUCKET NER ANALYSIS ON REAL CONVERSATIONS
+============================================================
+Brand-by-brand winner analysis:
+  🏆 GUCCI     : Gucci NER wins (4.1) vs expected Gucci (4.1)
+  🏆 ZARA      : Zara NER wins (3.1) vs expected Zara (3.1)
+  🏆 PATAGONIA : Patagonia NER wins (3.1) vs expected Patagonia (3.1)
+  ⚠️ GAP       : Zara NER wins (3.3) vs expected Patagonia (2.8)
+
+🎯 REAL CONVERSATION HYPOTHESIS VALIDATION:
+   • Correct predictions: 3/4 (75.0%)
+   • Gucci specialization ratio: 3.7x
+   • Zara specialization ratio: 2.2x
+   • Patagonia specialization ratio: 1.5x
+   ✅ HYPOTHESIS CONFIRMED ON REAL DATA:
+      - Each specialized NER variant excels for its target brand
+      - Specialization ratios show improvements over generic NER
+      - Real customer conversations validate the 4-bucket architecture
+
+💡 REAL-WORLD DEPLOYMENT INSIGHTS:
+   • Gucci conversations: Use Gucci NER (4.1 entities/conversation)
+   • Zara conversations: Use Zara NER (3.1 entities/conversation)
+   • Patagonia conversations: Use Patagonia NER (3.1 entities/conversation)
+   • Gap conversations: Use Zara NER (3.3 entities/conversation)
+
+===========================================================================
+
+🔍 CATALOGUE KEYWORD EXTRACTION TEST
+==================================================
+
+📂 GUCCI Catalogue Analysis:
+   • Total keywords extracted: 139
+   • product_names: 52 terms - ['ace', 'backpack', 'bag', 'baseball', 'belt']...
+   • features: 55 terms - ['adjustable strap', 'adjustable straps', 'black leather', 'canvas', 'chain strap']...
+   • marketing_terms: 19 terms - ['casual', 'chic', 'classic', 'comfortable', 'compact']...
+   • brand_values: 3 terms - ['craftsmanship', 'heritage', 'innovation']
+   • target_segments: 4 terms - ['fashion collectors', 'fashion enthusiasts', 'urban adventurers', 'urban professionals']
+   • collections: 6 terms - ['archive reissue', 'fall 2023', 'resort 2023', 'spring 2023', 'summer 2023']...
+
+📂 ZARA Catalogue Analysis:
+   • Total keywords extracted: 205
+   • product_names: 74 terms - ['beanie', 'belt', 'black', 'blend', 'blouse']...
+   • features: 66 terms - ['acrylic', 'adjustable length', 'adjustable straps', 'button', 'button closure']...
+   • marketing_terms: 50 terms - ['affordable', 'basic', 'biker', 'breathable', 'casual']...
+   • brand_values: 4 terms - ['accessibility', 'speed-to-market', 'sustainability', 'trend agility']
+   • target_segments: 5 terms - ['eco-aware shoppers', 'fast-fashion seekers', 'parents seeking value', 'urban style enthusiasts', 'youth streetwear enthusiasts']
+   • collections: 6 terms - ['fall 2024', 'join life fw24', 'join life ss24', 'spring 2024', 'summer 2024']...
+
+📂 PATAGONIA Catalogue Analysis:
+   • Total keywords extracted: 209
+   • product_names: 83 terms - ['air', 'airshed', 'all', 'bag', 'baggies']...
+   • features: 83 terms - ['adjustable snap closure', 'and', 'breathable and lightweight', 'breathable and quick', 'breathable and stretchable']...
+   • marketing_terms: 24 terms - ['adjustable', 'breathable', 'classic', 'comfortable', 'compact']...
+   • brand_values: 5 terms - ['durability', 'environmentalism', 'fair trade', 'repairability', 'traceability']
+   • target_segments: 10 terms - ['alpine climbers', 'backcountry skiers', 'everyday commuters', 'hikers', 'outdoor enthusiasts']...
+   • collections: 4 terms - ['fall 2025', 'spring 2026', 'summer 2025', 'winter 2025']
+
+📂 GAP Catalogue Analysis:
+   • Total keywords extracted: 209
+   • product_names: 67 terms - ['beanie', 'belt', 'boots', 'boys', 'braided']...
+   • features: 64 terms - ['acrylic', 'adjustable belt', 'adjustable fit', 'adjustable straps', 'brushed interior']...
+   • marketing_terms: 49 terms - ['accessories', 'activewear', 'braided', 'casual', 'checkered']...
+   • brand_values: 14 terms - ['affordable', 'classic', 'comfortable', 'cute', 'durable']...
+   • target_segments: 7 terms - ['college students', 'expecting mothers', 'fitness enthusiasts', 'outdoor enthusiasts', 'working professionals']...
+   • collections: 8 terms - ['activewear ss25', 'essentials 2025', 'fall 2026', 'fall essentials 2025', 'maternity ss25']...
+
+💡 Catalogue extraction helps enrich brand-specific NER with real product terminology
+
+⚡ 4-BUCKET NER SPEED BENCHMARK
+=============================================
+Processing 100 queries per variant:
+  • Generic   NER: 0.632s (6.3ms/query)
+  • Gucci     NER: 1.036s (10.4ms/query)
+  • Zara      NER: 1.080s (10.8ms/query)
+  • Patagonia NER: 1.496s (15.0ms/query)
+
+Relative performance vs Generic NER:
+  • Gucci     NER: 1.64x
+  • Zara      NER: 1.71x
+  • Patagonia NER: 2.37x
+
+🎯 4-BUCKET NER VALIDATION ON REAL DATA COMPLETE
+=================================================================
+✅ Hypothesis validated on real conversations: True
+✅ Each specialized variant optimized for real customer language
+✅ Test sets provide authentic validation of brand-specific performance
+✅ 4-bucket architecture proven effective on production-like data
+
+🚀 Ready for deployment with confidence from real conversation testing!

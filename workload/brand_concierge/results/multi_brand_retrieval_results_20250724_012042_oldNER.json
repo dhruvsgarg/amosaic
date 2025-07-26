@@ -1,0 +1,327 @@
+{
+  "timestamp": "2025-07-24T01:20:42.570737",
+  "test_summary": {
+    "total_brands_tested": 4,
+    "samples_per_brand": 400,
+    "strategy_wins": {
+      "S4_Hybrid": 1,
+      "S1_Exact": 3
+    },
+    "avg_f1_scores": {
+      "S4_Hybrid": 0.15708487428838608,
+      "S1_Exact": 0.1657308732708783,
+      "S2_Intent": 0.15743639704805326,
+      "S3_Semantic": 0.1399142316627472
+    }
+  },
+  "brand_results": {
+    "gucci": {
+      "best_strategy": "S4_Hybrid",
+      "f1": 0.20457732891166772,
+      "hit_rate": 0.6925,
+      "precision": 0.23112500000000033,
+      "recall": 0.1835000000000006
+    },
+    "patagonia": {
+      "best_strategy": "S1_Exact",
+      "f1": 0.11286515207035552,
+      "hit_rate": 0.4875,
+      "precision": 0.10391666666666673,
+      "recall": 0.12350000000000014
+    },
+    "gap": {
+      "best_strategy": "S1_Exact",
+      "f1": 0.18707019009818276,
+      "hit_rate": 0.6075,
+      "precision": 0.2491666666666663,
+      "recall": 0.14975000000000033
+    },
+    "zara": {
+      "best_strategy": "S1_Exact",
+      "f1": 0.15845948072383986,
+      "hit_rate": 0.5925,
+      "precision": 0.16700000000000031,
+      "recall": 0.15075000000000036
+    }
+  },
+  "detailed_results": {
+    "gucci": {
+      "performance": {
+        "S1_Exact": {
+          "hit_rate": 0.7075,
+          "precision": 0.21383333333333357,
+          "recall": 0.19600000000000065,
+          "f1_score": 0.20452867019113505
+        },
+        "S2_Intent": {
+          "hit_rate": 0.685,
+          "precision": 0.20404166666666676,
+          "recall": 0.19850000000000062,
+          "f1_score": 0.2012326881275234
+        },
+        "S3_Semantic": {
+          "hit_rate": 0.595,
+          "precision": 0.24074999999999996,
+          "recall": 0.14850000000000035,
+          "f1_score": 0.18369364161849736
+        },
+        "S4_Hybrid": {
+          "hit_rate": 0.6925,
+          "precision": 0.23112500000000033,
+          "recall": 0.1835000000000006,
+          "f1_score": 0.20457732891166772
+        }
+      },
+      "rankings": [
+        [
+          "S4_Hybrid",
+          {
+            "hit_rate": 0.6925,
+            "precision": 0.23112500000000033,
+            "recall": 0.1835000000000006,
+            "f1_score": 0.20457732891166772
+          }
+        ],
+        [
+          "S1_Exact",
+          {
+            "hit_rate": 0.7075,
+            "precision": 0.21383333333333357,
+            "recall": 0.19600000000000065,
+            "f1_score": 0.20452867019113505
+          }
+        ],
+        [
+          "S2_Intent",
+          {
+            "hit_rate": 0.685,
+            "precision": 0.20404166666666676,
+            "recall": 0.19850000000000062,
+            "f1_score": 0.2012326881275234
+          }
+        ],
+        [
+          "S3_Semantic",
+          {
+            "hit_rate": 0.595,
+            "precision": 0.24074999999999996,
+            "recall": 0.14850000000000035,
+            "f1_score": 0.18369364161849736
+          }
+        ]
+      ],
+      "best_strategy": "S4_Hybrid",
+      "best_f1": 0.20457732891166772
+    },
+    "patagonia": {
+      "performance": {
+        "S1_Exact": {
+          "hit_rate": 0.4875,
+          "precision": 0.10391666666666673,
+          "recall": 0.12350000000000014,
+          "f1_score": 0.11286515207035552
+        },
+        "S2_Intent": {
+          "hit_rate": 0.475,
+          "precision": 0.10100000000000006,
+          "recall": 0.1185000000000001,
+          "f1_score": 0.1090523917995445
+        },
+        "S3_Semantic": {
+          "hit_rate": 0.3925,
+          "precision": 0.08062500000000009,
+          "recall": 0.09399999999999994,
+          "f1_score": 0.08680028632784541
+        },
+        "S4_Hybrid": {
+          "hit_rate": 0.465,
+          "precision": 0.09750000000000003,
+          "recall": 0.11300000000000007,
+          "f1_score": 0.10467933491686465
+        }
+      },
+      "rankings": [
+        [
+          "S1_Exact",
+          {
+            "hit_rate": 0.4875,
+            "precision": 0.10391666666666673,
+            "recall": 0.12350000000000014,
+            "f1_score": 0.11286515207035552
+          }
+        ],
+        [
+          "S2_Intent",
+          {
+            "hit_rate": 0.475,
+            "precision": 0.10100000000000006,
+            "recall": 0.1185000000000001,
+            "f1_score": 0.1090523917995445
+          }
+        ],
+        [
+          "S4_Hybrid",
+          {
+            "hit_rate": 0.465,
+            "precision": 0.09750000000000003,
+            "recall": 0.11300000000000007,
+            "f1_score": 0.10467933491686465
+          }
+        ],
+        [
+          "S3_Semantic",
+          {
+            "hit_rate": 0.3925,
+            "precision": 0.08062500000000009,
+            "recall": 0.09399999999999994,
+            "f1_score": 0.08680028632784541
+          }
+        ]
+      ],
+      "best_strategy": "S1_Exact",
+      "best_f1": 0.11286515207035552
+    },
+    "gap": {
+      "performance": {
+        "S1_Exact": {
+          "hit_rate": 0.6075,
+          "precision": 0.2491666666666663,
+          "recall": 0.14975000000000033,
+          "f1_score": 0.18707019009818276
+        },
+        "S2_Intent": {
+          "hit_rate": 0.5725,
+          "precision": 0.22749999999999967,
+          "recall": 0.13712500000000027,
+          "f1_score": 0.171112444292081
+        },
+        "S3_Semantic": {
+          "hit_rate": 0.52,
+          "precision": 0.20416666666666647,
+          "recall": 0.12337500000000023,
+          "f1_score": 0.15380676758682113
+        },
+        "S4_Hybrid": {
+          "hit_rate": 0.545,
+          "precision": 0.21395833333333314,
+          "recall": 0.12975000000000017,
+          "f1_score": 0.1615386713541036
+        }
+      },
+      "rankings": [
+        [
+          "S1_Exact",
+          {
+            "hit_rate": 0.6075,
+            "precision": 0.2491666666666663,
+            "recall": 0.14975000000000033,
+            "f1_score": 0.18707019009818276
+          }
+        ],
+        [
+          "S2_Intent",
+          {
+            "hit_rate": 0.5725,
+            "precision": 0.22749999999999967,
+            "recall": 0.13712500000000027,
+            "f1_score": 0.171112444292081
+          }
+        ],
+        [
+          "S4_Hybrid",
+          {
+            "hit_rate": 0.545,
+            "precision": 0.21395833333333314,
+            "recall": 0.12975000000000017,
+            "f1_score": 0.1615386713541036
+          }
+        ],
+        [
+          "S3_Semantic",
+          {
+            "hit_rate": 0.52,
+            "precision": 0.20416666666666647,
+            "recall": 0.12337500000000023,
+            "f1_score": 0.15380676758682113
+          }
+        ]
+      ],
+      "best_strategy": "S1_Exact",
+      "best_f1": 0.18707019009818276
+    },
+    "zara": {
+      "performance": {
+        "S1_Exact": {
+          "hit_rate": 0.5925,
+          "precision": 0.16700000000000031,
+          "recall": 0.15075000000000036,
+          "f1_score": 0.15845948072383986
+        },
+        "S2_Intent": {
+          "hit_rate": 0.575,
+          "precision": 0.15325000000000003,
+          "recall": 0.14375000000000038,
+          "f1_score": 0.1483480639730642
+        },
+        "S3_Semantic": {
+          "hit_rate": 0.4925,
+          "precision": 0.15670833333333353,
+          "recall": 0.11912500000000018,
+          "f1_score": 0.13535623111782494
+        },
+        "S4_Hybrid": {
+          "hit_rate": 0.5775,
+          "precision": 0.17408333333333348,
+          "recall": 0.14387500000000036,
+          "f1_score": 0.15754416197090843
+        }
+      },
+      "rankings": [
+        [
+          "S1_Exact",
+          {
+            "hit_rate": 0.5925,
+            "precision": 0.16700000000000031,
+            "recall": 0.15075000000000036,
+            "f1_score": 0.15845948072383986
+          }
+        ],
+        [
+          "S4_Hybrid",
+          {
+            "hit_rate": 0.5775,
+            "precision": 0.17408333333333348,
+            "recall": 0.14387500000000036,
+            "f1_score": 0.15754416197090843
+          }
+        ],
+        [
+          "S2_Intent",
+          {
+            "hit_rate": 0.575,
+            "precision": 0.15325000000000003,
+            "recall": 0.14375000000000038,
+            "f1_score": 0.1483480639730642
+          }
+        ],
+        [
+          "S3_Semantic",
+          {
+            "hit_rate": 0.4925,
+            "precision": 0.15670833333333353,
+            "recall": 0.11912500000000018,
+            "f1_score": 0.13535623111782494
+          }
+        ]
+      ],
+      "best_strategy": "S1_Exact",
+      "best_f1": 0.15845948072383986
+    }
+  },
+  "hypothesis_evaluation": {
+    "s4_wins": 1,
+    "total_brands": 4,
+    "s4_success_rate": 0.25,
+    "conclusion": "REJECTED"
+  }
+}
