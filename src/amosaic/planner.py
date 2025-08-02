@@ -138,16 +138,19 @@ class ManualPlanner(Planner):
         state: Dict,
         component_capabilities_needed: List[str],
         keyword: str,
+        components_config: Dict[str, str] = None,
     ) -> List[str]:
         """
         Select specific components based on required capabilities and keyword matching.
-        For each capability needed, finds components that match both the capability and keyword.
+        If components_config is provided, use the specified components directly.
+        Otherwise, find components that match both the capability and keyword.
 
         Args:
             user_input: User input string
             state: Current state dictionary
             component_capabilities_needed: List of capability strings (e.g., ["intent_classifier"])
             keyword: Keyword to match in component ID or metadata (e.g., brand name like "gucci")
+            components_config: Optional dict mapping capability to component_id (e.g., {"ner": "gucci_optimized_ner"})
         """
         logger.info("ManualPlanner creating plan")
         log_execution_context(
@@ -167,66 +170,166 @@ class ManualPlanner(Planner):
 
         plan = []
 
-        # For each required capability, select component that matches both capability and keyword
+        # If components_config is provided, use the specified components directly
+        if components_config:
+            logger.info(f"Using provided component configuration: {components_config}")
+
+            # Map component mapping roles to actual capability names
+            capability_role_mapping = {
+                "intent_classifier": "intent_classifier",
+                "ner": "named_entity_recognition",
+                "retriever": "retrieval",
+            }
+
+            for capability in component_capabilities_needed:
+                # Find the role name that maps to this capability
+                role_name = None
+                for role, cap in capability_role_mapping.items():
+                    if cap == capability:
+                        role_name = role
+                        break
+
+                if role_name and role_name in components_config:
+                    component_id = components_config[role_name]
+
+                    # Verify the component exists and has the required capability
+                    component = None
+                    for comp in self.registry.components:
+                        if comp.id == component_id and capability in comp.capabilities:
+                            component = comp
+                            break
+
+                    if component:
+                        logger.info(
+                            f"Using configured component for {capability}: {component_id}"
+                        )
+                        plan.append(component_id)
+                    else:
+                        logger.error(
+                            f"Configured component '{component_id}' not found or doesn't have capability '{capability}'"
+                        )
+                        raise ValueError(
+                            f"Configured component '{component_id}' not found or doesn't have capability '{capability}'"
+                        )
+                else:
+                    logger.warning(
+                        f"No component configured for capability '{capability}', falling back to keyword-based selection"
+                    )
+                    # Will use the original logic below for this capability
+                    components_config = (
+                        None  # Disable config mode for remaining capabilities
+                    )
+                    break
+
+            # If we successfully configured all components, return the plan
+            if len(plan) == len(component_capabilities_needed):
+                log_data_flow(
+                    "Plan created from configuration", f"execution_plan: {plan}"
+                )
+                return plan
+
+        # Original keyword-based selection logic (fallback or when no config provided)
+        logger.info("Using keyword-based component selection")
         for capability in component_capabilities_needed:
-            # First try: Filter components that have both the capability and keyword (brand-specific)
-            brand_specific_components = [
-                comp
-                for comp in self.registry.components
-                if capability in comp.capabilities and keyword in comp.id
-            ]
-
-            log_data_flow(
-                f"Component filtering for {capability} with keyword '{keyword}'",
-                f"found {len(brand_specific_components)} brand-specific components: {_safe_format_value([c.id for c in brand_specific_components])}",
-            )
-
             selected_comp = None
 
-            if brand_specific_components:
-                # Brand-specific component found - prefer this
-                if len(brand_specific_components) == 1:
-                    selected_comp = brand_specific_components[0]
-                    logger.info(
-                        f"Selected brand-specific component for {capability} with keyword '{keyword}': {selected_comp.id}"
-                    )
-                else:
-                    # Multiple matches - take the first one but log a warning
-                    selected_comp = brand_specific_components[0]
-                    logger.warning(
-                        f"Multiple brand-specific components found for {capability} with keyword '{keyword}', selecting first: {selected_comp.id}"
-                    )
-            else:
-                # Fallback: Look for generic components (typically brand="common")
-                generic_components = [
+            # Special handling for retrieval capability - prioritize strategy cards
+            if capability == "retrieval":
+                # Look for strategy-based retrievers (S1-S4) first
+                strategy_components = [
                     comp
                     for comp in self.registry.components
                     if capability in comp.capabilities
-                    and (
-                        hasattr(comp, "brand")
-                        and comp.brand == "common"
-                        or "generic" in comp.id
+                    and comp.id.startswith("s")
+                    and "retriever" in comp.id
+                ]
+
+                if strategy_components:
+                    # Default to S4 (hybrid) as it performed best in notebook tests
+                    preferred_strategy = "s4_retriever"
+                    selected_comp = next(
+                        (
+                            comp
+                            for comp in strategy_components
+                            if comp.id == preferred_strategy
+                        ),
+                        strategy_components[0],  # Fallback to first strategy component
                     )
+
+                    # Store brand information for component instantiation
+                    # Ensure brand is properly set and not None
+                    brand_value = keyword if keyword and keyword != "" else "gap"
+                    selected_comp.brand = brand_value
+                    logger.info(
+                        f"Set brand '{brand_value}' on strategy retriever {selected_comp.id}"
+                    )
+
+                    logger.info(
+                        f"Selected strategy-based retriever for brand '{keyword}': {selected_comp.id}"
+                    )
+                else:
+                    logger.warning(
+                        "No strategy-based retrievers found, falling back to legacy brand-specific selection"
+                    )
+
+            # General component selection (for non-retrieval or retrieval fallback)
+            if selected_comp is None:
+                # First try: Filter components that have both the capability and keyword (brand-specific)
+                brand_specific_components = [
+                    comp
+                    for comp in self.registry.components
+                    if capability in comp.capabilities and keyword in comp.id
                 ]
 
                 log_data_flow(
-                    f"Fallback: Component filtering for {capability} (generic)",
-                    f"found {len(generic_components)} generic components: {_safe_format_value([c.id for c in generic_components])}",
+                    f"Component filtering for {capability} with keyword '{keyword}'",
+                    f"found {len(brand_specific_components)} brand-specific components: {_safe_format_value([c.id for c in brand_specific_components])}",
                 )
 
-                if generic_components:
-                    selected_comp = generic_components[0]
-                    logger.info(
-                        f"Selected generic component for {capability} (fallback): {selected_comp.id}"
-                    )
+                if brand_specific_components:
+                    # Brand-specific component found - prefer this
+                    if len(brand_specific_components) == 1:
+                        selected_comp = brand_specific_components[0]
+                        logger.info(
+                            f"Selected brand-specific component for {capability} with keyword '{keyword}': {selected_comp.id}"
+                        )
+                    else:
+                        # Multiple matches - take the first one but log a warning
+                        selected_comp = brand_specific_components[0]
+                        logger.warning(
+                            f"Multiple brand-specific components found for {capability} with keyword '{keyword}', selecting first: {selected_comp.id}"
+                        )
                 else:
-                    # No components found - error
-                    logger.error(
-                        f"No components found for capability '{capability}' with keyword '{keyword}' (tried brand-specific and generic)"
+                    # Fallback: Look for generic components (typically brand="common")
+                    generic_components = [
+                        comp
+                        for comp in self.registry.components
+                        if capability in comp.capabilities
+                        and (
+                            hasattr(comp, "brand")
+                            and comp.brand == "common"
+                            or "generic" in comp.id
+                        )
+                    ]
+
+                    log_data_flow(
+                        f"Fallback: Component filtering for {capability} (generic)",
+                        f"found {len(generic_components)} generic components: {_safe_format_value([c.id for c in generic_components])}",
                     )
-                    raise ValueError(
-                        f"No components found for capability '{capability}' - tried brand-specific (with keyword '{keyword}') and generic components"
-                    )
+
+                    if generic_components:
+                        selected_comp = generic_components[0]
+                        logger.info(
+                            f"Selected generic component for {capability} (fallback): {selected_comp.id}"
+                        )
+                    else:
+                        # No components found - error
+                        logger.error(
+                            f"No components found for capability '{capability}' with keyword '{keyword}' (tried brand-specific and generic)"
+                        )
+                        raise ValueError(
+                            f"No components found for capability '{capability}' - tried brand-specific (with keyword '{keyword}') and generic components"
+                        )
 
             if selected_comp:
                 plan.append(selected_comp.id)
@@ -318,87 +421,160 @@ class HeuristicPlanner(Planner):
                 )
                 continue
 
-            # Score components based on heuristic rules
-            keyword_scores = {}
-
-            for keyword, trigger_words in heuristic_rules.items():
-                # Check if any components match this keyword
-                matching_components = [
-                    comp for comp in components_with_capability if keyword in comp.id
-                ]
-
-                if matching_components:
-                    # Calculate score based on trigger word matches
-                    score = 0
-                    for trigger_word in trigger_words:
-                        if trigger_word in input_lower:
-                            score += 1
-
-                    keyword_scores[keyword] = score
-                    logger.debug(
-                        f"Keyword '{keyword}' scored {score} for input '{user_input}'"
-                    )
-
-            log_data_flow(
-                "Heuristic scoring results",
-                f"input: '{user_input}', scores: {keyword_scores}",
-            )
-
-            # Select the keyword with highest score
-            selected_keyword = None
-            if keyword_scores and max(keyword_scores.values()) > 0:
-                selected_keyword = max(keyword_scores.items(), key=lambda x: x[1])[0]
-                logger.info(
-                    f"Selected keyword '{selected_keyword}' with score {keyword_scores[selected_keyword]}"
-                )
-            elif fallback_keyword:
-                selected_keyword = fallback_keyword
-                logger.warning(
-                    f"No keyword matches found, using fallback: '{selected_keyword}'"
-                )
-            else:
-                logger.error(
-                    f"No keyword matches found and no fallback provided for capability '{capability}'"
-                )
-                continue
-
-            # Find component matching the selected keyword
-            brand_specific_components = [
-                comp
-                for comp in components_with_capability
-                if selected_keyword in comp.id
-            ]
-
             selected_comp = None
+            selected_keyword = None
 
-            if brand_specific_components:
-                # Brand-specific component found - prefer this
-                selected_comp = brand_specific_components[0]  # Take first match
-                logger.info(
-                    f"Selected brand-specific component for {capability} using keyword '{selected_keyword}': {selected_comp.id}"
-                )
-            else:
-                # Fallback: Look for generic components within this capability
-                generic_components = [
+            # Special handling for retrieval capability - prioritize strategy cards
+            if capability == "retrieval":
+                # Look for strategy-based retrievers (S1-S4) first
+                strategy_components = [
                     comp
                     for comp in components_with_capability
-                    if (hasattr(comp, "brand") and comp.brand == "common")
-                    or "generic" in comp.id
+                    if comp.id.startswith("s") and "retriever" in comp.id
                 ]
 
-                if generic_components:
-                    selected_comp = generic_components[0]
+                if strategy_components:
+                    # Default to S4 (hybrid) as it performed best in notebook tests
+                    preferred_strategy = "s4_retriever"
+                    selected_comp = next(
+                        (
+                            comp
+                            for comp in strategy_components
+                            if comp.id == preferred_strategy
+                        ),
+                        strategy_components[0],  # Fallback to first strategy component
+                    )
+
+                    # Determine brand from heuristic scoring for component instantiation
+                    keyword_scores = {}
+                    for keyword, trigger_words in heuristic_rules.items():
+                        score = sum(
+                            1
+                            for trigger_word in trigger_words
+                            if trigger_word in input_lower
+                        )
+                        if score > 0:
+                            keyword_scores[keyword] = score
+
+                    if keyword_scores:
+                        selected_keyword = max(
+                            keyword_scores.items(), key=lambda x: x[1]
+                        )[0]
+                        logger.info(
+                            f"Detected brand '{selected_keyword}' from heuristics for strategy retriever"
+                        )
+                    else:
+                        selected_keyword = fallback_keyword or "gap"
+                        logger.info(
+                            f"Using fallback brand '{selected_keyword}' for strategy retriever"
+                        )
+
+                    # Store brand information for component instantiation
+                    # Ensure brand is properly set and not None
+                    brand_value = (
+                        selected_keyword
+                        if selected_keyword and selected_keyword != ""
+                        else "gap"
+                    )
+                    selected_comp.brand = brand_value
                     logger.info(
-                        f"Selected generic component for {capability} (fallback from keyword '{selected_keyword}'): {selected_comp.id}"
+                        f"Set brand '{brand_value}' on strategy retriever {selected_comp.id}"
+                    )
+
+                    logger.info(
+                        f"Selected strategy-based retriever for brand '{selected_keyword}': {selected_comp.id}"
+                    )
+                else:
+                    logger.warning(
+                        "No strategy-based retrievers found, falling back to legacy brand-specific selection"
+                    )
+                    # Fallback to legacy logic only if no strategy cards found
+                    pass  # Will be handled by the general logic below
+
+            # General component selection (for non-retrieval or retrieval fallback)
+            if selected_comp is None:
+                # Score components based on heuristic rules
+                keyword_scores = {}
+
+                for keyword, trigger_words in heuristic_rules.items():
+                    # Check if any components match this keyword
+                    matching_components = [
+                        comp
+                        for comp in components_with_capability
+                        if keyword in comp.id
+                    ]
+
+                    if matching_components:
+                        # Calculate score based on trigger word matches
+                        score = 0
+                        for trigger_word in trigger_words:
+                            if trigger_word in input_lower:
+                                score += 1
+
+                        keyword_scores[keyword] = score
+                        logger.debug(
+                            f"Keyword '{keyword}' scored {score} for input '{user_input}'"
+                        )
+
+                log_data_flow(
+                    "Heuristic scoring results",
+                    f"input: '{user_input}', scores: {keyword_scores}",
+                )
+
+                # Select the keyword with highest score
+                if keyword_scores and max(keyword_scores.values()) > 0:
+                    selected_keyword = max(keyword_scores.items(), key=lambda x: x[1])[
+                        0
+                    ]
+                    logger.info(
+                        f"Selected keyword '{selected_keyword}' with score {keyword_scores[selected_keyword]}"
+                    )
+                elif fallback_keyword:
+                    selected_keyword = fallback_keyword
+                    logger.warning(
+                        f"No keyword matches found, using fallback: '{selected_keyword}'"
                     )
                 else:
                     logger.error(
-                        f"No components found for capability '{capability}' with selected keyword '{selected_keyword}' (tried brand-specific and generic)"
+                        f"No keyword matches found and no fallback provided for capability '{capability}'"
                     )
+                    continue
+
+                # Find component matching the selected keyword
+                brand_specific_components = [
+                    comp
+                    for comp in components_with_capability
+                    if selected_keyword in comp.id
+                ]
+
+                if brand_specific_components:
+                    # Brand-specific component found - prefer this
+                    selected_comp = brand_specific_components[0]  # Take first match
+                    logger.info(
+                        f"Selected brand-specific component for {capability} using keyword '{selected_keyword}': {selected_comp.id}"
+                    )
+                else:
+                    # Fallback: Look for generic components within this capability
+                    generic_components = [
+                        comp
+                        for comp in components_with_capability
+                        if (hasattr(comp, "brand") and comp.brand == "common")
+                        or "generic" in comp.id
+                    ]
+
+                    if generic_components:
+                        selected_comp = generic_components[0]
+                        logger.info(
+                            f"Selected generic component for {capability} (fallback from keyword '{selected_keyword}'): {selected_comp.id}"
+                        )
+                    else:
+                        logger.error(
+                            f"No components found for capability '{capability}' with selected keyword '{selected_keyword}' (tried brand-specific and generic)"
+                        )
 
             if selected_comp:
                 plan.append(selected_comp.id)
-                selected_keywords.append(selected_keyword)
+                selected_keywords.append(selected_keyword or "unknown")
 
         # If no components were selected, fallback to any available component
         if not plan and self.registry.components:

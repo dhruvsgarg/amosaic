@@ -980,6 +980,98 @@ class BaseRetriever(ABC):
         """Abstract method for retrieval implementation"""
         pass
 
+    def _ensure_distinct_product_names(
+        self, scored_products: List[Tuple[Product, float]]
+    ) -> List[Tuple[Product, float]]:
+        """
+        Deduplicate by product name and ensure we return top_k distinct product names.
+        For each unique product name, keep the highest scoring variant.
+        """
+        # Log original product names for visibility
+        original_names = [
+            f"{product.get('Name', 'Unknown')} (ID: {product.get('Product ID', 'N/A')}, Score: {score:.3f})"
+            for product, score in scored_products[:10]  # Show top 10 for brevity
+        ]
+
+        # Sort by score descending first
+        scored_products.sort(key=lambda x: x[1], reverse=True)
+
+        seen_names = set()
+        deduplicated_results = []
+        removed_duplicates = []
+
+        # First pass: collect highest scoring product for each unique name
+        for product, score in scored_products:
+            product_name = product.get("Name", "").strip().lower()
+            if product_name and product_name not in seen_names:
+                seen_names.add(product_name)
+                deduplicated_results.append((product, score))
+
+                # Stop if we have enough distinct names
+                if len(deduplicated_results) >= self.top_k:
+                    break
+            elif product_name in seen_names:
+                # Track removed duplicates for logging
+                removed_duplicates.append(
+                    f"{product.get('Name', 'Unknown')} (ID: {product.get('Product ID', 'N/A')}, Score: {score:.3f})"
+                )
+
+        # If we still don't have enough distinct names, fill with remaining products
+        # that have different names (even if similar)
+        if len(deduplicated_results) < self.top_k and len(deduplicated_results) < len(
+            self.catalog
+        ):
+            existing_product_ids = {
+                product.get("Product ID", id(product))
+                for product, _ in deduplicated_results
+            }
+
+            for product in self.catalog:
+                if len(deduplicated_results) >= self.top_k:
+                    break
+
+                product_id = product.get("Product ID", id(product))
+                product_name = product.get("Name", "").strip().lower()
+
+                if (
+                    product_id not in existing_product_ids
+                    and product_name not in seen_names
+                ):
+                    # Assign a low score to ensure these are ranked last
+                    deduplicated_results.append((product, 0.001))
+                    seen_names.add(product_name)
+
+        # Log final deduplicated names for visibility
+        final_names = [
+            f"{product.get('Name', 'Unknown')} (ID: {product.get('Product ID', 'N/A')}, Score: {score:.3f})"
+            for product, score in deduplicated_results
+        ]
+
+        # Detailed logging with actual product names
+        if removed_duplicates:
+            logger.info(
+                f"🔄 NAME DEDUPLICATION APPLIED | "
+                f"Original: {len(scored_products)} products -> Final: {len(deduplicated_results)} distinct names | "
+                f"Removed {len(removed_duplicates)} duplicates"
+            )
+            logger.info(f"   📦 BEFORE: {original_names}")
+            logger.info(f"   ✅ AFTER:  {final_names}")
+            if len(removed_duplicates) <= 5:  # Show removed duplicates if not too many
+                logger.info(f"   ❌ REMOVED: {removed_duplicates}")
+            else:
+                logger.info(
+                    f"   ❌ REMOVED: {removed_duplicates[:3]} ... and {len(removed_duplicates)-3} more"
+                )
+        else:
+            logger.info(
+                f"✨ NO DEDUPLICATION NEEDED | "
+                f"All {len(scored_products)} products already have distinct names | "
+                f"Returning top {len(deduplicated_results)}"
+            )
+            logger.info(f"   📦 PRODUCTS: {final_names}")
+
+        return deduplicated_results
+
     def _ensure_minimum_results(
         self, scored_products: List[Tuple[Product, float]]
     ) -> List[Tuple[Product, float]]:
@@ -1169,12 +1261,11 @@ class S1ExactMatchRetriever(BaseRetriever):
             )
             scored_products.append((product, enhanced_score))
 
-        # CRITICAL FIX: Always ensure we have top_k results
+        # CRITICAL FIX: Always ensure we have top_k results with distinct names
         scored_products = self._ensure_minimum_results(scored_products)
 
-        # Sort by score descending and return top K
-        scored_products.sort(key=lambda x: x[1], reverse=True)
-        results = scored_products[: self.top_k]
+        # Ensure distinct product names and sort by score
+        results = self._ensure_distinct_product_names(scored_products)
 
         # Record performance for learning
         self._record_performance(
@@ -1319,12 +1410,11 @@ class S2IntentWeightedRetriever(BaseRetriever):
             )
             scored_products.append((product, enhanced_score))
 
-        # CRITICAL FIX: Always ensure we have top_k results
+        # CRITICAL FIX: Always ensure we have top_k results with distinct names
         scored_products = self._ensure_minimum_results(scored_products)
 
-        # Sort by score descending and return top K
-        scored_products.sort(key=lambda x: x[1], reverse=True)
-        results = scored_products[: self.top_k]
+        # Ensure distinct product names and sort by score
+        results = self._ensure_distinct_product_names(scored_products)
 
         # Record performance for learning
         self._record_performance("s2", intent_label, query, results)
@@ -1627,9 +1717,8 @@ class S3SemanticRetriever(BaseRetriever):
                 logger.warning("S3 no scored products - creating fallback scores")
                 scored_products = [(product, 0.001) for product in self.catalog]
 
-            # Sort by enhanced score descending and return top K
-            scored_products.sort(key=lambda x: x[1], reverse=True)
-            results = scored_products[: self.top_k]
+            # Ensure distinct product names and sort by score
+            results = self._ensure_distinct_product_names(scored_products)
 
             # Record performance for learning
             self._record_performance("s3", intent_label, query, results)
@@ -1826,9 +1915,8 @@ class S3SemanticRetriever(BaseRetriever):
             )
             scored_products.append((product, enhanced_score))
 
-        # Sort by similarity descending and return top K
-        scored_products.sort(key=lambda x: x[1], reverse=True)
-        return scored_products[: self.top_k]
+        # Ensure distinct product names and sort by score
+        return self._ensure_distinct_product_names(scored_products)
 
 
 class S4HybridRetriever(BaseRetriever):
@@ -1925,8 +2013,7 @@ class S4HybridRetriever(BaseRetriever):
                 "S4 hybrid - both strategies returned empty, creating fallback results"
             )
             fallback_results = [(product, 0.001) for product in self.catalog]
-            fallback_results.sort(key=lambda x: x[1], reverse=True)
-            final_results = fallback_results[: self.top_k]
+            final_results = self._ensure_distinct_product_names(fallback_results)
             self._record_performance("s4", intent_label, query, final_results)
             return final_results
 
@@ -1940,9 +2027,8 @@ class S4HybridRetriever(BaseRetriever):
             contextually_expanded_query,
         )
 
-        # Sort by fused score descending and return top K
-        fused_results.sort(key=lambda x: x[1], reverse=True)
-        final_results = fused_results[: self.top_k]
+        # Ensure distinct product names and sort by score
+        final_results = self._ensure_distinct_product_names(fused_results)
 
         # Record performance for learning
         self._record_performance("s4", intent_label, query, final_results)

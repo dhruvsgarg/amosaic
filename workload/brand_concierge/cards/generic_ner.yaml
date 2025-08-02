@@ -1,8 +1,8 @@
 id: "generic_cross_brand_ner"
-version: "1.0.0"
-description: "Generic Named Entity Recognition component optimized for cross-brand apparel conversations"
+version: "2.0.0"
+description: "Generic Named Entity Recognition component - 4-Bucket Modular Architecture Foundation"
 brand: "generic"
-specialization: "Optimized for common apparel terminology across multiple brands including Gap, Zara, Patagonia, and other non-luxury fashion retailers"
+specialization: "Foundation layer for 4-bucket NER system. Streamlined, brand-neutral apparel terminology covering universal materials, product types, colors, and styles. Serves as base for specialized variants (gucci, zara, patagonia) and standalone for brand-agnostic conversations."
 capabilities: ["named_entity_recognition"]
 target_demographics: "Customers across diverse apparel brands discussing everyday fashion, sustainable clothing, casual wear, and affordable fashion"
 brand_values: "Accessibility, versatility, comfort, sustainability, practicality, everyday style"
@@ -39,15 +39,18 @@ performance_stats:
   multi_word_phrase_support: true
   position_aware_matching: true
   
-# Enhanced Entity Categories (Generic Cross-Brand)
+# Entity Categories (4-Bucket Architecture: Streamlined Generic Foundation)
 entity_categories:
-  material: ["cotton", "wool", "polyester", "nylon", "denim", "canvas", "leather", "fleece", "organic cotton", "recycled polyester", "recycled materials", "sustainable materials", "eco-friendly materials"]
-  product_type: ["shirt", "t-shirt", "pants", "jeans", "dress", "jacket", "sweater", "hoodie", "bag", "handbag", "shoes", "sneakers", "boots", "shorts", "skirt", "blazer"]
-  accessory: ["belt", "scarf", "hat", "cap", "sunglasses", "watch", "jewelry", "gloves", "luggage", "phone case", "keychain"]
-  color: ["black", "white", "blue", "red", "green", "brown", "gray", "navy", "beige", "khaki", "pink", "purple", "yellow", "orange"]
+  # Core universal materials - brand-neutral foundation
+  material: ["cotton", "wool", "leather", "silk", "linen", "denim", "canvas", "polyester", "nylon", "spandex", "elastane", "fleece", "cotton blend", "stretch", "waterproof", "breathable", "organic", "recycled", "eco-friendly", "sustainable"]
+  # Universal product types - covering all apparel categories
+  product_type: ["shirt", "t-shirt", "top", "blouse", "sweater", "hoodie", "jacket", "coat", "pants", "jeans", "shorts", "skirt", "dress", "shoes", "sneakers", "boots", "sandals", "heels", "flats", "bag", "handbag", "backpack", "belt", "hat", "scarf", "watch"]
+  # Basic color palette - common across all brands
+  color: ["black", "white", "gray", "brown", "navy", "blue", "red", "green", "yellow", "pink", "purple", "orange", "beige", "khaki"]
+  # Universal style descriptors - brand-neutral
   style: ["casual", "formal", "comfortable", "relaxed", "slim", "oversized", "vintage", "classic", "modern", "trendy", "athletic", "business"]
-  technical_terms: ["adjustable", "breathable", "moisture-wicking", "water-resistant", "machine washable", "quick-dry", "packable", "lightweight", "durable", "stretchy"]
-  brand_positioning: ["affordable", "comfortable", "practical", "versatile", "sustainable", "eco-friendly", "organic", "recycled", "performance", "outdoor", "casual", "trendy"]
+  # Technical features - common across apparel
+  features: ["adjustable", "breathable", "moisture-wicking", "water-resistant", "machine washable", "quick-dry", "packable", "lightweight", "durable", "stretchy", "pockets", "zipper", "button", "velcro"]
 
 # Extraction Configuration (Generic)
 extraction_config:
@@ -78,21 +81,23 @@ infrastructure:
   disk_space_mb: 80
   cpu_cores: 1
 
-# Brand Compatibility (reflect cross-brand optimization)
+# Brand Compatibility (4-Bucket Architecture Foundation)
 brand_compatibility:
-  gap: "OPTIMIZED - 2.0 entities/query, excellent for casual everyday wear"
-  zara: "OPTIMIZED - 1.8 entities/query, good for trendy fashion terminology"
-  patagonia: "OPTIMIZED - 2.2 entities/query, excellent for sustainable outdoor gear"
-  generic_brands: "RECOMMENDED - Balanced performance across diverse apparel brands"
-  gucci: "NOT RECOMMENDED - Use gucci_optimized_ner for luxury fashion conversations"
+  generic_conversations: "PRIMARY USE - Universal apparel discussions without brand-specific context"
+  unknown_brands: "RECOMMENDED - Fallback for brands without specialized variants"
+  multi_brand_contexts: "EXCELLENT - Brand-neutral conversations covering multiple brands"
+  gucci: "USE SPECIALIZED - gucci_optimized_ner recommended for luxury fashion terminology"
+  zara: "USE SPECIALIZED - zara_optimized_ner recommended for fast-fashion and streetwear"
+  patagonia: "USE SPECIALIZED - patagonia_optimized_ner recommended for outdoor/sustainable terminology"
+  gap: "SUITABLE - Can use generic or patagonia_optimized_ner (Gap overlap features)"
 
-# Generic Optimization Notes
-optimization_notes:
-  primary_focus: "Cross-brand apparel conversations covering casual, sustainable, and everyday fashion"
-  optimization_target: "Customers discussing comfort, affordability, sustainability, and practical fashion across multiple brands"
-  performance_advantage: "Balanced entity extraction avoiding luxury-specific bias that hurts performance on casual brands"
-  recommended_use: "Deploy for Gap, Zara, Patagonia, and other non-luxury fashion brand interactions"
-  complementary_component: "Use alongside gucci_optimized_ner for comprehensive brand coverage"
+# 4-Bucket Architecture Integration
+modular_system:
+  architecture_type: "4-Bucket Generic Foundation"
+  specialized_variants: ["gucci_optimized_ner", "zara_optimized_ner", "patagonia_optimized_ner"]
+  selection_logic: "Use as standalone for brand-neutral conversations, or as foundation layer for specialized variants"
+  performance_advantage: "Streamlined, unbiased entity extraction suitable for universal apparel terminology"
+  deployment_strategy: "Deploy as part of 4-bucket system - serves as foundation and fallback component"
 
 # Hypothesis Validation Results
 validation_results:

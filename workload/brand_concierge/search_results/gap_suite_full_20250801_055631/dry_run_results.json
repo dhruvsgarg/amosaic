@@ -1,0 +1,51 @@
+{
+  "timestamp": "20250801_055631",
+  "brand": "gap",
+  "overall_success": true,
+  "strategy_results": {
+    "exhaustive_search": {
+      "success": true,
+      "duration": 0.0010352134704589844,
+      "configs_generated": 64,
+      "expected_configs": 64,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 64,
+        "strategy_used": "exhaustive_search"
+      }
+    },
+    "input_similarity": {
+      "success": true,
+      "duration": 17.17480969429016,
+      "configs_generated": 1,
+      "expected_configs": 1,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 1,
+        "strategy_used": "input_similarity"
+      }
+    },
+    "enhanced_similarity": {
+      "success": true,
+      "duration": 1.4918270111083984,
+      "configs_generated": 2,
+      "expected_configs": 2,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 2,
+        "strategy_used": "enhanced_similarity"
+      }
+    },
+    "hybrid_similarity": {
+      "success": true,
+      "duration": 2.963367223739624,
+      "configs_generated": 30,
+      "expected_configs": 20,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 30,
+        "strategy_used": "hybrid_similarity"
+      }
+    }
+  }
+}

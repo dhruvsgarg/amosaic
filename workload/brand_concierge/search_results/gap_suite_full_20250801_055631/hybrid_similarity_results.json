@@ -1,0 +1,1414 @@
+{
+  "strategy_id": "hybrid_similarity",
+  "strategy_name": "Hybrid Similarity Search",
+  "description": "Similarity-guided comprehensive search",
+  "focus": "Smart similarity ranking",
+  "budget": 30,
+  "success": true,
+  "duration_seconds": 2844.897300720215,
+  "timestamp": "2025-08-01T08:48:00.993572",
+  "brand": "gap",
+  "task_prompt": "Casual everyday clothing and family apparel assistant for Gap brand",
+  "test_set": [
+    "I'm searching for durable and versatile pants for everyday wear. I want something with a classic fit that works for both casual and semi-formal occasions. Do you have a way to check online stock levels for classic straight jeans?",
+    "I\u2019m looking for functional and stylish basics for my wardrobe. I want clothes that are comfortable, easy to care for, and fit well without being too loose or tight. Do your product descriptions include model stats or fit notes to help with sizing decisions? It would really help my purchase.",
+    "I\u2019m looking for some key wardrobe pieces that are functional but stylish. I want clothes that are durable, have minimal upkeep, and can be styled for both casual and slightly dressy occasions. What are your best recommendations for versatile everyday essentials that balance quality and affordability?",
+    "I\u2019m shopping for basics that I can mix and match easily with my current wardrobe. I\u2019d like help finding items that fit well and don\u2019t require much maintenance. What size should I order if I\u2019m between measurements? Do your size charts compare to standard sizing?",
+    "I\u2019m looking for comfortable, everyday clothes for me and my family. We need items that are durable, easy to wash, and suitable for different activities. What are your suggestions for kid-friendly accessories that complement basics like skirts or tees?",
+    "I\u2019m shopping for reliable clothing that\u2019s easy to wear for both work and casual outings. I\u2019m focusing on pieces that are versatile and provide comfort while still looking polished. Do you have any versatile basics like shirts or pants in stock? Can you also confirm size availability?",
+    "I want to update my closet with versatile pieces that are functional and stylish. I\u2019m looking for clothing that\u2019s neutral in color and works well for layering or standalone outfits. What are your recommendations for everyday staples that fit well and don\u2019t require special care?",
+    "I\u2019m shopping for some good-quality basics for my family. I\u2019m looking for versatile, everyday pieces that hold up well over time. What are your top essentials for comfort, durability, and easy care?",
+    "I\u2019m shopping for clothes that I can wear both at home and when running errands. I want versatile, comfortable pieces that can pair well with other items I already own. What are your best recommendations for durable, everyday basics that fit well?",
+    "I\u2019m looking for comfortable clothing that can handle frequent wear without losing shape or color. It\u2019s important that the materials are easy to care for and suitable for layering throughout the year. Do you offer discounts on items like sweatshirts or scarves during this season? Are there any promo codes available?",
+    "I\u2019m shopping for durable and stylish pieces that I can wear casually or dress up if needed, but I\u2019m always cautious about return policies. I want to know if I can get my money back or exchange items easily in case the fit or look isn\u2019t quite right. Do I need to cover shipping costs for returns, or is there a prepaid label provided with purchases?",
+    "I\u2019m searching for trendy basics that fit seamlessly into my daily life. I\u2019d love items that feel updated but aren\u2019t too complicated to style or care for. What top trends are you seeing for wearable colors, prints, or cuts this season?",
+    "I\u2019m looking to refresh my wardrobe with some basics that work for both workdays and weekends. I\u2019d like pieces that are versatile, durable, and easy to care for since I wear them often. Do you have any promotions or discounts running on everyday essentials like tees or jeans right now?",
+    "I need basics that are practical for daily wear, but still stylish. I\u2019m trying to find pieces that fit well and don\u2019t lose their shape after multiple washes. Could you explain the difference between slim and relaxed fits? What should I look for in terms of fabric stretch?",
+    "I\u2019m looking for clothing pieces that are easy to care for and hold up well over time. I want items that can be machine washed without fading or shrinking, especially for everyday wear. Can you tell me the best way to wash and dry clothes to maintain their fit and color?",
+    "I\u2019d like some recommendations for weekend outfits that are both cozy and fashionable. I\u2019m thinking of relaxed fits but with a little edge for outings like coffee runs or casual brunches. What items pair well for a laid-back vibe with stylish elements, like graphic tees or light pants?",
+    "I\u2019m shopping for some basics that I can use to build out my wardrobe. I need items that are comfortable but also have a flattering fit for me. What\u2019s the difference between slim fit and regular fit in your tops? Do you recommend one for a more tailored look?",
+    "I'm shopping for clothes that can keep up with my busy lifestyle, but also feel comfortable. I need items that fit well and are easy to care for since I wear them frequently. How do I determine the best fit for basics like tees or pants? Are your sizing charts straightforward to use?",
+    "I\u2019m looking for everyday clothing that\u2019s comfortable and low-maintenance. I want items that can survive frequent wear and easy cleaning, like machine washing. What are the best ways to wash and dry these items to preserve their quality?",
+    "I\u2019m looking for comfortable basics that I can mix and match for different occasions and seasons. Do you provide any personal styling advice or help in-store to build cohesive outfits? Are styling appointments available at your stores? I\u2019d love some help picking out versatile, everyday essentials.",
+    "I\u2019m refreshing my wardrobe with practical clothes that can be rotated easily. I prefer items that feel good to wear every day and hold up well after multiple washes. How true to size are your tops and bottoms? I want to avoid returns due to fit issues.",
+    "I\u2019m trying to build a wardrobe with neutral, everyday pieces. I need clothing that\u2019s comfortable, durable, and works for a busy lifestyle. Can you suggest items that are easy to care for and hold up well after frequent washing?",
+    "I really appreciate clothing that's both stylish and unique. Do you carry anything exclusive right now? I\u2019d like something versatile but rare\u2014maybe a limited edition piece that works for multiple occasions. Do you offer exclusive drops or numbered items with authenticity details? I\u2019d love to join a presale if there\u2019s a way to access early.",
+    "I\u2019m looking for clothing pieces that are stylish but not overly trendy\u2014something timeless. I\u2019d like to prioritize versatility and comfort, especially items that are functional for multiple seasons. What discounts do you currently offer on wardrobe essentials like jackets or scarves? Are there bulk-buy savings?",
+    "I need wardrobe basics that are versatile and suitable for both work and relaxed settings. I'm thinking of pieces that are neutral in color, easy to care for, and comfortable for all-day wear. Can you recommend everyday essentials that offer great fit and durability without breaking the bank?",
+    "I\u2019m shopping for versatile, everyday clothes that work for both indoors and outdoors. I\u2019d like clothes that have a timeless design and are made from durable, easy-care materials. Are there any clearance sales or tiered discounts on jackets or layering pieces right now?",
+    "I\u2019ve been having trouble finding good wardrobe basics that are both durable and versatile. I want pieces that can work for casual outings but also look polished enough for meetings or events. Do you have tips on how your site can help me pick reliable staples and avoid returns if sizing doesn\u2019t work?",
+    "I\u2019m shopping for outfits that can transition well between daytime and evening events. I\u2019d like versatile pieces that feel comfortable and elegant, especially dresses or skirts. Do you have recommendations for clothing styles that can work with both heels and flats?",
+    "Do you have any limited-run items or special pieces that won't be around for long? I\u2019m looking for exclusive apparel\u2014something unique, preferably with some kind of authentication or numbered release. Are there any pieces available that are part of a collectible or members-only drop? I'd love to know about release dates or presale access.",
+    "I\u2019m browsing for pieces that can be dressed up or down, depending on the occasion. I\u2019d like items that are easy to coordinate and comfortable for all-day wear. Which basics do you offer that are neutral in color and wash well over time?",
+    "I need clothes that are comfortable and will last through regular wear and washing. I want fabrics that are soft but durable and won\u2019t lose their shape over time. Can you give me detailed washing and drying instructions, especially for preventing fabric wear and tear?",
+    "I\u2019m trying to simplify my wardrobe with timeless staples. I want options that come in neutral colors and are easy to pair with other clothes. What are your top recommendations for well-made essentials that won\u2019t go out of style?"
+  ],
+  "summary": {
+    "total_configurations": 30,
+    "total_evaluations": 30,
+    "best_f1_score": 0.813,
+    "search_duration": 2844.8971812725067,
+    "strategy_used": "hybrid_similarity"
+  },
+  "configurations": [
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.813,
+        "precision": 0.839,
+        "recall": 0.788,
+        "exact_match_ratio": 0.163,
+        "jaccard_similarity": 0.094,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.21,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": {
+  "strategy_id": "hybrid_similarity",
+  "strategy_name": "Hybrid Similarity Search",
+  "description": "Similarity-guided comprehensive search",
+  "focus": "Smart similarity ranking",
+  "budget": 30,
+  "success": true,
+  "duration_seconds": 2844.897300720215,
+  "timestamp": "2025-08-01T08:48:00.993572",
+  "brand": "gap",
+  "task_prompt": "Casual everyday clothing and family apparel assistant for Gap brand",
+  "test_set": [
+    "I'm searching for durable and versatile pants for everyday wear. I want something with a classic fit that works for both casual and semi-formal occasions. Do you have a way to check online stock levels for classic straight jeans?",
+    "I\u2019m looking for functional and stylish basics for my wardrobe. I want clothes that are comfortable, easy to care for, and fit well without being too loose or tight. Do your product descriptions include model stats or fit notes to help with sizing decisions? It would really help my purchase.",
+    "I\u2019m looking for some key wardrobe pieces that are functional but stylish. I want clothes that are durable, have minimal upkeep, and can be styled for both casual and slightly dressy occasions. What are your best recommendations for versatile everyday essentials that balance quality and affordability?",
+    "I\u2019m shopping for basics that I can mix and match easily with my current wardrobe. I\u2019d like help finding items that fit well and don\u2019t require much maintenance. What size should I order if I\u2019m between measurements? Do your size charts compare to standard sizing?",
+    "I\u2019m looking for comfortable, everyday clothes for me and my family. We need items that are durable, easy to wash, and suitable for different activities. What are your suggestions for kid-friendly accessories that complement basics like skirts or tees?",
+    "I\u2019m shopping for reliable clothing that\u2019s easy to wear for both work and casual outings. I\u2019m focusing on pieces that are versatile and provide comfort while still looking polished. Do you have any versatile basics like shirts or pants in stock? Can you also confirm size availability?",
+    "I want to update my closet with versatile pieces that are functional and stylish. I\u2019m looking for clothing that\u2019s neutral in color and works well for layering or standalone outfits. What are your recommendations for everyday staples that fit well and don\u2019t require special care?",
+    "I\u2019m shopping for some good-quality basics for my family. I\u2019m looking for versatile, everyday pieces that hold up well over time. What are your top essentials for comfort, durability, and easy care?",
+    "I\u2019m shopping for clothes that I can wear both at home and when running errands. I want versatile, comfortable pieces that can pair well with other items I already own. What are your best recommendations for durable, everyday basics that fit well?",
+    "I\u2019m looking for comfortable clothing that can handle frequent wear without losing shape or color. It\u2019s important that the materials are easy to care for and suitable for layering throughout the year. Do you offer discounts on items like sweatshirts or scarves during this season? Are there any promo codes available?",
+    "I\u2019m shopping for durable and stylish pieces that I can wear casually or dress up if needed, but I\u2019m always cautious about return policies. I want to know if I can get my money back or exchange items easily in case the fit or look isn\u2019t quite right. Do I need to cover shipping costs for returns, or is there a prepaid label provided with purchases?",
+    "I\u2019m searching for trendy basics that fit seamlessly into my daily life. I\u2019d love items that feel updated but aren\u2019t too complicated to style or care for. What top trends are you seeing for wearable colors, prints, or cuts this season?",
+    "I\u2019m looking to refresh my wardrobe with some basics that work for both workdays and weekends. I\u2019d like pieces that are versatile, durable, and easy to care for since I wear them often. Do you have any promotions or discounts running on everyday essentials like tees or jeans right now?",
+    "I need basics that are practical for daily wear, but still stylish. I\u2019m trying to find pieces that fit well and don\u2019t lose their shape after multiple washes. Could you explain the difference between slim and relaxed fits? What should I look for in terms of fabric stretch?",
+    "I\u2019m looking for clothing pieces that are easy to care for and hold up well over time. I want items that can be machine washed without fading or shrinking, especially for everyday wear. Can you tell me the best way to wash and dry clothes to maintain their fit and color?",
+    "I\u2019d like some recommendations for weekend outfits that are both cozy and fashionable. I\u2019m thinking of relaxed fits but with a little edge for outings like coffee runs or casual brunches. What items pair well for a laid-back vibe with stylish elements, like graphic tees or light pants?",
+    "I\u2019m shopping for some basics that I can use to build out my wardrobe. I need items that are comfortable but also have a flattering fit for me. What\u2019s the difference between slim fit and regular fit in your tops? Do you recommend one for a more tailored look?",
+    "I'm shopping for clothes that can keep up with my busy lifestyle, but also feel comfortable. I need items that fit well and are easy to care for since I wear them frequently. How do I determine the best fit for basics like tees or pants? Are your sizing charts straightforward to use?",
+    "I\u2019m looking for everyday clothing that\u2019s comfortable and low-maintenance. I want items that can survive frequent wear and easy cleaning, like machine washing. What are the best ways to wash and dry these items to preserve their quality?",
+    "I\u2019m looking for comfortable basics that I can mix and match for different occasions and seasons. Do you provide any personal styling advice or help in-store to build cohesive outfits? Are styling appointments available at your stores? I\u2019d love some help picking out versatile, everyday essentials.",
+    "I\u2019m refreshing my wardrobe with practical clothes that can be rotated easily. I prefer items that feel good to wear every day and hold up well after multiple washes. How true to size are your tops and bottoms? I want to avoid returns due to fit issues.",
+    "I\u2019m trying to build a wardrobe with neutral, everyday pieces. I need clothing that\u2019s comfortable, durable, and works for a busy lifestyle. Can you suggest items that are easy to care for and hold up well after frequent washing?",
+    "I really appreciate clothing that's both stylish and unique. Do you carry anything exclusive right now? I\u2019d like something versatile but rare\u2014maybe a limited edition piece that works for multiple occasions. Do you offer exclusive drops or numbered items with authenticity details? I\u2019d love to join a presale if there\u2019s a way to access early.",
+    "I\u2019m looking for clothing pieces that are stylish but not overly trendy\u2014something timeless. I\u2019d like to prioritize versatility and comfort, especially items that are functional for multiple seasons. What discounts do you currently offer on wardrobe essentials like jackets or scarves? Are there bulk-buy savings?",
+    "I need wardrobe basics that are versatile and suitable for both work and relaxed settings. I'm thinking of pieces that are neutral in color, easy to care for, and comfortable for all-day wear. Can you recommend everyday essentials that offer great fit and durability without breaking the bank?",
+    "I\u2019m shopping for versatile, everyday clothes that work for both indoors and outdoors. I\u2019d like clothes that have a timeless design and are made from durable, easy-care materials. Are there any clearance sales or tiered discounts on jackets or layering pieces right now?",
+    "I\u2019ve been having trouble finding good wardrobe basics that are both durable and versatile. I want pieces that can work for casual outings but also look polished enough for meetings or events. Do you have tips on how your site can help me pick reliable staples and avoid returns if sizing doesn\u2019t work?",
+    "I\u2019m shopping for outfits that can transition well between daytime and evening events. I\u2019d like versatile pieces that feel comfortable and elegant, especially dresses or skirts. Do you have recommendations for clothing styles that can work with both heels and flats?",
+    "Do you have any limited-run items or special pieces that won't be around for long? I\u2019m looking for exclusive apparel\u2014something unique, preferably with some kind of authentication or numbered release. Are there any pieces available that are part of a collectible or members-only drop? I'd love to know about release dates or presale access.",
+    "I\u2019m browsing for pieces that can be dressed up or down, depending on the occasion. I\u2019d like items that are easy to coordinate and comfortable for all-day wear. Which basics do you offer that are neutral in color and wash well over time?",
+    "I need clothes that are comfortable and will last through regular wear and washing. I want fabrics that are soft but durable and won\u2019t lose their shape over time. Can you give me detailed washing and drying instructions, especially for preventing fabric wear and tear?",
+    "I\u2019m trying to simplify my wardrobe with timeless staples. I want options that come in neutral colors and are easy to pair with other clothes. What are your top recommendations for well-made essentials that won\u2019t go out of style?"
+  ],
+  "summary": {
+    "total_configurations": 30,
+    "total_evaluations": 30,
+    "best_f1_score": 0.813,
+    "search_duration": 2844.8971812725067,
+    "strategy_used": "hybrid_similarity"
+  },
+  "configurations": [
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.813,
+        "precision": 0.839,
+        "recall": 0.788,
+        "exact_match_ratio": 0.163,
+        "jaccard_similarity": 0.094,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.21,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.163,
+          "recall": 0.163,
+          "f1_score": 0.163,
+          "exact_match_ratio": 0.163,
+          "jaccard_similarity": 0.094
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.8,
+        "precision": 0.812,
+        "recall": 0.788,
+        "exact_match_ratio": 0.163,
+        "jaccard_similarity": 0.094,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.4,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.163,
+          "recall": 0.163,
+          "f1_score": 0.163,
+          "exact_match_ratio": 0.163,
+          "jaccard_similarity": 0.094
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "zara_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.781,
+        "precision": 0.806,
+        "recall": 0.758,
+        "exact_match_ratio": 0.188,
+        "jaccard_similarity": 0.109,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.2,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_zara_optimized_ner": "zara_optimized_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 3.03
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.188,
+          "recall": 0.188,
+          "f1_score": 0.188,
+          "exact_match_ratio": 0.188,
+          "jaccard_similarity": 0.109
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "zara_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.781,
+        "precision": 0.806,
+        "recall": 0.758,
+        "exact_match_ratio": 0.2,
+        "jaccard_similarity": 0.116,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.37,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_zara_optimized_ner": "zara_optimized_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 3.03
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.2,
+          "recall": 0.2,
+          "f1_score": 0.2,
+          "exact_match_ratio": 0.2,
+          "jaccard_similarity": 0.116
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "gucci_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.774,
+        "precision": 0.828,
+        "recall": 0.727,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.102,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.22,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.175,
+          "f1_score": 0.175,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.102
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "gucci_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.774,
+        "precision": 0.828,
+        "recall": 0.727,
+        "exact_match_ratio": 0.188,
+        "jaccard_similarity": 0.109,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.42,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.188,
+          "recall": 0.188,
+          "f1_score": 0.188,
+          "exact_match_ratio": 0.188,
+          "jaccard_similarity": 0.109
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.762,
+        "precision": 0.8,
+        "recall": 0.727,
+        "exact_match_ratio": 0.15,
+        "jaccard_similarity": 0.085,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.41,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.15,
+          "recall": 0.15,
+          "f1_score": 0.15,
+          "exact_match_ratio": 0.15,
+          "jaccard_similarity": 0.085
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "generic_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.754,
+        "precision": 0.821,
+        "recall": 0.697,
+        "exact_match_ratio": 0.169,
+        "jaccard_similarity": 0.102,
+        "intent_accuracy": 0.688,
+        "latency_s": 2.36,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_generic_intent_classifier": "generic_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.688
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.169,
+          "recall": 0.169,
+          "f1_score": 0.169,
+          "exact_match_ratio": 0.169,
+          "jaccard_similarity": 0.102
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "zara_optimized_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.746,
+        "precision": 0.846,
+        "recall": 0.667,
+        "exact_match_ratio": 0.194,
+        "jaccard_similarity": 0.113,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.65,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_zara_optimized_ner": "zara_optimized_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 3.03
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.194,
+          "recall": 0.195,
+          "f1_score": 0.194,
+          "exact_match_ratio": 0.194,
+          "jaccard_similarity": 0.113
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.742,
+        "precision": 0.793,
+        "recall": 0.697,
+        "exact_match_ratio": 0.144,
+        "jaccard_similarity": 0.082,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.22,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.144,
+          "recall": 0.144,
+          "f1_score": 0.144,
+          "exact_match_ratio": 0.144,
+          "jaccard_similarity": 0.082
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.734,
+        "precision": 0.815,
+        "recall": 0.667,
+        "exact_match_ratio": 0.181,
+        "jaccard_similarity": 0.108,
+        "intent_accuracy": 0.344,
+        "latency_s": 4.1,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.181,
+          "recall": 0.184,
+          "f1_score": 0.182,
+          "exact_match_ratio": 0.181,
+          "jaccard_similarity": 0.108
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.734,
+        "precision": 0.815,
+        "recall": 0.667,
+        "exact_match_ratio": 0.181,
+        "jaccard_similarity": 0.108,
+        "intent_accuracy": 0.344,
+        "latency_s": 4.11,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.181,
+          "recall": 0.184,
+          "f1_score": 0.182,
+          "exact_match_ratio": 0.181,
+          "jaccard_similarity": 0.108
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "gucci_optimized_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.734,
+        "precision": 0.815,
+        "recall": 0.667,
+        "exact_match_ratio": 0.181,
+        "jaccard_similarity": 0.108,
+        "intent_accuracy": 0.344,
+        "latency_s": 4.12,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.181,
+          "recall": 0.184,
+          "f1_score": 0.182,
+          "exact_match_ratio": 0.181,
+          "jaccard_similarity": 0.108
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "zara_optimized_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.734,
+        "precision": 0.815,
+        "recall": 0.667,
+        "exact_match_ratio": 0.181,
+        "jaccard_similarity": 0.108,
+        "intent_accuracy": 0.344,
+        "latency_s": 4.13,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_zara_optimized_ner": "zara_optimized_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 3.03
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.181,
+          "recall": 0.184,
+          "f1_score": 0.182,
+          "exact_match_ratio": 0.181,
+          "jaccard_similarity": 0.108
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "generic_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "performance": {
+        "f1_score": 0.722,
+        "precision": 0.786,
+        "recall": 0.667,
+        "exact_match_ratio": 0.163,
+        "jaccard_similarity": 0.094,
+        "intent_accuracy": 0.688,
+        "latency_s": 2.39,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_generic_intent_classifier": "generic_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s1_retriever": "s1_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.688
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.163,
+          "recall": 0.163,
+          "f1_score": 0.163,
+          "exact_match_ratio": 0.163,
+          "jaccard_similarity": 0.094
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "zara_optimized_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.722,
+        "precision": 0.786,
+        "recall": 0.667,
+        "exact_match_ratio": 0.194,
+        "jaccard_similarity": 0.113,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.43,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_zara_optimized_ner": "zara_optimized_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 3.03
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.194,
+          "recall": 0.195,
+          "f1_score": 0.194,
+          "exact_match_ratio": 0.194,
+          "jaccard_similarity": 0.113
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "generic_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.722,
+        "precision": 0.786,
+        "recall": 0.667,
+        "exact_match_ratio": 0.2,
+        "jaccard_similarity": 0.118,
+        "intent_accuracy": 0.688,
+        "latency_s": 2.47,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_generic_intent_classifier": "generic_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.688
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.2,
+          "recall": 0.202,
+          "f1_score": 0.201,
+          "exact_match_ratio": 0.2,
+          "jaccard_similarity": 0.118
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "generic_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.722,
+        "precision": 0.786,
+        "recall": 0.667,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.102,
+        "intent_accuracy": 0.688,
+        "latency_s": 2.56,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_generic_intent_classifier": "generic_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.688
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.177,
+          "f1_score": 0.176,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.102
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.712,
+        "precision": 0.808,
+        "recall": 0.636,
+        "exact_match_ratio": 0.194,
+        "jaccard_similarity": 0.115,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.52,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.194,
+          "recall": 0.195,
+          "f1_score": 0.194,
+          "exact_match_ratio": 0.194,
+          "jaccard_similarity": 0.115
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.712,
+        "precision": 0.808,
+        "recall": 0.636,
+        "exact_match_ratio": 0.194,
+        "jaccard_similarity": 0.113,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.61,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.194,
+          "recall": 0.195,
+          "f1_score": 0.194,
+          "exact_match_ratio": 0.194,
+          "jaccard_similarity": 0.113
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gucci_intent_classifier",
+        "ner": "gucci_optimized_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.712,
+        "precision": 0.808,
+        "recall": 0.636,
+        "exact_match_ratio": 0.188,
+        "jaccard_similarity": 0.111,
+        "intent_accuracy": 0.344,
+        "latency_s": 2.62,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_gucci_intent_classifier": "gucci_intent_classifier",
+        "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.344
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.188,
+          "recall": 0.189,
+          "f1_score": 0.188,
+          "exact_match_ratio": 0.188,
+          "jaccard_similarity": 0.111
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.7,
+        "precision": 0.778,
+        "recall": 0.636,
+        "exact_match_ratio": 0.188,
+        "jaccard_similarity": 0.109,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.4,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.188,
+          "recall": 0.189,
+          "f1_score": 0.188,
+          "exact_match_ratio": 0.188,
+          "jaccard_similarity": 0.109
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "gucci_optimized_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.7,
+        "precision": 0.778,
+        "recall": 0.636,
+        "exact_match_ratio": 0.188,
+        "jaccard_similarity": 0.111,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.42,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.188,
+          "recall": 0.189,
+          "f1_score": 0.188,
+          "exact_match_ratio": 0.188,
+          "jaccard_similarity": 0.111
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s2_retriever"
+      },
+      "performance": {
+        "f1_score": 0.678,
+        "precision": 0.769,
+        "recall": 0.606,
+        "exact_match_ratio": 0.194,
+        "jaccard_similarity": 0.115,
+        "intent_accuracy": 0.406,
+        "latency_s": 2.29,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s2_retriever": "s2_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.194,
+          "recall": 0.195,
+          "f1_score": 0.194,
+          "exact_match_ratio": 0.194,
+          "jaccard_similarity": 0.115
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "generic_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.677,
+        "precision": 0.724,
+        "recall": 0.636,
+        "exact_match_ratio": 0.188,
+        "jaccard_similarity": 0.111,
+        "intent_accuracy": 0.688,
+        "latency_s": 4.08,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_generic_intent_classifier": "generic_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.688
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.188,
+          "recall": 0.191,
+          "f1_score": 0.189,
+          "exact_match_ratio": 0.188,
+          "jaccard_similarity": 0.111
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "generic_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.677,
+        "precision": 0.724,
+        "recall": 0.636,
+        "exact_match_ratio": 0.188,
+        "jaccard_similarity": 0.111,
+        "intent_accuracy": 0.688,
+        "latency_s": 4.2,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_generic_intent_classifier": "generic_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.688
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.188,
+          "recall": 0.191,
+          "f1_score": 0.189,
+          "exact_match_ratio": 0.188,
+          "jaccard_similarity": 0.111
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "zara_optimized_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.667,
+        "precision": 0.741,
+        "recall": 0.606,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.102,
+        "intent_accuracy": 0.406,
+        "latency_s": 3.92,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_zara_optimized_ner": "zara_optimized_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 3.03
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.178,
+          "f1_score": 0.176,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.102
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.667,
+        "precision": 0.741,
+        "recall": 0.606,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.102,
+        "intent_accuracy": 0.406,
+        "latency_s": 3.96,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.178,
+          "f1_score": 0.176,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.102
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "gucci_optimized_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.667,
+        "precision": 0.741,
+        "recall": 0.606,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.102,
+        "intent_accuracy": 0.406,
+        "latency_s": 3.96,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.178,
+          "f1_score": 0.176,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.102
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s3_retriever"
+      },
+      "performance": {
+        "f1_score": 0.667,
+        "precision": 0.741,
+        "recall": 0.606,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.102,
+        "intent_accuracy": 0.406,
+        "latency_s": 4.01,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6909999847412109,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_patagonia_optimized_ner": "patagonia_optimized_ner",
+        "component_2_s3_retriever": "s3_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.406
+        },
+        "ner": {
+          "avg_entities_extracted": 2.62
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.178,
+          "f1_score": 0.176,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.102
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "strategy_used": "hybrid_similarity",
+    "total_configurations_tried": 30,
+    "total_possible_combinations": 48,
+    "best_accuracy": 0.813,
+    "best_config_index": 1,
+    "search_duration_seconds": 2844.8971812725067,
+    "duplicate_configs_skipped": 0,
+    "component_usage_stats": {
+      "intent_classifier": {
+        "zara_intent_classifier": 12,
+        "gucci_intent_classifier": 12,
+        "generic_intent_classifier": 6
+      },
+      "named_entity_recognition": {
+        "generic_cross_brand_ner": 9,
+        "patagonia_optimized_ner": 9,
+        "zara_optimized_ner": 6,
+        "gucci_optimized_ner": 6
+      },
+      "retrieval": {
+        "s3_retriever": 10,
+        "s1_retriever": 10,
+        "s2_retriever": 10
+      }
+    }
+  }
+}

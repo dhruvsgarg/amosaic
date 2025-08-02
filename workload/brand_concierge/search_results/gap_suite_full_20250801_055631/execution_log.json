@@ -1,0 +1,42 @@
+[
+  {
+    "strategy_id": "exhaustive_search",
+    "strategy_name": "Exhaustive Search",
+    "start_time": 1754053013.3265116,
+    "duration": 6880.362295627594,
+    "configs_found": 64,
+    "total_evaluations": 64,
+    "best_f1_score": 0.813,
+    "success": true
+  },
+  {
+    "strategy_id": "input_similarity",
+    "strategy_name": "Input Semantic Similarity",
+    "start_time": 1754059893.7200122,
+    "duration": 169.1183295249939,
+    "configs_found": 1,
+    "total_evaluations": 1,
+    "best_f1_score": 0.7,
+    "success": true
+  },
+  {
+    "strategy_id": "enhanced_similarity",
+    "strategy_name": "Enhanced Similarity Search",
+    "start_time": 1754060062.8527563,
+    "duration": 373.229617357254,
+    "configs_found": 2,
+    "total_evaluations": 2,
+    "best_f1_score": 0.7,
+    "success": true
+  },
+  {
+    "strategy_id": "hybrid_similarity",
+    "strategy_name": "Hybrid Similarity Search",
+    "start_time": 1754060436.0962694,
+    "duration": 2844.897300720215,
+    "configs_found": 30,
+    "total_evaluations": 30,
+    "best_f1_score": 0.813,
+    "success": true
+  }
+]

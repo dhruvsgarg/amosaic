@@ -1,0 +1,126 @@
+id: "s2_retriever"
+version: "2.0.0"
+description: "S2 Intent-Weighted Retriever - Brand-agnostic intent-weighted field matching strategy"
+brand: null  # Brand-agnostic
+capabilities: ["retrieval"]
+specialization: "Intent-weighted field matching using intent classification to prioritize relevant product fields"
+strategy: "s2"
+strategy_description: "Intent-Weighted Field Match - Use intent classification to prioritize relevant product fields"
+
+# Strategy Details
+strategy_config:
+  name: "S2 - Intent-Weighted Field Match"
+  type: "weighted_field_match"
+  scoring_method: "intent_weighted"
+  uses_intent_classification: true
+  field_weight_mapping: true
+  top_k: 5
+
+# Brand-Agnostic Configuration
+input_schema:
+  type: object
+  properties:
+    user_input: {type: string}
+    named_entities: {type: array, items: {type: string}}
+    intent: {type: [integer, string]}
+    brand: {type: string, description: "Target brand for catalog selection"}
+  required: ["user_input", "intent", "brand"]
+  
+output_schema:
+  type: object
+  properties:
+    retrieved_products: {type: array}
+    retrieval_strategy: {type: string}
+
+component_path: "workload/brand_concierge/components/retrievers.py"
+class_name: "ProductRetriever"
+factory_method: "create_with_strategy"
+
+# Initialization Parameters
+init_params:
+  strategy: "s2" 
+  top_k: 5
+  enable_dynamic_strategy: false
+
+# Catalog Configuration (Brand-Agnostic)
+catalog_config:
+  auto_detection: true
+  base_path: "workload/brand_concierge/datasets/catalogues/"
+  file_pattern: "{brand}_catalogue_*.json"
+  fallback_pattern: "{brand}_catalog.json"
+
+# Intent-Weighted Field Configuration
+field_weights_config:
+  default_weights:
+    PRODUCT_SPEC:
+      "Core Features": 3.0
+      "Description": 2.5
+      "Marketing Tags": 1.8
+    PERFORMANCE:
+      "Core Features": 3.2
+      "Marketing Tags": 2.5
+      "Description": 2.3
+    STYLE_ADVICE:
+      "Marketing Tags": 3.0
+      "Target Segment": 2.8
+      "Description": 2.0
+    default:
+      "Name": 2.2
+      "Description": 2.0
+      "Marketing Tags": 1.8
+
+# Performance Characteristics
+performance_stats:
+  avg_latency_ms: 30-40
+  memory_usage_base_mb: 55-75
+  cache_friendly: true
+  multi_brand_support: true
+
+# Strategy-Specific Performance 
+strategy_performance:
+  precision_at_5: 0.87-0.91
+  recall_at_5: 0.70-0.75
+  avg_latency_ms: 30-40
+  use_cases:
+    - "Intent-driven product searches"
+    - "Complex multi-field queries"
+    - "Context-aware product matching"
+  optimal_for:
+    - "High-recall searches"
+    - "Intent-specific matching"
+    - "Multi-attribute queries"
+
+# Multi-Brand Compatibility
+brand_compatibility:
+  supported_brands: ["gucci", "patagonia", "zara", "gap"]
+  auto_catalog_loading: true
+  brand_specific_optimizations: false
+  universal_field_mapping: true
+  intent_adaptable: true
+
+# Usage Examples
+usage_examples:
+  initialization: |
+    retriever = ProductRetriever(
+        brand="patagonia", 
+        strategy="s2",
+        top_k=5
+    )
+  
+  runtime_call: |
+    result = retriever({
+        "user_input": "waterproof jacket for hiking",
+        "named_entities": ["waterproof", "jacket", "hiking"],
+        "intent": "PERFORMANCE",
+        "brand": "patagonia"
+    })
+
+# Testing Configuration
+test_config:
+  sample_queries:
+    - "sustainable outdoor gear"
+    - "luxury evening wear"
+    - "casual weekend outfit"
+  expected_brands: ["gucci", "patagonia", "zara", "gap"]
+  min_products_returned: 1
+  max_products_returned: 5

@@ -1,0 +1,225 @@
+{
+  "strategy_id": "enhanced_similarity",
+  "strategy_name": "Enhanced Similarity Search",
+  "description": "Multi-factor similarity (top 2 brands)",
+  "focus": "Balanced multi-factor similarity",
+  "budget": null,
+  "success": true,
+  "duration_seconds": 373.229617357254,
+  "timestamp": "2025-08-01T08:00:36.082375",
+  "brand": "gap",
+  "task_prompt": "Casual everyday clothing and family apparel assistant for Gap brand",
+  "test_set": [
+    "I'm searching for durable and versatile pants for everyday wear. I want something with a classic fit that works for both casual and semi-formal occasions. Do you have a way to check online stock levels for classic straight jeans?",
+    "I\u2019m looking for functional and stylish basics for my wardrobe. I want clothes that are comfortable, easy to care for, and fit well without being too loose or tight. Do your product descriptions include model stats or fit notes to help with sizing decisions? It would really help my purchase.",
+    "I\u2019m looking for some key wardrobe pieces that are functional but stylish. I want clothes that are durable, have minimal upkeep, and can be styled for both casual and slightly dressy occasions. What are your best recommendations for versatile everyday essentials that balance quality and affordability?",
+    "I\u2019m shopping for basics that I can mix and match easily with my current wardrobe. I\u2019d like help finding items that fit well and don\u2019t require much maintenance. What size should I order if I\u2019m between measurements? Do your size charts compare to standard sizing?",
+    "I\u2019m looking for comfortable, everyday clothes for me and my family. We need items that are durable, easy to wash, and suitable for different activities. What are your suggestions for kid-friendly accessories that complement basics like skirts or tees?",
+    "I\u2019m shopping for reliable clothing that\u2019s easy to wear for both work and casual outings. I\u2019m focusing on pieces that are versatile and provide comfort while still looking polished. Do you have any versatile basics like shirts or pants in stock? Can you also confirm size availability?",
+    "I want to update my closet with versatile pieces that are functional and stylish. I\u2019m looking for clothing that\u2019s neutral in color and works well for layering or standalone outfits. What are your recommendations for everyday staples that fit well and don\u2019t require special care?",
+    "I\u2019m shopping for some good-quality basics for my family. I\u2019m looking for versatile, everyday pieces that hold up well over time. What are your top essentials for comfort, durability, and easy care?",
+    "I\u2019m shopping for clothes that I can wear both at home and when running errands. I want versatile, comfortable pieces that can pair well with other items I already own. What are your best recommendations for durable, everyday basics that fit well?",
+    "I\u2019m looking for comfortable clothing that can handle frequent wear without losing shape or color. It\u2019s important that the materials are easy to care for and suitable for layering throughout the year. Do you offer discounts on items like sweatshirts or scarves during this season? Are there any promo codes available?",
+    "I\u2019m shopping for durable and stylish pieces that I can wear casually or dress up if needed, but I\u2019m always cautious about return policies. I want to know if I can get my money back or exchange items easily in case the fit or look isn\u2019t quite right. Do I need to cover shipping costs for returns, or is there a prepaid label provided with purchases?",
+    "I\u2019m searching for trendy basics that fit seamlessly into my daily life. I\u2019d love items that feel updated but aren\u2019t too complicated to style or care for. What top trends are you seeing for wearable colors, prints, or cuts this season?",
+    "I\u2019m looking to refresh my wardrobe with some basics that work for both workdays and weekends. I\u2019d like pieces that are versatile, durable, and easy to care for since I wear them often. Do you have any promotions or discounts running on everyday essentials like tees or jeans right now?",
+    "I need basics that are practical for daily wear, but still stylish. I\u2019m trying to find pieces that fit well and don\u2019t lose their shape after multiple washes. Could you explain the difference between slim and relaxed fits? What should I look for in terms of fabric stretch?",
+    "I\u2019m looking for clothing pieces that are easy to care for and hold up well over time. I want items that can be machine washed without fading or shrinking, especially for everyday wear. Can you tell me the best way to wash and dry clothes to maintain their fit and color?",
+    "I\u2019d like some recommendations for weekend outfits that are both cozy and fashionable. I\u2019m thinking of relaxed fits but with a little edge for outings like coffee runs or casual brunches. What items pair well for a laid-back vibe with stylish elements, like graphic tees or light pants?",
+    "I\u2019m shopping for some basics that I can use to build out my wardrobe. I need items that are comfortable but also have a flattering fit for me. What\u2019s the difference between slim fit and regular fit in your tops? Do you recommend one for a more tailored look?",
+    "I'm shopping for clothes that can keep up with my busy lifestyle, but also feel comfortable. I need items that fit well and are easy to care for since I wear them frequently. How do I determine the best fit for basics like tees or pants? Are your sizing charts straightforward to use?",
+    "I\u2019m looking for everyday clothing that\u2019s comfortable and low-maintenance. I want items that can survive frequent wear and easy cleaning, like machine washing. What are the best ways to wash and dry these items to preserve their quality?",
+    "I\u2019m looking for comfortable basics that I can mix and match for different occasions and seasons. Do you provide any personal styling advice or help in-store to build cohesive outfits? Are styling appointments available at your stores? I\u2019d love some help picking out versatile, everyday essentials.",
+    "I\u2019m refreshing my wardrobe with practical clothes that can be rotated easily. I prefer items that feel good to wear every day and hold up well after multiple washes. How true to size are your tops and bottoms? I want to avoid returns due to fit issues.",
+    "I\u2019m trying to build a wardrobe with neutral, everyday pieces. I need clothing that\u2019s comfortable, durable, and works for a busy lifestyle. Can you suggest items that are easy to care for and hold up well after frequent washing?",
+    "I really appreciate clothing that's both stylish and unique. Do you carry anything exclusive right now? I\u2019d like something versatile but rare\u2014maybe a limited edition piece that works for multiple occasions. Do you offer exclusive drops or numbered items with authenticity details? I\u2019d love to join a presale if there\u2019s a way to access early.",
+    "I\u2019m looking for clothing pieces that are stylish but not overly trendy\u2014something timeless. I\u2019d like to prioritize versatility and comfort, especially items that are functional for multiple seasons. What discounts do you currently offer on wardrobe essentials like jackets or scarves? Are there bulk-buy savings?",
+    "I need wardrobe basics that are versatile and suitable for both work and relaxed settings. I'm thinking of pieces that are neutral in color, easy to care for, and comfortable for all-day wear. Can you recommend everyday essentials that offer great fit and durability without breaking the bank?",
+    "I\u2019m shopping for versatile, everyday clothes that work for both indoors and outdoors. I\u2019d like clothes that have a timeless design and are made from durable, easy-care materials. Are there any clearance sales or tiered discounts on jackets or layering pieces right now?",
+    "I\u2019ve been having trouble finding good wardrobe basics that are both durable and versatile. I want pieces that can work for casual outings but also look polished enough for meetings or events. Do you have tips on how your site can help me pick reliable staples and avoid returns if sizing doesn\u2019t work?",
+    "I\u2019m shopping for outfits that can transition well between daytime and evening events. I\u2019d like versatile pieces that feel comfortable and elegant, especially dresses or skirts. Do you have recommendations for clothing styles that can work with both heels and flats?",
+    "Do you have any limited-run items or special pieces that won't be around for long? I\u2019m looking for exclusive apparel\u2014something unique, preferably with some kind of authentication or numbered release. Are there any pieces available that are part of a collectible or members-only drop? I'd love to know about release dates or presale access.",
+    "I\u2019m browsing for pieces that can be dressed up or down, depending on the occasion. I\u2019d like items that are easy to coordinate and comfortable for all-day wear. Which basics do you offer that are neutral in color and wash well over time?",
+    "I need clothes that are comfortable and will last through regular wear and washing. I want fabrics that are soft but durable and won\u2019t lose their shape over time. Can you give me detailed washing and drying instructions, especially for preventing fabric wear and tear?",
+    "I\u2019m trying to simplify my wardrobe with timeless staples. I want options that come in neutral colors and are easy to pair with other clothes. What are your top recommendations for well-made essentials that won\u2019t go out of style?"
+  ],
+  "summary": {
+    "total_configurations": 2,
+    "total_evaluations": 2,
+    "best_f1_score": 0.7,
+    "search_duration": 373.22945976257324,
+    "strategy_used": "enhanced_similarity"
+  },
+  "configurations": [
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gap_intent_classifier",
+        "named_entity_recognition": null,
+        "retrieval": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.7,
+        "precision": 0.778,
+        "recall": 0.636,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.104,
+        "intent_accuracy": 0.719,
+        "latency_s": 5.24,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": {
+  "strategy_id": "enhanced_similarity",
+  "strategy_name": "Enhanced Similarity Search",
+  "description": "Multi-factor similarity (top 2 brands)",
+  "focus": "Balanced multi-factor similarity",
+  "budget": null,
+  "success": true,
+  "duration_seconds": 373.229617357254,
+  "timestamp": "2025-08-01T08:00:36.082375",
+  "brand": "gap",
+  "task_prompt": "Casual everyday clothing and family apparel assistant for Gap brand",
+  "test_set": [
+    "I'm searching for durable and versatile pants for everyday wear. I want something with a classic fit that works for both casual and semi-formal occasions. Do you have a way to check online stock levels for classic straight jeans?",
+    "I\u2019m looking for functional and stylish basics for my wardrobe. I want clothes that are comfortable, easy to care for, and fit well without being too loose or tight. Do your product descriptions include model stats or fit notes to help with sizing decisions? It would really help my purchase.",
+    "I\u2019m looking for some key wardrobe pieces that are functional but stylish. I want clothes that are durable, have minimal upkeep, and can be styled for both casual and slightly dressy occasions. What are your best recommendations for versatile everyday essentials that balance quality and affordability?",
+    "I\u2019m shopping for basics that I can mix and match easily with my current wardrobe. I\u2019d like help finding items that fit well and don\u2019t require much maintenance. What size should I order if I\u2019m between measurements? Do your size charts compare to standard sizing?",
+    "I\u2019m looking for comfortable, everyday clothes for me and my family. We need items that are durable, easy to wash, and suitable for different activities. What are your suggestions for kid-friendly accessories that complement basics like skirts or tees?",
+    "I\u2019m shopping for reliable clothing that\u2019s easy to wear for both work and casual outings. I\u2019m focusing on pieces that are versatile and provide comfort while still looking polished. Do you have any versatile basics like shirts or pants in stock? Can you also confirm size availability?",
+    "I want to update my closet with versatile pieces that are functional and stylish. I\u2019m looking for clothing that\u2019s neutral in color and works well for layering or standalone outfits. What are your recommendations for everyday staples that fit well and don\u2019t require special care?",
+    "I\u2019m shopping for some good-quality basics for my family. I\u2019m looking for versatile, everyday pieces that hold up well over time. What are your top essentials for comfort, durability, and easy care?",
+    "I\u2019m shopping for clothes that I can wear both at home and when running errands. I want versatile, comfortable pieces that can pair well with other items I already own. What are your best recommendations for durable, everyday basics that fit well?",
+    "I\u2019m looking for comfortable clothing that can handle frequent wear without losing shape or color. It\u2019s important that the materials are easy to care for and suitable for layering throughout the year. Do you offer discounts on items like sweatshirts or scarves during this season? Are there any promo codes available?",
+    "I\u2019m shopping for durable and stylish pieces that I can wear casually or dress up if needed, but I\u2019m always cautious about return policies. I want to know if I can get my money back or exchange items easily in case the fit or look isn\u2019t quite right. Do I need to cover shipping costs for returns, or is there a prepaid label provided with purchases?",
+    "I\u2019m searching for trendy basics that fit seamlessly into my daily life. I\u2019d love items that feel updated but aren\u2019t too complicated to style or care for. What top trends are you seeing for wearable colors, prints, or cuts this season?",
+    "I\u2019m looking to refresh my wardrobe with some basics that work for both workdays and weekends. I\u2019d like pieces that are versatile, durable, and easy to care for since I wear them often. Do you have any promotions or discounts running on everyday essentials like tees or jeans right now?",
+    "I need basics that are practical for daily wear, but still stylish. I\u2019m trying to find pieces that fit well and don\u2019t lose their shape after multiple washes. Could you explain the difference between slim and relaxed fits? What should I look for in terms of fabric stretch?",
+    "I\u2019m looking for clothing pieces that are easy to care for and hold up well over time. I want items that can be machine washed without fading or shrinking, especially for everyday wear. Can you tell me the best way to wash and dry clothes to maintain their fit and color?",
+    "I\u2019d like some recommendations for weekend outfits that are both cozy and fashionable. I\u2019m thinking of relaxed fits but with a little edge for outings like coffee runs or casual brunches. What items pair well for a laid-back vibe with stylish elements, like graphic tees or light pants?",
+    "I\u2019m shopping for some basics that I can use to build out my wardrobe. I need items that are comfortable but also have a flattering fit for me. What\u2019s the difference between slim fit and regular fit in your tops? Do you recommend one for a more tailored look?",
+    "I'm shopping for clothes that can keep up with my busy lifestyle, but also feel comfortable. I need items that fit well and are easy to care for since I wear them frequently. How do I determine the best fit for basics like tees or pants? Are your sizing charts straightforward to use?",
+    "I\u2019m looking for everyday clothing that\u2019s comfortable and low-maintenance. I want items that can survive frequent wear and easy cleaning, like machine washing. What are the best ways to wash and dry these items to preserve their quality?",
+    "I\u2019m looking for comfortable basics that I can mix and match for different occasions and seasons. Do you provide any personal styling advice or help in-store to build cohesive outfits? Are styling appointments available at your stores? I\u2019d love some help picking out versatile, everyday essentials.",
+    "I\u2019m refreshing my wardrobe with practical clothes that can be rotated easily. I prefer items that feel good to wear every day and hold up well after multiple washes. How true to size are your tops and bottoms? I want to avoid returns due to fit issues.",
+    "I\u2019m trying to build a wardrobe with neutral, everyday pieces. I need clothing that\u2019s comfortable, durable, and works for a busy lifestyle. Can you suggest items that are easy to care for and hold up well after frequent washing?",
+    "I really appreciate clothing that's both stylish and unique. Do you carry anything exclusive right now? I\u2019d like something versatile but rare\u2014maybe a limited edition piece that works for multiple occasions. Do you offer exclusive drops or numbered items with authenticity details? I\u2019d love to join a presale if there\u2019s a way to access early.",
+    "I\u2019m looking for clothing pieces that are stylish but not overly trendy\u2014something timeless. I\u2019d like to prioritize versatility and comfort, especially items that are functional for multiple seasons. What discounts do you currently offer on wardrobe essentials like jackets or scarves? Are there bulk-buy savings?",
+    "I need wardrobe basics that are versatile and suitable for both work and relaxed settings. I'm thinking of pieces that are neutral in color, easy to care for, and comfortable for all-day wear. Can you recommend everyday essentials that offer great fit and durability without breaking the bank?",
+    "I\u2019m shopping for versatile, everyday clothes that work for both indoors and outdoors. I\u2019d like clothes that have a timeless design and are made from durable, easy-care materials. Are there any clearance sales or tiered discounts on jackets or layering pieces right now?",
+    "I\u2019ve been having trouble finding good wardrobe basics that are both durable and versatile. I want pieces that can work for casual outings but also look polished enough for meetings or events. Do you have tips on how your site can help me pick reliable staples and avoid returns if sizing doesn\u2019t work?",
+    "I\u2019m shopping for outfits that can transition well between daytime and evening events. I\u2019d like versatile pieces that feel comfortable and elegant, especially dresses or skirts. Do you have recommendations for clothing styles that can work with both heels and flats?",
+    "Do you have any limited-run items or special pieces that won't be around for long? I\u2019m looking for exclusive apparel\u2014something unique, preferably with some kind of authentication or numbered release. Are there any pieces available that are part of a collectible or members-only drop? I'd love to know about release dates or presale access.",
+    "I\u2019m browsing for pieces that can be dressed up or down, depending on the occasion. I\u2019d like items that are easy to coordinate and comfortable for all-day wear. Which basics do you offer that are neutral in color and wash well over time?",
+    "I need clothes that are comfortable and will last through regular wear and washing. I want fabrics that are soft but durable and won\u2019t lose their shape over time. Can you give me detailed washing and drying instructions, especially for preventing fabric wear and tear?",
+    "I\u2019m trying to simplify my wardrobe with timeless staples. I want options that come in neutral colors and are easy to pair with other clothes. What are your top recommendations for well-made essentials that won\u2019t go out of style?"
+  ],
+  "summary": {
+    "total_configurations": 2,
+    "total_evaluations": 2,
+    "best_f1_score": 0.7,
+    "search_duration": 373.22945976257324,
+    "strategy_used": "enhanced_similarity"
+  },
+  "configurations": [
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "gap_intent_classifier",
+        "named_entity_recognition": null,
+        "retrieval": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.7,
+        "precision": 0.778,
+        "recall": 0.636,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.104,
+        "intent_accuracy": 0.719,
+        "latency_s": 5.24,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.6899999976158142,
+      "workflow_vertex_mapping": {
+        "component_0_gap_intent_classifier": "gap_intent_classifier",
+        "component_2_s4_retriever": "s4_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.719
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.178,
+          "f1_score": 0.176,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.104
+        }
+      }
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": "gap",
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "named_entity_recognition": "zara_optimized_ner",
+        "retrieval": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.7,
+        "precision": 0.778,
+        "recall": 0.636,
+        "exact_match_ratio": 0.175,
+        "jaccard_similarity": 0.104,
+        "intent_accuracy": 0.469,
+        "latency_s": 6.37,
+        "avg_cost_usd_per_workflow": 0.0015,
+        "total_test_cases": 32
+      },
+      "similarity_score": 0.5,
+      "workflow_vertex_mapping": {
+        "component_0_zara_intent_classifier": "zara_intent_classifier",
+        "component_1_zara_optimized_ner": "zara_optimized_ner",
+        "component_2_s4_retriever": "s4_retriever"
+      },
+      "component_metrics": {
+        "intent_classifier": {
+          "accuracy": 0.469
+        },
+        "ner": {
+          "avg_entities_extracted": 1.5
+        },
+        "retriever": {
+          "avg_products_retrieved": 5.0,
+          "precision": 0.175,
+          "recall": 0.178,
+          "f1_score": 0.176,
+          "exact_match_ratio": 0.175,
+          "jaccard_similarity": 0.104
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "strategy_used": "enhanced_similarity",
+    "total_configurations_tried": 2,
+    "total_possible_combinations": null,
+    "best_accuracy": 0.7,
+    "best_config_index": 0,
+    "search_duration_seconds": 373.22945976257324,
+    "duplicate_configs_skipped": 0,
+    "component_usage_stats": {
+      "intent_classifier": {
+        "gap_intent_classifier": 1,
+        "zara_intent_classifier": 1
+      }
+    }
+  }
+}

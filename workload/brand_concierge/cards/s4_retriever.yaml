@@ -1,0 +1,152 @@
+id: "s4_retriever"
+version: "2.0.0"
+description: "S4 Hybrid Retriever - Brand-agnostic hybrid strategy combining S2 intent-weighted and S3 semantic approaches"
+brand: null  # Brand-agnostic
+capabilities: ["retrieval"]
+specialization: "Hybrid approach combining intent-weighted field matching with semantic similarity for balanced performance"
+strategy: "s4"
+strategy_description: "Hybrid (S2 + S3) - Combines intent-weighted field matching with semantic similarity"
+
+# Strategy Details
+strategy_config:
+  name: "S4 - Hybrid Strategy"
+  type: "hybrid_combination"
+  scoring_method: "weighted_combination"
+  combines: ["s2_intent_weighted", "s3_fuzzy_similarity"]
+  s2_weight: 0.5
+  s3_weight: 0.5
+  top_k: 5
+
+# Brand-Agnostic Configuration
+input_schema:
+  type: object
+  properties:
+    user_input: {type: string}
+    named_entities: {type: array, items: {type: string}}
+    intent: {type: [integer, string]}
+    brand: {type: string, description: "Target brand for catalog selection"}
+  required: ["user_input", "brand"]
+  
+output_schema:
+  type: object
+  properties:
+    retrieved_products: {type: array}
+    retrieval_strategy: {type: string}
+
+component_path: "workload/brand_concierge/components/retrievers.py"
+class_name: "ProductRetriever"
+factory_method: "create_with_strategy"
+
+# Initialization Parameters
+init_params:
+  strategy: "s4" 
+  top_k: 5
+  enable_dynamic_strategy: false
+
+# Catalog Configuration (Brand-Agnostic)
+catalog_config:
+  auto_detection: true
+  base_path: "workload/brand_concierge/datasets/catalogues/"
+  file_pattern: "{brand}_catalogue_*.json"
+  fallback_pattern: "{brand}_catalog.json"
+
+# Hybrid Configuration
+hybrid_config:
+  # S2 Intent-weighted component
+  s2_config:
+    field_weights_by_intent:
+      PRODUCT_SPEC:
+        "Core Features": 2.8
+        "Description": 2.3
+        "Marketing Tags": 1.9
+      STYLE_ADVICE:
+        "Marketing Tags": 3.0
+        "Target Segment": 2.8
+        "Description": 2.0
+      PERFORMANCE:
+        "Core Features": 3.2
+        "Marketing Tags": 2.5
+        "Description": 2.3
+      default:
+        "Name": 2.2
+        "Description": 2.0
+        "Marketing Tags": 1.8
+  
+  # S3 Semantic component
+  s3_config:
+    embedding_model: "all-mpnet-base-v2"
+    similarity_threshold: 0.1
+    embedding_fields: ["Name", "Description", "Marketing Tags"]
+  
+  # Combination weights
+  combination_weights:
+    s2_weight: 0.5
+    s3_weight: 0.5
+    
+# Performance Characteristics
+performance_stats:
+  avg_latency_ms: 45-60
+  memory_usage_base_mb: 135-170
+  cache_friendly: true
+  multi_brand_support: true
+  hybrid_optimization: true
+
+# Strategy-Specific Performance 
+strategy_performance:
+  precision_at_5: 0.86-0.90
+  recall_at_5: 0.78-0.85
+  avg_latency_ms: 45-60
+  use_cases:
+    - "Balanced precision and recall needs"
+    - "General product searches"
+    - "Mixed query types"
+  optimal_for:
+    - "Versatile product discovery"
+    - "Best overall performance"
+    - "General-purpose retrieval"
+
+# Multi-Brand Compatibility
+brand_compatibility:
+  supported_brands: ["gucci", "patagonia", "zara", "gap"]
+  auto_catalog_loading: true
+  brand_specific_optimizations: false
+  universal_field_mapping: true
+  intent_and_semantic_adaptable: true
+
+# Usage Examples
+usage_examples:
+  initialization: |
+    retriever = ProductRetriever(
+        brand="gap", 
+        strategy="s4",
+        top_k=5
+    )
+  
+  runtime_call: |
+    result = retriever({
+        "user_input": "comfortable jeans for everyday wear",
+        "named_entities": ["comfortable", "jeans", "everyday"],
+        "intent": "STYLE_ADVICE",
+        "brand": "gap"
+    })
+
+# Testing Configuration
+test_config:
+  sample_queries:
+    - "versatile business attire"
+    - "durable outdoor clothing"
+    - "stylish weekend wear"
+  expected_brands: ["gucci", "patagonia", "zara", "gap"]
+  min_products_returned: 1
+  max_products_returned: 5
+  hybrid_performance_tests: true
+
+# Performance Benchmarks (from notebook testing)
+benchmark_results:
+  best_overall_strategy: true
+  recommended_default: true
+  cross_brand_performance:
+    gucci: {precision: 0.88, recall: 0.81}
+    patagonia: {precision: 0.89, recall: 0.84}
+    zara: {precision: 0.86, recall: 0.83}
+    gap: {precision: 0.88, recall: 0.81}

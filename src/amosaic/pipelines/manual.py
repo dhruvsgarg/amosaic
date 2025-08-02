@@ -7,7 +7,7 @@ from ..registry import Registry
 from ..logging import log_execution_context, log_data_flow, log_performance
 import logging
 import time
-from typing import List
+from typing import List, Dict
 
 # Set up logging
 logger = logging.getLogger(__name__)
@@ -19,7 +19,11 @@ class ManualPipeline(Pipeline):
     """
 
     def __init__(
-        self, registry: Registry, component_capabilities_needed: List[str], keyword: str
+        self,
+        registry: Registry,
+        component_capabilities_needed: List[str],
+        keyword: str,
+        components_config: Dict[str, str] = None,
     ):
         """
         Initialize ManualPipeline with required component capabilities and keyword.
@@ -28,12 +32,16 @@ class ManualPipeline(Pipeline):
             registry: Component registry containing available components
             component_capabilities_needed: List of capability strings (e.g., ["intent_classifier"])
             keyword: Keyword to match in component metadata (e.g., brand name like "gucci")
+            components_config: Optional dict mapping capability to component_id (e.g., {"ner": "gucci_optimized_ner"})
         """
         logger.info(f"Initializing ManualPipeline with keyword: {keyword}")
+        if components_config:
+            logger.info(f"Using manual component configuration: {components_config}")
 
         self.registry = registry
         self.component_capabilities_needed = component_capabilities_needed
         self.keyword = keyword
+        self.components_config = components_config  # Store the manual configuration
 
         log_execution_context(
             "ManualPipeline initialization",
@@ -75,7 +83,11 @@ class ManualPipeline(Pipeline):
         # Get plan from ManualPlanner
         logger.info("Requesting plan from ManualPlanner")
         plan = self.planner.plan(
-            user_input, state, self.component_capabilities_needed, self.keyword
+            user_input,
+            state,
+            self.component_capabilities_needed,
+            self.keyword,
+            self.components_config,
         )
         logger.info(f"Received plan from ManualPlanner: {plan}")
 

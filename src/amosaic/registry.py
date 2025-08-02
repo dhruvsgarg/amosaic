@@ -135,9 +135,27 @@ class ComponentMeta:
                 component_class = getattr(module, "ProductRetriever")
                 logger.info(f"Using ProductRetriever class for {self.id}")
 
-                # For retrievers, we need brand and strategy information
-                brand = getattr(self, "brand", "unknown")
-                strategy = getattr(self, "retrieval_strategy", "s1")
+                # For strategy-based retrievers, extract strategy from component ID
+                if self.id.startswith("s") and any(
+                    c in self.id for c in ["1", "2", "3", "4"]
+                ):
+                    # Extract strategy from ID (e.g., "s4_retriever" -> "s4")
+                    strategy = self.id.split("_")[0]
+                    # Brand comes from planner or fallback to 'gap'
+                    # Ensure brand is never None
+                    brand = getattr(self, "brand", None)
+                    if brand is None or brand == "":
+                        brand = "gap"  # Safe fallback
+                    elif not isinstance(brand, str):
+                        brand = str(brand)  # Convert to string if needed
+                else:
+                    # Legacy brand-specific retriever support
+                    brand = getattr(self, "brand", "unknown")
+                    strategy = getattr(self, "retrieval_strategy", "s1")
+                    # Ensure brand is never None for legacy support
+                    if brand is None:
+                        brand = "unknown"
+
                 top_k = getattr(self, "top_k", 5)
 
                 log_execution_context(
@@ -146,6 +164,11 @@ class ComponentMeta:
                     brand=brand,
                     strategy=strategy,
                     top_k=top_k,
+                    card_type=(
+                        "strategy-based"
+                        if self.id.startswith("s")
+                        else "brand-specific"
+                    ),
                 )
                 component_instance = component_class(
                     brand=brand, strategy=strategy, top_k=top_k

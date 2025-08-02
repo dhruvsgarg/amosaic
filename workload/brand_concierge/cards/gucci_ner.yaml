@@ -1,8 +1,8 @@
 id: "gucci_optimized_ner"
-version: "2.1.0"
-description: "Gucci-Specialized Named Entity Recognition component for luxury fashion conversations (Modular Architecture)"
+version: "3.0.0"
+description: "Gucci-Specialized Named Entity Recognition component - 4-Bucket Modular Architecture"
 brand: "gucci"
-specialization: "Highly specialized for Gucci luxury fashion terminology with 5.7x performance advantage over generic variant on Gucci conversations. Part of modular NER architecture with complementary generic variant for other brands."
+specialization: "Optimized for Gucci luxury fashion conversations. Built on generic foundation with Gucci-specific iconography (GG, Marmont, horsebit), Italian craftsmanship terms, and luxury exclusivity vocabulary. Part of 4-bucket modular NER system with generic, zara, and patagonia variants."
 capabilities: ["named_entity_recognition"]
 target_demographics: "Gucci customers - affluent professionals and luxury fashion enthusiasts discussing high-end leather goods, craftsmanship, exclusivity, and personalized services"
 brand_values: "Luxury, craftsmanship excellence, exclusivity, heritage artistry, personalized service, Italian savoir-faire"
@@ -38,17 +38,17 @@ performance_stats:
   multi_word_phrase_support: true
   position_aware_matching: true
   
-# Enhanced Entity Categories (Gucci-Specialized)
+# Entity Categories (4-Bucket Architecture: Generic + Gucci-Specialized)
 entity_categories:
-  material: ["leather", "calfskin", "canvas", "gg canvas", "gg supreme", "supreme canvas", "leather trim", "canvas trim", "cashmere lining", "stainless steel", "metal", "gold", "silver"]
-  product_type: ["belt", "bag", "handbag", "shoulder bag", "crossbody bag", "clutch", "sling bag", "wallet", "card holder", "slipper", "sneaker", "scarf", "small leather goods", "accessories"]
-  gucci_specific_features: ["gg", "gg logo", "gg embossing", "marmont", "horsebit", "horsebit detail", "interlocking g", "web stripe", "bee", "bee embroidery", "princetown", "ace", "dionysus", "flora", "1955", "mini", "micro", "chain strap", "adjustable strap"]
-  luxury_craftsmanship: ["handmade", "hand-crafted", "artisanal", "artisan", "heritage", "craftsmanship", "italian craftsmanship", "savoir-faire", "traditional techniques", "hand-stitched", "edge-painting", "made in italy"]
-  luxury_exclusivity: ["exclusive", "exclusivity", "limited edition", "limited", "rare", "collectible", "unique", "special edition", "capsule collection", "numbered edition", "vip", "authentic", "authenticity"]
-  luxury_personalization: ["personalize", "personalized", "custom", "customize", "bespoke", "monogram", "emboss", "embossed", "embossing", "engrave", "initials", "made-to-measure", "design consultation"]
-  luxury_positioning: ["luxury", "luxurious", "premium", "sophisticated", "elegant", "chic", "iconic", "timeless", "classic", "signature", "prestigious", "italian", "heritage"]
-  color: ["black", "white", "brown", "beige", "navy", "blue", "red", "green", "gold", "silver", "rose gold", "burgundy", "cream", "ivory"]
-  style: ["luxury", "elegant", "sophisticated", "chic", "iconic", "timeless", "classic", "versatile", "compact", "spacious", "structured", "professional", "refined"]
+  # Generic foundation (inherited)
+  material: ["cotton", "wool", "leather", "silk", "linen", "denim", "canvas", "polyester", "nylon", "spandex", "fleece", "organic", "recycled", "eco-friendly", "sustainable", "calfskin", "gg canvas", "gg supreme", "supreme canvas", "cashmere", "stainless steel", "gold", "silver"]
+  product_type: ["shirt", "t-shirt", "top", "sweater", "hoodie", "jacket", "coat", "pants", "jeans", "shorts", "skirt", "dress", "shoes", "sneakers", "boots", "sandals", "bag", "handbag", "backpack", "belt", "hat", "scarf", "watch", "belt", "shoulder bag", "crossbody bag", "clutch", "wallet", "card holder", "slipper", "small leather goods"]
+  color: ["black", "white", "gray", "brown", "navy", "blue", "red", "green", "yellow", "pink", "purple", "orange", "beige", "gold", "silver", "rose gold", "burgundy", "cream", "ivory"]
+  style: ["casual", "formal", "comfortable", "relaxed", "slim", "oversized", "vintage", "classic", "modern", "trendy", "athletic", "business", "luxury", "elegant", "sophisticated", "chic", "iconic", "timeless", "versatile", "structured", "professional", "refined"]
+  # Gucci-specific categories  
+  gucci_iconography: ["gg", "gg logo", "gg monogram", "gg pattern", "gg emblem", "gg supreme", "double g", "interlocking g", "marmont", "gg marmont", "horsebit", "horsebit detail", "bee embroidery", "gucci bee", "web stripe", "green red web", "bamboo handle", "princetown", "ace", "dionysus", "sylvie", "ophidia"]
+  luxury_craftsmanship: ["made in italy", "italian craftsmanship", "handmade", "hand-crafted", "artisanal", "heritage", "craftsmanship", "luxury", "premium quality", "attention to detail", "finest materials", "traditional techniques"]
+  luxury_exclusivity: ["exclusive", "limited edition", "collectible", "investment piece", "heritage", "iconic", "signature", "emblematic", "prestigious", "couture", "luxury fashion", "high luxury"]
 
 # Extraction Configuration (Gucci-Specialized)
 extraction_config:
@@ -79,21 +79,22 @@ infrastructure:
   disk_space_mb: 100
   cpu_cores: 1
 
-# Brand Compatibility (Updated to reflect modular system)
+# Brand Compatibility (4-Bucket Architecture)
 brand_compatibility:
-  gucci: "PRIMARY OPTIMIZATION - 3.4 entities/query, 5.7x better than generic variant"
-  patagonia: "NOT RECOMMENDED - 0.0 entities/query, use generic_cross_brand_ner instead" 
-  gap: "NOT RECOMMENDED - 0.8 entities/query, use generic_cross_brand_ner instead (3.5x worse than generic)"
-  zara: "NOT RECOMMENDED - 0.2 entities/query, use generic_cross_brand_ner instead (6x worse than generic)"
+  gucci: "PRIMARY OPTIMIZATION - Best performance on Gucci luxury fashion conversations"
+  zara: "NOT RECOMMENDED - Use zara_optimized_ner for fast-fashion and streetwear terminology"
+  patagonia: "NOT RECOMMENDED - Use patagonia_optimized_ner for outdoor/sustainable terminology"
+  gap: "NOT RECOMMENDED - Use patagonia_optimized_ner (Gap overlap) or generic_cross_brand_ner"
   other_luxury_brands: "POTENTIALLY USEFUL - May work for other luxury fashion brands with similar terminology"
+  generic_use: "NOT RECOMMENDED - Use generic_cross_brand_ner for brand-neutral conversations"
 
-# Modular Architecture Integration
+# 4-Bucket Modular Architecture Integration
 modular_system:
-  architecture_type: "Brand-Specialized Variant"
-  complementary_component: "generic_cross_brand_ner"
-  selection_logic: "Use for brand='gucci' or luxury fashion contexts, otherwise use generic variant"
-  performance_trade_off: "Optimized for Gucci conversations at cost of cross-brand compatibility"
-  deployment_strategy: "Deploy alongside generic variant for comprehensive brand coverage"
+  architecture_type: "4-Bucket Brand-Specialized Variant"
+  complementary_components: ["generic_cross_brand_ner", "zara_optimized_ner", "patagonia_optimized_ner"]
+  selection_logic: "Use for brand='gucci' or luxury fashion contexts, otherwise use appropriate variant: generic (universal), zara (fast-fashion), patagonia (outdoor/sustainable)"
+  performance_trade_off: "Generic foundation + Gucci luxury specialization. Optimized for Gucci conversations at cost of cross-brand compatibility"
+  deployment_strategy: "Deploy as part of 4-bucket system for comprehensive brand coverage"
 
 # Validation Results (From comprehensive testing)
 validation_results:
