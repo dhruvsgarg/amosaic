@@ -1,0 +1,145 @@
+{
+  "timestamp": "2025-08-05T08:53:47.178517",
+  "brand": "gap",
+  "dry_run": false,
+  "strategies": {
+    "greedy_hybrid_similarity": {
+      "strategy_id": "greedy_hybrid_similarity",
+      "strategy_name": "Greedy Hybrid Similarity",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 660.3941135406494,
+          "success": true,
+          "f1_score": 0.833,
+          "components": {
+            "intent_classifier": "gap_intent_classifier",
+            "named_entity_recognition": "gucci_optimized_ner",
+            "retrieval": "s1_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Iterative greedy search completed (50 iterations)"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gap_intent_classifier",
+            "named_entity_recognition": "gucci_optimized_ner",
+            "retrieval": "s1_retriever"
+          },
+          "performance": {
+            "f1_score": 0.833,
+            "precision": 0.833,
+            "recall": 0.833,
+            "exact_match_ratio": 0.139,
+            "jaccard_similarity": 0.081,
+            "intent_accuracy": 0.187,
+            "latency_s": 2.3,
+            "avg_cost_usd_per_workflow": 0.0015,
+            "total_test_cases": 75
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": {
+            "component_0_gap_intent_classifier": "gap_intent_classifier",
+            "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+            "component_2_s1_retriever": "s1_retriever"
+          },
+          "component_metrics": {
+            "intent_classifier": {
+              "accuracy": 0.187
+            },
+            "ner": {
+              "avg_entities_extracted": 1.83
+            },
+            "retriever": {
+              "avg_products_retrieved": 5.0,
+              "precision": 0.139,
+              "recall": 0.139,
+              "f1_score": 0.139,
+              "exact_match_ratio": 0.139,
+              "jaccard_similarity": 0.081
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 50,
+        "total_possible_combinations": null,
+        "search_duration_seconds": 662.038693189621,
+        "strategy_used": "GreedyHybridSimilarityStrategy"
+      }
+    },
+    "greedy_improved_hybrid_similarity": {
+      "strategy_id": "greedy_improved_hybrid_similarity",
+      "strategy_name": "Greedy Improved Hybrid Similarity",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 893.3307662010193,
+          "success": true,
+          "f1_score": 0.857,
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "named_entity_recognition": "gucci_optimized_ner",
+            "retrieval": "s1_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Enhanced iterative greedy search completed (50 iterations)"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "named_entity_recognition": "gucci_optimized_ner",
+            "retrieval": "s1_retriever"
+          },
+          "performance": {
+            "f1_score": 0.857,
+            "precision": 0.882,
+            "recall": 0.833,
+            "exact_match_ratio": 0.139,
+            "jaccard_similarity": 0.083,
+            "intent_accuracy": 0.069,
+            "latency_s": 2.17,
+            "avg_cost_usd_per_workflow": 0.0015,
+            "total_test_cases": 72
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": {
+            "component_0_patagonia_intent_classifier": "patagonia_intent_classifier",
+            "component_1_gucci_optimized_ner": "gucci_optimized_ner",
+            "component_2_s1_retriever": "s1_retriever"
+          },
+          "component_metrics": {
+            "intent_classifier": {
+              "accuracy": 0.069
+            },
+            "ner": {
+              "avg_entities_extracted": 1.79
+            },
+            "retriever": {
+              "avg_products_retrieved": 5.0,
+              "precision": 0.139,
+              "recall": 0.139,
+              "f1_score": 0.139,
+              "exact_match_ratio": 0.139,
+              "jaccard_similarity": 0.083
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 50,
+        "total_possible_combinations": null,
+        "search_duration_seconds": 894.7021896839142,
+        "strategy_used": "GreedyImprovedHybridSimilarityStrategy"
+      }
+    }
+  }
+}

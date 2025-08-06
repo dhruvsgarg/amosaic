@@ -1,0 +1,110 @@
+{
+  "session_info": {
+    "timestamp": "20250805_075010",
+    "brand": "gap",
+    "total_duration_seconds": 600.3147025108337,
+    "session_directory": "workload/brand_concierge/search_results/gap_suite_full_greedy_only_20250805_075010"
+  },
+  "execution_summary": {
+    "total_strategies": 6,
+    "successful_strategies": 2,
+    "failed_strategies": 0,
+    "success_rate": 0.3333333333333333
+  },
+  "strategy_results": {
+    "successful": [
+      "greedy_hybrid_similarity",
+      "greedy_improved_hybrid_similarity"
+    ],
+    "failed": [],
+    "best_configurations": {
+      "greedy_hybrid_similarity": {
+        "strategy_name": "Greedy Hybrid Similarity",
+        "f1_score": 0.861,
+        "latency_s": 2.14,
+        "avg_cost_usd": 0.0015,
+        "components": {
+          "intent_classifier": "patagonia_intent_classifier",
+          "named_entity_recognition": "generic_cross_brand_ner",
+          "retrieval": "s1_retriever"
+        },
+        "similarity_score": null
+      },
+      "greedy_improved_hybrid_similarity": {
+        "strategy_name": "Greedy Improved Hybrid Similarity",
+        "f1_score": 0.824,
+        "latency_s": 2.35,
+        "avg_cost_usd": 0.0015,
+        "components": {
+          "intent_classifier": "zara_intent_classifier",
+          "named_entity_recognition": "zara_optimized_ner",
+          "retrieval": "s2_retriever"
+        },
+        "similarity_score": null
+      }
+    },
+    "overall_best": {
+      "strategy_id": "greedy_hybrid_similarity",
+      "strategy_name": "Greedy Hybrid Similarity",
+      "f1_score": 0.861,
+      "latency_s": 2.14,
+      "avg_cost_usd": 0.0015,
+      "components": {
+        "intent_classifier": "patagonia_intent_classifier",
+        "named_entity_recognition": "generic_cross_brand_ner",
+        "retrieval": "s1_retriever"
+      },
+      "similarity_score": null
+    }
+  },
+  "execution_log": [
+    {
+      "strategy_id": "greedy_hybrid_similarity",
+      "strategy_name": "Greedy Hybrid Similarity",
+      "start_time": 1754405428.4466453,
+      "duration": 254.68491101264954,
+      "configs_found": 1,
+      "total_evaluations": 8,
+      "best_f1_score": 0.861,
+      "success": true
+    },
+    {
+      "strategy_id": "greedy_improved_hybrid_similarity",
+      "strategy_name": "Greedy Improved Hybrid Similarity",
+      "start_time": 1754405683.1448655,
+      "duration": 345.60259556770325,
+      "configs_found": 1,
+      "total_evaluations": 12,
+      "best_f1_score": 0.824,
+      "success": true
+    }
+  ],
+  "detailed_results": {
+    "greedy_hybrid_similarity": {
+      "strategy_name": "Greedy Hybrid Similarity",
+      "description": "Dynamic component selection with similarity guidance",
+      "focus": "Dynamic greedy selection",
+      "budget": null,
+      "success": true,
+      "duration_seconds": 254.68491101264954,
+      "configurations": [
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'patagonia_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's1_retriever'}, precision=0.861, recall=0.861, f1_score=0.861, exact_match_ratio=0.139, jaccard_similarity=0.081, intent_accuracy=0.12, total_test_cases=75, component_metrics={'intent_classifier': {'accuracy': 0.12}, 'ner': {'avg_entities_extracted': 1.83}, 'retriever': {'avg_products_retrieved': 5.0, 'precision': 0.139, 'recall': 0.139, 'f1_score': 0.139, 'exact_match_ratio': 0.139, 'jaccard_similarity': 0.081}}, latency_s=2.14, total_latency_s=160.42, avg_cost_usd_per_workflow=0.0015, total_cost_usd=0.1125, search_strategy='iterative_greedy_iteration_6', similarity_score=None, workflow_vertex_mapping={'component_0_patagonia_intent_classifier': 'patagonia_intent_classifier', 'component_1_generic_cross_brand_ner': 'generic_cross_brand_ner', 'component_2_s1_retriever': 's1_retriever'})"
+      ],
+      "metrics": "SearchMetrics(total_configurations_tried=8, search_duration_seconds=254.6846833229065, best_accuracy=0.861, best_config_index=-1, strategy_used='GreedyHybridSimilarityStrategy', duplicate_configs_skipped=0, total_possible_combinations=None, config_evaluations=[{'config_index': 0, 'cumulative_time_s': 253.27896213531494, 'success': True, 'f1_score': 0.861, 'components': {'intent_classifier': 'patagonia_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's1_retriever'}, 'is_f1_improvement': True, 'improvement_reason': 'Iterative greedy search completed (8 iterations)', 'search_trajectory': [{'iteration': 0, 'f1_score': 0.273, 'components': {'intent_classifier': 'zara_intent_classifier', 'named_entity_recognition': 'patagonia_optimized_ner', 'retrieval': 's3_retriever'}, 'latency': 6.61}, {'iteration': 1, 'f1_score': 0.273, 'components': {'intent_classifier': 'gucci_intent_classifier', 'named_entity_recognition': 'gucci_optimized_ner', 'retrieval': 's3_retriever'}, 'latency': 4.2}, {'iteration': 2, 'f1_score': 0.273, 'components': {'intent_classifier': 'gucci_intent_classifier', 'named_entity_recognition': 'gucci_optimized_ner', 'retrieval': 's3_retriever'}, 'latency': 4.54}, {'iteration': 3, 'f1_score': 0.273, 'components': {'intent_classifier': 'patagonia_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's3_retriever'}, 'latency': 4.08}, {'iteration': 4, 'f1_score': 0.261, 'components': {'intent_classifier': 'patagonia_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's2_retriever'}, 'latency': 2.57}, {'iteration': 5, 'f1_score': 0.348, 'components': {'intent_classifier': 'patagonia_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's1_retriever'}, 'latency': 2.09}, {'iteration': 6, 'f1_score': 0.348, 'components': {'intent_classifier': 'patagonia_intent_classifier', 'named_entity_recognition': 'patagonia_optimized_ner', 'retrieval': 's1_retriever'}, 'latency': 2.16}, {'iteration': 7, 'f1_score': 0.348, 'components': {'intent_classifier': 'patagonia_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's4_retriever'}, 'latency': 4.67}], 'component_performances': {'zara_intent_classifier': {'avg_f1': 0.273, 'tests': 1, 'success_rate': 1.0}, 'patagonia_optimized_ner': {'avg_f1': 0.3105, 'tests': 2, 'success_rate': 1.0}, 's3_retriever': {'avg_f1': 0.273, 'tests': 4, 'success_rate': 1.0}, 'gucci_intent_classifier': {'avg_f1': 0.273, 'tests': 2, 'success_rate': 1.0}, 'generic_intent_classifier': {'avg_f1': 0.0, 'tests': 0, 'success_rate': 0.0}, 'patagonia_intent_classifier': {'avg_f1': 0.3156, 'tests': 5, 'success_rate': 1.0}, 'gap_intent_classifier': {'avg_f1': 0.0, 'tests': 0, 'success_rate': 0.0}, 'generic_cross_brand_ner': {'avg_f1': 0.3075, 'tests': 4, 'success_rate': 1.0}, 'zara_optimized_ner': {'avg_f1': 0.0, 'tests': 0, 'success_rate': 0.0}, 'gucci_optimized_ner': {'avg_f1': 0.273, 'tests': 2, 'success_rate': 1.0}, 's4_retriever': {'avg_f1': 0.348, 'tests': 1, 'success_rate': 1.0}, 's1_retriever': {'avg_f1': 0.348, 'tests': 2, 'success_rate': 1.0}, 's2_retriever': {'avg_f1': 0.261, 'tests': 1, 'success_rate': 1.0}}}], component_usage_stats={}, unique_component_candidates={})",
+      "timestamp": "2025-08-05T07:54:43.131558"
+    },
+    "greedy_improved_hybrid_similarity": {
+      "strategy_name": "Greedy Improved Hybrid Similarity",
+      "description": "Advanced greedy strategy with dynamic field integration",
+      "focus": "Advanced dynamic selection",
+      "budget": null,
+      "success": true,
+      "duration_seconds": 345.60259556770325,
+      "configurations": [
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'zara_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's2_retriever'}, precision=0.875, recall=0.778, f1_score=0.824, exact_match_ratio=0.15, jaccard_similarity=0.09, intent_accuracy=0.097, total_test_cases=72, component_metrics={'intent_classifier': {'accuracy': 0.097}, 'ner': {'avg_entities_extracted': 1.79}, 'retriever': {'avg_products_retrieved': 5.0, 'precision': 0.15, 'recall': 0.15, 'f1_score': 0.15, 'exact_match_ratio': 0.15, 'jaccard_similarity': 0.09}}, latency_s=2.35, total_latency_s=169.04, avg_cost_usd_per_workflow=0.0015, total_cost_usd=0.108, search_strategy='iterative_greedy_iteration_10', similarity_score=None, workflow_vertex_mapping={'component_0_zara_intent_classifier': 'zara_intent_classifier', 'component_1_zara_optimized_ner': 'zara_optimized_ner', 'component_2_s2_retriever': 's2_retriever'})"
+      ],
+      "metrics": "SearchMetrics(total_configurations_tried=12, search_duration_seconds=345.60226941108704, best_accuracy=0.824, best_config_index=-1, strategy_used='GreedyImprovedHybridSimilarityStrategy', duplicate_configs_skipped=0, total_possible_combinations=None, config_evaluations=[{'config_index': 0, 'cumulative_time_s': 344.1989004611969, 'success': True, 'f1_score': 0.824, 'components': {'intent_classifier': 'zara_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's2_retriever'}, 'is_f1_improvement': True, 'improvement_reason': 'Enhanced iterative greedy search completed (12 iterations)', 'search_trajectory': [{'iteration': 0, 'f1_score': 0.47, 'components': {'intent_classifier': 'gap_intent_classifier', 'named_entity_recognition': 'patagonia_optimized_ner', 'retrieval': 's2_retriever'}, 'latency': 2.6}, {'iteration': 1, 'f1_score': 0.424, 'components': {'intent_classifier': 'gap_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's1_retriever'}, 'latency': 2.36}, {'iteration': 2, 'f1_score': 0.424, 'components': {'intent_classifier': 'gucci_intent_classifier', 'named_entity_recognition': 'patagonia_optimized_ner', 'retrieval': 's3_retriever'}, 'latency': 4.07}, {'iteration': 3, 'f1_score': 0.47, 'components': {'intent_classifier': 'gap_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's2_retriever'}, 'latency': 2.57}, {'iteration': 4, 'f1_score': 0.47, 'components': {'intent_classifier': 'gap_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's2_retriever'}, 'latency': 2.48}, {'iteration': 5, 'f1_score': 0.424, 'components': {'intent_classifier': 'generic_intent_classifier', 'named_entity_recognition': 'gucci_optimized_ner', 'retrieval': 's2_retriever'}, 'latency': 2.61}, {'iteration': 6, 'f1_score': 0.47, 'components': {'intent_classifier': 'gap_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's2_retriever'}, 'latency': 2.46}, {'iteration': 7, 'f1_score': 0.437, 'components': {'intent_classifier': 'gap_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's4_retriever'}, 'latency': 4.75}, {'iteration': 8, 'f1_score': 0.47, 'components': {'intent_classifier': 'zara_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's2_retriever'}, 'latency': 2.42}, {'iteration': 9, 'f1_score': 0.47, 'components': {'intent_classifier': 'zara_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's2_retriever'}, 'latency': 2.32}, {'iteration': 10, 'f1_score': 0.47, 'components': {'intent_classifier': 'zara_intent_classifier', 'named_entity_recognition': 'generic_cross_brand_ner', 'retrieval': 's2_retriever'}, 'latency': 2.45}, {'iteration': 11, 'f1_score': 0.424, 'components': {'intent_classifier': 'zara_intent_classifier', 'named_entity_recognition': 'zara_optimized_ner', 'retrieval': 's3_retriever'}, 'latency': 3.91}], 'component_performances': {'gap_intent_classifier': {'avg_f1': 0.45683333333333326, 'tests': 6, 'success_rate': 1.0}, 'patagonia_optimized_ner': {'avg_f1': 0.44699999999999995, 'tests': 2, 'success_rate': 1.0}, 's2_retriever': {'avg_f1': 0.46424999999999994, 'tests': 8, 'success_rate': 1.0}, 'zara_intent_classifier': {'avg_f1': 0.45849999999999996, 'tests': 4, 'success_rate': 1.0}, 'gucci_intent_classifier': {'avg_f1': 0.424, 'tests': 1, 'success_rate': 1.0}, 'generic_intent_classifier': {'avg_f1': 0.424, 'tests': 1, 'success_rate': 1.0}, 'patagonia_intent_classifier': {'avg_f1': 0.0, 'tests': 0, 'success_rate': 0.0}, 'generic_cross_brand_ner': {'avg_f1': 0.4535, 'tests': 2, 'success_rate': 1.0}, 'zara_optimized_ner': {'avg_f1': 0.45685714285714285, 'tests': 7, 'success_rate': 1.0}, 'gucci_optimized_ner': {'avg_f1': 0.424, 'tests': 1, 'success_rate': 1.0}, 's4_retriever': {'avg_f1': 0.437, 'tests': 1, 'success_rate': 1.0}, 's3_retriever': {'avg_f1': 0.424, 'tests': 2, 'success_rate': 1.0}, 's1_retriever': {'avg_f1': 0.424, 'tests': 1, 'success_rate': 1.0}}, 'enhanced_features': True}], component_usage_stats={}, unique_component_candidates={})",
+      "timestamp": "2025-08-05T08:00:28.747463"
+    }
+  }
+}

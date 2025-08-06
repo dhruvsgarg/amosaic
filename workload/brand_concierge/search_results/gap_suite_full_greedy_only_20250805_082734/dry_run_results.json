@@ -1,0 +1,29 @@
+{
+  "timestamp": "20250805_082734",
+  "brand": "gap",
+  "overall_success": true,
+  "strategy_results": {
+    "greedy_hybrid_similarity": {
+      "success": true,
+      "duration": 9.724377870559692,
+      "configs_generated": 1,
+      "expected_configs": 1,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 0,
+        "strategy_used": "GreedyHybridSimilarityStrategy"
+      }
+    },
+    "greedy_improved_hybrid_similarity": {
+      "success": true,
+      "duration": 1.6033570766448975,
+      "configs_generated": 1,
+      "expected_configs": 1,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 0,
+        "strategy_used": "GreedyImprovedHybridSimilarityStrategy"
+      }
+    }
+  }
+}

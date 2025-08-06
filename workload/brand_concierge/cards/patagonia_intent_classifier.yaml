@@ -1,85 +1,236 @@
-id: "patagonia_intent_classifier"
-version: "1.0.0"
-description: "BERT-based 23-way intent classifier fine-tuned for Patagonia brand"
-brand: "patagonia"
-capabilities: ["intent_classifier"]
-specialization: "Outdoor gear, sustainable fashion, eco-friendly products, hiking equipment, climbing gear, skiing apparel"
-target_demographics: "Environmentally conscious consumers, outdoor enthusiasts, hikers, climbers, nature lovers"
-brand_values: "Environmental responsibility, fair trade, activism, sustainability, durability, quality craftsmanship"
-typical_products: "Fleece jackets, hiking boots, backpacks, base layers, rain gear, down jackets, shorts, t-shirts, beanies"
-seasonal_focus: "All-season gear with emphasis on cold weather and layering systems for outdoor activities"
-price_range: "Premium ($50-$400 per item), positioned as investment pieces for serious outdoor enthusiasts"
-geographic_markets: "Global with strong presence in North America, Europe, mountainous regions"
-sustainability_metrics: "1% for the Planet member, B-Corp certified, uses recycled materials in 87% of products"
-customer_sentiment: "High brand loyalty, associated with authenticity and environmental stewardship"
-common_intents: "Product search for outdoor activities, size guidance, care instructions, environmental impact questions"
+id: patagonia_intent_classifier
+name: Patagonia Intent Classifier
+capabilities:
+- intent_classifier
 input_schema:
   type: object
   properties:
-    user_input: {type: string}
+    user_input:
+      type: string
 output_schema:
   type: object
   properties:
-    intent: {type: integer}
-component_path: "workload/brand_concierge/components/intent_classifier.py"
-model_path: "workload/brand_concierge/models/roberta_intent_patagonia/best_model"
-
-# Performance Metrics and Statistics
-performance_stats:
-  accuracy: 0.924
-  precision: 0.918
-  recall: 0.916
-  f1_score: 0.917
-  training_time_hours: 14.2
-  inference_latency_ms: 45.3
-  model_size_mb: 438.2
-  throughput_requests_per_second: 180
-  memory_usage_mb: 892
-
-# Detailed Error Analysis
-error_patterns:
-  common_misclassifications:
-    - "Size inquiries confused with product search (8.2% error rate)"
-    - "Care instructions mixed with warranty questions (6.1% error rate)"  
-    - "Gift recommendations confused with personal shopping (5.4% error rate)"
-  challenging_intents:
-    - intent_12: "Return policy questions often confused with exchange procedures"
-    - intent_18: "Sustainability questions overlap with product materials inquiries"
-    - intent_23: "Brand philosophy discussions mixed with specific product benefits"
-  
-# Historical Performance Data
-performance_history:
-  last_7_days:
-    avg_latency_ms: 43.2
-    error_rate_percent: 2.1
-    total_requests: 18394
-    successful_predictions: 17928
-  last_30_days:
-    avg_latency_ms: 44.8
-    error_rate_percent: 2.3
-    total_requests: 87291
-    successful_predictions: 85231
-  last_90_days:
-    avg_latency_ms: 46.1
-    error_rate_percent: 2.4
-    total_requests: 298472
-    successful_predictions: 291372
-
-# Resource Requirements
-infrastructure:
-  min_cpu_cores: 2
-  min_memory_gb: 4
-  recommended_cpu_cores: 4
-  recommended_memory_gb: 8
-  gpu_acceleration: "Optional, provides 3.2x speedup"
-  disk_space_gb: 1.8
-  network_bandwidth_mbps: 10
-
-# Learned Metadata (filled in by IR retrain)
-mu_plus: [0.21, 0.09, 0.41, 0.58, 0.33, 0.82, 0.14, 0.39, 0.59, 0.74, 0.28, 0.65, 0.19, 0.47, 0.71, 0.36, 0.53, 0.88, 0.12, 0.44, 0.67, 0.31, 0.79]
-cluster_weights: {planning: 0.35, reasoning: 0.15, classification: 0.5}
-confidence_thresholds:
-  high_confidence: 0.85
-  medium_confidence: 0.70
-  low_confidence: 0.55
-  rejection_threshold: 0.40 
+    intent:
+      type: integer
+version: 1.0.0
+tags:
+- nlp
+- intent_classification
+- patagonia
+- outdoor
+- sustainability
+author: AMosaic Team
+static_params:
+  model_path: workload/brand_concierge/models/roberta_intent_patagonia/best_model/
+component_path: workload/brand_concierge/components/intent_classifier.py
+semantic_features:
+  domain_vocabulary:
+  - patagonia_intent_classifier_term
+  - processing
+  - data
+  repeated_terms:
+  - __call__
+  entity_types:
+  - input_data
+  - output_data
+  - metadata
+  concept_patterns:
+  - data_processing
+  - component_execution
+  linguistic_markers:
+  - function_call
+  - method_invocation
+  semantic_clusters:
+  - core_functionality
+  - data_transformation
+  distinctive_phrases:
+  - patagonia_intent_classifier_processing
+  - component_execution
+  content_signatures:
+  - patagonia_intent_classifier_signature
+  - mock_component
+quantitative_metrics:
+  input_size_stats:
+    avg_input_length: 1370
+    input_length_variance: 5.0
+    min_input_size: 1
+    max_input_size: 2740
+  output_size_stats:
+    avg_output_length: 2055
+    output_length_variance: 8.0
+    min_output_size: 1
+    max_output_size: 4110
+  execution_frequency:
+    calls_per_timeframe: 137
+    peak_usage_periods:
+    - mock_period
+    usage_distribution: event_driven
+  data_distribution:
+    input_type_frequencies:
+      dict: 137
+    content_complexity_score: 0.5
+    data_variety_index: 0.3
+  success_metrics:
+    success_rate: 100.0
+    error_rate: 0.0
+    retry_frequency: 0
+input_analysis:
+  common_input_themes:
+  - data_processing
+  - component_execution
+  input_data_characteristics:
+  - structured_data
+  - method_calls
+  overlapping_interests:
+  - data_transformation
+  - processing
+  input_complexity_patterns: moderate
+  typical_input_sources:
+  - user_requests
+  - system_calls
+  input_content_types:
+  - dict
+  - object
+  input_structure_patterns:
+  - key_value_pairs
+  - nested_data
+  required_input_fields:
+  - method
+  - args
+output_analysis:
+  output_value_types:
+  - dict
+  - object
+  key_output_properties:
+  - structured_response
+  - processed_data
+  output_structure_patterns:
+  - result_dict
+  - status_response
+  generated_features:
+  - processed_result
+  - execution_status
+  output_confidence_indicators:
+  - success_flag
+  - completion_status
+  transformation_characteristics:
+  - data_processing
+  - format_conversion
+  output_schema_patterns:
+  - response_format
+  - result_structure
+  return_value_signatures:
+  - dict_response
+  - processed_output
+usage_context:
+  typical_usage_scenarios:
+  - data_processing
+  - component_execution
+  execution_triggers:
+  - method_call
+  - data_input
+  processing_stage: middle
+  workflow_dependencies:
+  - input_processing
+  - output_formatting
+  contextual_specialization: patagonia_intent_classifier_specific
+  usage_frequency_patterns: consistent
+  integration_patterns:
+  - pipeline_component
+  - standalone_processing
+  call_sequence_patterns:
+  - sequential_processing
+  - batch_execution
+data_processing_insights:
+  primary_data_operations:
+  - data_transformation
+  - processing
+  feature_extraction_capabilities:
+  - data_parsing
+  - result_generation
+  data_enrichment_aspects:
+  - metadata_addition
+  - format_standardization
+  processing_methodology: rule-based
+  accuracy_indicators:
+  - success_rate
+  - completion_rate
+  scalability_characteristics:
+  - moderate_throughput
+  - consistent_performance
+  data_transformation_types:
+  - format_conversion
+  - data_processing
+  algorithm_indicators:
+  - deterministic_processing
+  - rule_based_logic
+performance_profile:
+  avg_latency_ms: 0
+  latency_percentiles:
+    p50_ms: 0.0
+    p95_ms: 0.0
+    p99_ms: 0.0
+  execution_consistency: highly_consistent
+  resource_requirements: moderate
+  throughput_capacity: medium
+  error_resilience: robust
+  performance_stability:
+  - consistent_latency
+  - stable_throughput
+  memory_usage_pattern: constant
+  cpu_intensity: medium
+  io_characteristics:
+  - moderate_io
+  - consistent_access
+component_signature:
+  functional_category: processor
+  domain_expertise:
+  - patagonia_intent_classifier_domain
+  - data_processing
+  distinctive_capabilities:
+  - data_transformation
+  - patagonia_intent_classifier_processing
+  search_selection_criteria:
+  - performance
+  - reliability
+  component_maturity: stable
+  integration_complexity: moderate
+  specialization_level: domain_specific
+  interoperability_score: 0.8
+searchable_metadata:
+  primary_keywords:
+  - patagonia_intent_classifier
+  - processing
+  - data
+  domain_terms:
+  - patagonia_intent_classifier_domain
+  - component
+  functional_keywords:
+  - process
+  - transform
+  - execute
+  use_case_tags:
+  - data_processing
+  - component_execution
+  performance_tags:
+  - moderate_latency
+  - consistent_performance
+  capability_tags:
+  - data_transformation
+  - processing
+  context_tags:
+  - patagonia_intent_classifier_context
+  - execution
+  quality_indicators:
+  - reliable
+  - consistent
+  technology_tags:
+  - python
+  - component
+  input_output_tags:
+  - dict_input
+  - structured_output
+llm_analysis_timestamp: '2025-08-05T09:42:06.403196'
+llm_model: dummy_fallback
+event_count_analyzed: 274
+incremental_update: false

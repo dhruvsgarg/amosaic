@@ -1,0 +1,22 @@
+[
+  {
+    "strategy_id": "greedy_hybrid_similarity",
+    "strategy_name": "Greedy Hybrid Similarity",
+    "start_time": 1754409681.1961944,
+    "duration": 477.25229811668396,
+    "configs_found": 1,
+    "total_evaluations": 30,
+    "best_f1_score": 0.833,
+    "success": true
+  },
+  {
+    "strategy_id": "greedy_improved_hybrid_similarity",
+    "strategy_name": "Greedy Improved Hybrid Similarity",
+    "start_time": 1754410158.4634311,
+    "duration": 621.973573923111,
+    "configs_found": 1,
+    "total_evaluations": 30,
+    "best_f1_score": 0.857,
+    "success": true
+  }
+]

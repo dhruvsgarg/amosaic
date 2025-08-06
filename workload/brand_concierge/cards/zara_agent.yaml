@@ -1,0 +1,40 @@
+id: zara_agent
+name: Zara Brand Concierge Agent
+capabilities:
+- brand_concierge
+- fast_fashion
+- trendy_products
+input_schema:
+  type: object
+  properties:
+    user_query:
+      type: string
+      description: Customer query about Zara products
+output_schema:
+  type: object
+  properties:
+    products:
+      type: array
+      items:
+        type: object
+        properties:
+          product_name:
+            type: string
+          product_id:
+            type: string
+          price:
+            type: number
+          description:
+            type: string
+version: 1.0.0
+tags:
+- fashion
+- trendy
+- zara
+- brand_concierge
+- agent_workflow
+author: AMosaic Team
+workflow_components:
+- zara_intent_classifier
+- zara_optimized_ner
+- s4_retriever

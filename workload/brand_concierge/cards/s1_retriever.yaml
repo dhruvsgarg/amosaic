@@ -1,106 +1,38 @@
-id: "s1_retriever"
-version: "2.0.0"
-description: "S1 Exact Match Retriever - Brand-agnostic exact tag matching strategy"
-brand: null  # Brand-agnostic
-capabilities: ["retrieval"]
-specialization: "Exact keyword matching with binary scoring for precise product matching"
-strategy: "s1"
-strategy_description: "Exact Tag Match - Score +1 for every exact match between entities and product fields"
-
-# Strategy Details
-strategy_config:
-  name: "S1 - Exact Tag Match"
-  type: "exact_match"
-  scoring_method: "binary_match"
-  match_threshold: 1.0
-  use_word_boundaries: true
-  case_sensitivity: false
-  top_k: 5
-
-# Brand-Agnostic Configuration
+id: s1_retriever
+name: S1 Exact Match Retriever
+capabilities:
+- retrieval
 input_schema:
   type: object
   properties:
-    user_input: {type: string}
-    named_entities: {type: array, items: {type: string}}
-    intent: {type: [integer, string]}
-    brand: {type: string, description: "Target brand for catalog selection"}
-  required: ["user_input", "brand"]
-  
+    user_input:
+      type: string
+    named_entities:
+      type: array
+      items:
+        type: string
+    intent:
+      type:
+      - integer
+      - string
+    brand:
+      type: string
+      description: Target brand for catalog selection
+  required:
+  - user_input
+  - brand
 output_schema:
   type: object
   properties:
-    retrieved_products: {type: array}
-    retrieval_strategy: {type: string}
-
-component_path: "workload/brand_concierge/components/retrievers.py"
-class_name: "ProductRetriever"
-factory_method: "create_with_strategy"
-
-# Initialization Parameters
-init_params:
-  strategy: "s1" 
-  top_k: 5
-  enable_dynamic_strategy: false
-
-# Catalog Configuration (Brand-Agnostic)
-catalog_config:
-  auto_detection: true
-  base_path: "workload/brand_concierge/datasets/catalogues/"
-  file_pattern: "{brand}_catalogue_*.json"
-  fallback_pattern: "{brand}_catalog.json"
-
-# Performance Characteristics
-performance_stats:
-  avg_latency_ms: 25-35
-  memory_usage_base_mb: 45-65
-  cache_friendly: true
-  multi_brand_support: true
-
-# Strategy-Specific Performance 
-strategy_performance:
-  precision_at_5: 0.85-0.89
-  recall_at_5: 0.65-0.70
-  avg_latency_ms: 25-35
-  use_cases:
-    - "Specific product searches with clear entities"
-    - "Technical product specifications"
-    - "Exact model/SKU lookups"
-  optimal_for:
-    - "High-precision searches"
-    - "Clear entity extraction"
-    - "Specific product requests"
-
-# Multi-Brand Compatibility
-brand_compatibility:
-  supported_brands: ["gucci", "patagonia", "zara", "gap"]
-  auto_catalog_loading: true
-  brand_specific_optimizations: false
-  universal_field_mapping: true
-
-# Usage Examples
-usage_examples:
-  initialization: |
-    retriever = ProductRetriever(
-        brand="gucci", 
-        strategy="s1",
-        top_k=5
-    )
-  
-  runtime_call: |
-    result = retriever({
-        "user_input": "black leather handbag",
-        "named_entities": ["black", "leather", "handbag"],
-        "intent": "PRODUCT_SPEC",
-        "brand": "gucci"
-    })
-
-# Testing Configuration
-test_config:
-  sample_queries:
-    - "red wool sweater"
-    - "waterproof hiking boots"
-    - "silk evening dress"
-  expected_brands: ["gucci", "patagonia", "zara", "gap"]
-  min_products_returned: 1
-  max_products_returned: 5
+    retrieved_products:
+      type: array
+    retrieval_strategy:
+      type: string
+version: 2.0.0
+tags:
+- retrieval
+- exact_match
+- product_search
+- s1
+author: AMosaic Team
+component_path: workload/brand_concierge/components/retrievers.py

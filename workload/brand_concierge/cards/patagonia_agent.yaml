@@ -1,0 +1,40 @@
+id: patagonia_agent
+name: Patagonia Brand Concierge Agent
+capabilities:
+- brand_concierge
+- outdoor_retail
+- sustainable_products
+input_schema:
+  type: object
+  properties:
+    user_query:
+      type: string
+      description: Customer query about Patagonia products
+output_schema:
+  type: object
+  properties:
+    products:
+      type: array
+      items:
+        type: object
+        properties:
+          product_name:
+            type: string
+          product_id:
+            type: string
+          price:
+            type: number
+          description:
+            type: string
+version: 1.0.0
+tags:
+- outdoor
+- sustainable
+- patagonia
+- brand_concierge
+- agent_workflow
+author: AMosaic Team
+workflow_components:
+- patagonia_intent_classifier
+- patagonia_optimized_ner
+- s3_retriever

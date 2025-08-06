@@ -22,6 +22,13 @@ from amosaic.visualization import create_multi_strategy_comparison
 
 from amosaic.registry import Registry
 from amosaic.search import search_agent_config, ComponentMapping
+from amosaic import (
+    enable_monitoring,
+    disable_monitoring,
+    initialize_monitoring,
+    create_llm_processor,
+    WorkflowContext,
+)
 from workload.brand_concierge.search_utils import (
     BrandConciergeIntentMapper,
     BrandConciergeProductExtractor,
@@ -71,6 +78,24 @@ class FullSearchSuiteRunner:
             "test_expected_evaluations": 5,
             "focus": "Smart similarity ranking",
         },
+        "greedy_hybrid_similarity": {
+            "name": "Greedy Hybrid Similarity",
+            "description": "Dynamic component selection with similarity guidance",
+            "budget": None,  # Single greedy configuration
+            "test_budget": None,  # Cannot reduce - always 1 config
+            "expected_evaluations": 1,
+            "test_expected_evaluations": 1,
+            "focus": "Dynamic greedy selection",
+        },
+        "greedy_improved_hybrid_similarity": {
+            "name": "Greedy Improved Hybrid Similarity",
+            "description": "Advanced greedy strategy with dynamic field integration",
+            "budget": None,  # Single greedy configuration
+            "test_budget": None,  # Cannot reduce - always 1 config
+            "expected_evaluations": 1,
+            "test_expected_evaluations": 1,
+            "focus": "Advanced dynamic selection",
+        },
     }
 
     def __init__(
@@ -78,14 +103,26 @@ class FullSearchSuiteRunner:
         brand: str = "gap",
         output_dir: str = "workload/brand_concierge/search_results",
         test_mode: bool = False,
+        enable_monitoring: bool = False,
+        monitoring_buffer_size: int = 50,
+        greedy_only: bool = False,
+        include_target_brand_components: bool = False,
+        greedy_budget: Optional[int] = None,
     ):
         self.brand = brand
         self.output_dir = Path(output_dir)
         self.output_dir.mkdir(exist_ok=True)
         self.test_mode = test_mode
+        self.enable_monitoring = enable_monitoring
+        self.monitoring_buffer_size = monitoring_buffer_size
+        self.greedy_only = greedy_only
+        self.include_target_brand_components = include_target_brand_components
+        self.greedy_budget = greedy_budget
 
         self.timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
         mode_suffix = "_test" if test_mode else "_full"
+        if greedy_only:
+            mode_suffix += "_greedy_only"
         self.session_dir = (
             self.output_dir / f"{brand}_suite{mode_suffix}_{self.timestamp}"
         )
@@ -102,10 +139,37 @@ class FullSearchSuiteRunner:
         """Initialize all required components"""
         print("🔧 Initializing components...")
 
-        # Load registry
+        # Initialize monitoring if enabled
+        self.monitor = None
+        if self.enable_monitoring:
+            print(
+                f"🎯 Enabling component monitoring (buffer_size={self.monitoring_buffer_size})"
+            )
+            llm_processor = create_llm_processor(
+                "real"
+            )  # Using real GPT-4o LLM processor
+            enable_monitoring(
+                buffer_size=self.monitoring_buffer_size, llm_processor=llm_processor
+            )
+            self.monitor = initialize_monitoring(
+                buffer_size=self.monitoring_buffer_size,
+                llm_processor=llm_processor,
+                registry=None,  # Will be set after registry creation
+            )
+        else:
+            print("⚪ Component monitoring disabled")
+            disable_monitoring()
+
+        # Load registry with cleared dynamic fields to ensure fair strategy comparison
         self.registry = Registry.from_config(
-            "workload/brand_concierge/configs/registry_config.yaml"
+            "workload/brand_concierge/configs/registry_config.yaml",
+            clear_dynamic=True,  # 🎯 Ensure all strategies start with only static fields
         )
+
+        # Connect registry to monitoring system
+        if self.monitor:
+            self.monitor.registry = self.registry
+            print("✅ Monitoring system connected to registry")
 
         # Component mapping
         self.component_mapping = ComponentMapping(
@@ -296,8 +360,35 @@ class FullSearchSuiteRunner:
                 self.ground_truth_data = None
         else:
             print(f"⚠️  No ground truth file found at {ground_truth_file}")
-            print("   Evaluation metrics will show 0 values without ground truth")
-            self.ground_truth_data = None
+            print("   Creating minimal ground truth for demo purposes...")
+            # Create minimal ground truth data for demo/testing purposes
+            if self.test_mode and self.test_set:
+                self.ground_truth_data = []
+                for i, test_input in enumerate(self.test_set):
+                    # Create basic ground truth based on input content
+                    if any(
+                        word in test_input.lower()
+                        for word in ["jeans", "pants", "clothing"]
+                    ):
+                        intent = "product_search"
+                        items = ["jeans", "casual wear"]
+                    elif any(
+                        word in test_input.lower() for word in ["dress", "formal"]
+                    ):
+                        intent = "product_search"
+                        items = ["dress", "formal wear"]
+                    else:
+                        intent = "general_inquiry"
+                        items = ["general"]
+
+                    self.ground_truth_data.append({"intent": intent, "items": items})
+
+                print(
+                    f"✅ Created demo ground truth for {len(self.ground_truth_data)} test cases"
+                )
+            else:
+                print("   Evaluation metrics will show 0 values without ground truth")
+                self.ground_truth_data = None
 
     def run_dry_run_test(self) -> bool:
         """Test all strategies in dry run mode to verify workflows"""
@@ -308,7 +399,19 @@ class FullSearchSuiteRunner:
         dry_run_results = {}
         all_passed = True
 
-        for strategy_id, config in self.STRATEGY_CONFIGS.items():
+        # Filter strategies if greedy_only is enabled
+        strategies_to_test = self.STRATEGY_CONFIGS
+        if self.greedy_only:
+            strategies_to_test = {
+                k: v
+                for k, v in self.STRATEGY_CONFIGS.items()
+                if k.startswith("greedy_")
+            }
+            print(
+                f"🎯 GREEDY-ONLY MODE: Testing {len(strategies_to_test)} greedy strategies"
+            )
+
+        for strategy_id, config in strategies_to_test.items():
             # Select budget based on test mode for dry run too
             if self.test_mode:
                 budget = config["test_budget"]
@@ -318,6 +421,10 @@ class FullSearchSuiteRunner:
                 budget = config["budget"]
                 expected_evals = config["expected_evaluations"]
                 mode_indicator = "🔥 FULL MODE"
+
+            # Override budget for greedy strategies if custom budget specified
+            if strategy_id.startswith("greedy_") and self.greedy_budget is not None:
+                budget = self.greedy_budget
 
             print(
                 f"\n🔍 Testing {config['name']} ({strategy_id}) - {mode_indicator}..."
@@ -329,29 +436,32 @@ class FullSearchSuiteRunner:
                 # Create strategy-specific progress tracker for dry run
                 progress_tracker = BrandConciergeProgressTracker()
 
-                configs, metrics = search_agent_config(
-                    task_prompt=self.task_prompt,
-                    test_set=self.test_set,
-                    registry=self.registry,
-                    component_mapping=self.component_mapping,
-                    search_strategy=strategy_id,
-                    budget=budget,
-                    constraints={
-                        "max_latency_ms": 10000,
-                        "max_cost_per_run_usd": 1.0,
-                        "min_f1_score": 0.01,
-                    },
-                    ground_truth_data=self.ground_truth_data,  # 🎯 GROUND TRUTH FOR EVALUATION
-                    dry_run=True,  # DRY RUN MODE
-                    target_brand=self.brand,
-                    # Brand-specific interfaces
-                    intent_mapper=self.intent_mapper,
-                    product_extractor=self.product_extractor,
-                    component_selector=self.component_selector,
-                    progress_tracker=progress_tracker,
-                    configuration_templates=self.brand_mappings,
-                    heuristic_rules=self.brand_mappings.HEURISTIC_RULES,
-                )
+                # Wrap search execution with monitoring context
+                workflow_id = f"dry_run_{strategy_id}_{self.brand}"
+                with WorkflowContext(workflow_id):
+                    configs, metrics = search_agent_config(
+                        task_prompt=self.task_prompt,
+                        test_set=self.test_set,
+                        registry=self.registry,
+                        component_mapping=self.component_mapping,
+                        search_strategy=strategy_id,
+                        budget=budget,
+                        constraints={
+                            "max_latency_ms": 10000,
+                            "max_cost_per_run_usd": 1.0,
+                            "min_f1_score": 0.01,
+                        },
+                        ground_truth_data=self.ground_truth_data,  # 🎯 GROUND TRUTH FOR EVALUATION
+                        dry_run=True,  # DRY RUN MODE
+                        target_brand=self.brand,
+                        # Brand-specific interfaces
+                        intent_mapper=self.intent_mapper,
+                        product_extractor=self.product_extractor,
+                        component_selector=self.component_selector,
+                        progress_tracker=progress_tracker,
+                        configuration_templates=self.brand_mappings,
+                        heuristic_rules=self.brand_mappings.HEURISTIC_RULES,
+                    )
 
                 duration = time.time() - start_time
 
@@ -384,7 +494,12 @@ class FullSearchSuiteRunner:
 
                 # Check that all configs have required fields
                 for i, agent_config in enumerate(configs):
-                    if not agent_config.components:
+                    # Allow empty components for greedy strategies (they select dynamically)
+                    is_greedy_strategy = (
+                        hasattr(agent_config, "search_strategy")
+                        and "greedy" in agent_config.search_strategy.lower()
+                    )
+                    if not agent_config.components and not is_greedy_strategy:
                         success = False
                         issues.append(f"Config {i} missing components")
                     if not agent_config.pipeline_type:
@@ -485,8 +600,20 @@ class FullSearchSuiteRunner:
 
         suite_start_time = time.time()
 
+        # Filter strategies if greedy_only is enabled
+        strategies_to_execute = self.STRATEGY_CONFIGS
+        if self.greedy_only:
+            strategies_to_execute = {
+                k: v
+                for k, v in self.STRATEGY_CONFIGS.items()
+                if k.startswith("greedy_")
+            }
+            print(
+                f"🎯 GREEDY-ONLY MODE: Executing {len(strategies_to_execute)} greedy strategies"
+            )
+
         # Execute each strategy sequentially
-        for strategy_id, config in self.STRATEGY_CONFIGS.items():
+        for strategy_id, config in strategies_to_execute.items():
             self._execute_single_strategy(strategy_id, config)
 
         suite_duration = time.time() - suite_start_time
@@ -511,6 +638,11 @@ class FullSearchSuiteRunner:
             expected_evals = config["expected_evaluations"]
             mode_indicator = "🔥 FULL MODE"
 
+        # Override budget for greedy strategies if custom budget specified
+        if strategy_id.startswith("greedy_") and self.greedy_budget is not None:
+            budget = self.greedy_budget
+            print(f"🎯 Using custom greedy budget: {budget} configurations")
+
         print(f"\n{'='*60}")
         print(f"🎯 EXECUTING: {config['name']} ({strategy_id}) - {mode_indicator}")
         print(f"📋 {config['description']}")
@@ -527,29 +659,33 @@ class FullSearchSuiteRunner:
             # Create strategy-specific progress tracker
             progress_tracker = BrandConciergeProgressTracker()
 
-            configs, metrics = search_agent_config(
-                task_prompt=self.task_prompt,
-                test_set=self.test_set,
-                registry=self.registry,
-                component_mapping=self.component_mapping,
-                search_strategy=strategy_id,
-                budget=budget,
-                constraints={
-                    "max_latency_ms": 10000,
-                    "max_cost_per_run_usd": 1.0,
-                    "min_f1_score": 0.01,
-                },
-                ground_truth_data=self.ground_truth_data,  # 🎯 GROUND TRUTH FOR EVALUATION
-                dry_run=False,  # 🔥 FULL EXECUTION
-                target_brand=self.brand,
-                # Brand-specific interfaces
-                intent_mapper=self.intent_mapper,
-                product_extractor=self.product_extractor,
-                component_selector=self.component_selector,
-                progress_tracker=progress_tracker,
-                configuration_templates=self.brand_mappings,
-                heuristic_rules=self.brand_mappings.HEURISTIC_RULES,
-            )
+            # Wrap search execution with monitoring context
+            workflow_id = f"full_suite_{strategy_id}_{self.brand}"
+            with WorkflowContext(workflow_id):
+                configs, metrics = search_agent_config(
+                    task_prompt=self.task_prompt,
+                    test_set=self.test_set,
+                    registry=self.registry,
+                    component_mapping=self.component_mapping,
+                    search_strategy=strategy_id,
+                    budget=budget,
+                    constraints={
+                        "max_latency_ms": 10000,
+                        "max_cost_per_run_usd": 1.0,
+                        "min_f1_score": 0.01,
+                    },
+                    ground_truth_data=self.ground_truth_data,  # 🎯 GROUND TRUTH FOR EVALUATION
+                    dry_run=False,  # 🔥 FULL EXECUTION
+                    target_brand=self.brand,
+                    exclude_target_brand_components=not self.include_target_brand_components,
+                    # Brand-specific interfaces
+                    intent_mapper=self.intent_mapper,
+                    product_extractor=self.product_extractor,
+                    component_selector=self.component_selector,
+                    progress_tracker=progress_tracker,
+                    configuration_templates=self.brand_mappings,
+                    heuristic_rules=self.brand_mappings.HEURISTIC_RULES,
+                )
 
             strategy_duration = time.time() - strategy_start_time
 
@@ -933,12 +1069,46 @@ def main():
         action="store_true",
         help="Run in test mode with reduced configurations for quick verification",
     )
+    parser.add_argument(
+        "--enable-monitoring",
+        action="store_true",
+        help="Enable component monitoring and dynamic field updates",
+    )
+    parser.add_argument(
+        "--monitoring-buffer-size",
+        type=int,
+        default=1000,
+        help="Buffer size for monitoring events (default: 1000)",
+    )
+    parser.add_argument(
+        "--greedy-only",
+        action="store_true",
+        help="Run only the greedy strategies (for quick testing)",
+    )
+    parser.add_argument(
+        "--include-target-brand-components",
+        action="store_true",
+        help="Allow using existing brand-specific components in search (default: exclude them)",
+    )
+    parser.add_argument(
+        "--greedy-budget",
+        type=int,
+        default=None,
+        help="Budget for greedy iterative search (default: 8 for regular, 12 for enhanced)",
+    )
 
     args = parser.parse_args()
 
     # Create and run suite
     runner = FullSearchSuiteRunner(
-        brand=args.brand, output_dir=args.output_dir, test_mode=args.test_mode
+        brand=args.brand,
+        output_dir=args.output_dir,
+        test_mode=args.test_mode,
+        enable_monitoring=args.enable_monitoring,
+        monitoring_buffer_size=args.monitoring_buffer_size,
+        greedy_only=args.greedy_only,
+        include_target_brand_components=args.include_target_brand_components,
+        greedy_budget=args.greedy_budget,
     )
 
     summary = runner.run_full_suite(dry_run_only=args.dry_run_only)
@@ -951,6 +1121,24 @@ def main():
     else:
         print("\n🎉 Full search suite completed!")
 
+        # Print monitoring summary if enabled
+        if runner.monitor:
+            print(f"\n📊 MONITORING SUMMARY:")
+            status = runner.monitor.get_status()
+            print(
+                f"   📈 Events captured: {status['buffer_size']}/{status['buffer_max_size']}"
+            )
+            print(f"   🔄 Active workflows: {status['active_workflows']}")
+            print(
+                f"   🧠 LLM processor: {'enabled' if status['has_llm_processor'] else 'disabled'}"
+            )
+
+            # Force process any remaining events for final insights
+            if status["buffer_size"] > 0:
+                print(f"   🔄 Processing {status['buffer_size']} remaining events...")
+                runner.monitor.force_process_events()
+                print(f"   ✅ Dynamic field updates applied to component cards")
+
         # Print recommendations
         print(f"\n💡 STRATEGY RECOMMENDATIONS:")
         best_configs = summary["strategy_results"]["best_configurations"]
@@ -959,6 +1147,8 @@ def main():
             "input_similarity",
             "enhanced_similarity",
             "hybrid_similarity",
+            "greedy_hybrid_similarity",
+            "greedy_improved_hybrid_similarity",
             "exhaustive_search",
         ]:
             if strategy_id in best_configs:

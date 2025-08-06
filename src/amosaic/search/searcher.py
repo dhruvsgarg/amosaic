@@ -22,6 +22,15 @@ from .strategies import (
     SimilarityBasedSearchStrategy,
     HybridSimilaritySearchStrategy,
 )
+from .new_strategies import (
+    LLMAgentSquareStrategy,
+    LLMDynamicRegistryStrategy,
+    ImprovedHybridSimilarityStrategy,
+)
+from .greedy_strategies import (
+    GreedyHybridSimilarityStrategy,
+    GreedyImprovedHybridSimilarityStrategy,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -98,6 +107,11 @@ class AgentConfigSearcher:
             "input_similarity",
             "enhanced_similarity",
             "hybrid_similarity",
+            "llm_agentsquare",
+            "llm_dynamic_registry",
+            "improved_hybrid_similarity",
+            "greedy_hybrid_similarity",
+            "greedy_improved_hybrid_similarity",
         ]
 
         # Select and execute search strategy
@@ -133,6 +147,47 @@ class AgentConfigSearcher:
                 component_selector=self.component_selector,
                 heuristic_rules=self.heuristic_rules,
             )
+        elif search_strategy == "llm_agentsquare":
+            strategy = LLMAgentSquareStrategy(
+                intent_mapper=self.intent_mapper,
+                product_extractor=self.product_extractor,
+                progress_tracker=self.progress_tracker,
+                heuristic_rules=self.heuristic_rules,
+            )
+        elif search_strategy == "llm_dynamic_registry":
+            strategy = LLMDynamicRegistryStrategy(
+                intent_mapper=self.intent_mapper,
+                product_extractor=self.product_extractor,
+                progress_tracker=self.progress_tracker,
+                heuristic_rules=self.heuristic_rules,
+            )
+        elif search_strategy == "improved_hybrid_similarity":
+            strategy = ImprovedHybridSimilarityStrategy(
+                intent_mapper=self.intent_mapper,
+                product_extractor=self.product_extractor,
+                progress_tracker=self.progress_tracker,
+                configuration_templates=self.configuration_templates,
+                component_selector=self.component_selector,
+                heuristic_rules=self.heuristic_rules,
+            )
+        elif search_strategy == "greedy_hybrid_similarity":
+            strategy = GreedyHybridSimilarityStrategy(
+                intent_mapper=self.intent_mapper,
+                product_extractor=self.product_extractor,
+                progress_tracker=self.progress_tracker,
+                configuration_templates=self.configuration_templates,
+                component_selector=self.component_selector,
+                heuristic_rules=self.heuristic_rules,
+            )
+        elif search_strategy == "greedy_improved_hybrid_similarity":
+            strategy = GreedyImprovedHybridSimilarityStrategy(
+                intent_mapper=self.intent_mapper,
+                product_extractor=self.product_extractor,
+                progress_tracker=self.progress_tracker,
+                configuration_templates=self.configuration_templates,
+                component_selector=self.component_selector,
+                heuristic_rules=self.heuristic_rules,
+            )
         else:
             raise ValueError(
                 f"Unknown search strategy: '{search_strategy}'. "
@@ -141,7 +196,12 @@ class AgentConfigSearcher:
                 f"  - exhaustive_search: Systematic evaluation of all possible combinations\n"
                 f"  - input_similarity: Pure input distribution comparison\n"
                 f"  - enhanced_similarity: Multi-factor similarity (top 2 brands)\n"
-                f"  - hybrid_similarity: Similarity-guided comprehensive search"
+                f"  - hybrid_similarity: Similarity-guided comprehensive search\n"
+                f"  - llm_agentsquare: LLM-based iterative component selection (AgentSquare baseline)\n"
+                f"  - llm_dynamic_registry: LLM with dynamic registry context for better selection\n"
+                f"  - improved_hybrid_similarity: Hybrid similarity with dynamic field integration\n"
+                f"  - greedy_hybrid_similarity: Greedy dynamic component selection with similarity guidance\n"
+                f"  - greedy_improved_hybrid_similarity: Advanced greedy strategy with dynamic field integration"
             )
 
         # Execute search

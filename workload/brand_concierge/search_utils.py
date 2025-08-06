@@ -247,6 +247,15 @@ class BrandConciergeProgressTracker:
     Implements ProgressTracker interface for tracking and saving search progress.
     """
 
+    def on_configuration_start(self, config):
+        """Called when a configuration evaluation starts
+
+        Args:
+            config: The AgentConfig being evaluated
+        """
+        # This is just a notification method - can be empty for now
+        pass
+
     def save_incremental_progress(
         self,
         evaluated_configs: List,

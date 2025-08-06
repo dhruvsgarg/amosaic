@@ -1,113 +1,239 @@
-id: "zara_optimized_ner"
-version: "1.0.0"
-description: "Zara-Specialized Named Entity Recognition component - 4-Bucket Modular Architecture"
-brand: "zara"
-specialization: "Optimized for Zara fast-fashion conversations. Built on generic foundation with Zara-specific collections (TRF), streetwear terminology, and trend-led fashion vocabulary. Part of 4-bucket modular NER system with generic, gucci, and patagonia variants."
-capabilities: ["named_entity_recognition"]
-target_demographics: "Zara customers - youth, streetwear enthusiasts, fast-fashion seekers, trend followers, young professionals, and college students discussing trendy and accessible fashion"
-brand_values: "Trend-led fashion, speed-to-market, streetwear, urban style, accessibility, contemporary style, youth culture"
-typical_entities: "Fast-fashion materials (cotton blends, synthetic materials), Zara collections (TRF, oversized, cropped), streetwear terms (urban style, minimalist), trend descriptors (fashion-forward, contemporary, trendy)"
-extraction_methods: "Fast-fashion optimized multi-word phrase recognition with Zara-specialized keyword dictionaries, comprehensive streetwear terminology, SpaCy NLP with trend-focused fallback"
-performance_metrics: "Optimized for Zara fast-fashion and streetwear conversations, trend-led terminology recognition, contemporary style descriptors, TRF collection identification"
-fallback_strategy: "Comprehensive Zara-specific keyword matching with fast-fashion terminology, streetwear vocabulary, and trend-focused positioning terms"
-common_use_cases: "Zara product search enhancement, fast-fashion conversation understanding, streetwear inquiry processing, trend-led recommendation handling, youth culture engagement"
-
+id: zara_optimized_ner
+name: Zara Optimized NER
+capabilities:
+- named_entity_recognition
 input_schema:
   type: object
   properties:
-    user_input: {type: string}
+    user_input:
+      type: string
 output_schema:
   type: object
   properties:
-    named_entities: {type: array, items: {type: string}}
-    categorized_entities: {type: object}
-
-component_path: "workload/brand_concierge/components/ner.py"
-class_name: "NERExtractor"
-initialization_params:
-  variant: "zara"
-
-# Performance Statistics (Zara-specialized)
-performance_stats:
-  zara_avg_entities_per_query: 2.5
-  fast_fashion_terminology_coverage: 95.0
-  streetwear_entity_accuracy_percent: 90.0
-  processing_latency_ms: 13.5
-  memory_usage_mb: 155
-  multi_word_phrase_support: true
-  position_aware_matching: true
-  
-# Entity Categories (4-Bucket Architecture: Generic + Zara-Specialized)
-entity_categories:
-  # Generic foundation (inherited)
-  material: ["cotton", "wool", "leather", "silk", "linen", "denim", "canvas", "polyester", "nylon", "spandex", "elastane", "fleece", "cotton blend", "stretch", "waterproof", "breathable", "organic", "recycled", "eco-friendly", "sustainable", "synthetic blends", "technical fabrics"]
-  product_type: ["shirt", "t-shirt", "top", "blouse", "sweater", "hoodie", "jacket", "coat", "pants", "jeans", "shorts", "skirt", "dress", "shoes", "sneakers", "boots", "sandals", "heels", "flats", "bag", "handbag", "backpack", "belt", "hat", "scarf", "watch", "crop top", "bodysuit", "blazer", "joggers"]
-  color: ["black", "white", "gray", "brown", "navy", "blue", "red", "green", "yellow", "pink", "purple", "orange", "beige", "khaki", "neon", "pastel", "vibrant"]
-  style: ["casual", "formal", "comfortable", "relaxed", "slim", "oversized", "vintage", "classic", "modern", "trendy", "athletic", "business", "minimalist", "contemporary", "fashion-forward", "urban", "streetwear"]
-  # Zara-specific categories
-  zara_collections: ["trf", "the reference", "trf cropped", "trf oversized", "zara basic", "zara woman", "zara man", "zara kids"]
-  fashion_positioning: ["trend-led", "fast-fashion", "streetwear", "urban style", "minimalist", "contemporary", "trendy", "stylish", "fashion-forward", "accessible", "affordable", "speed-to-market", "trend agility"]
-  style_fit: ["oversized", "cropped", "boxy fit", "modern fit", "minimalist design", "raw hem", "drawstring", "kangaroo pocket", "snap button", "relaxed fit"]
-  target_segments: ["youth", "streetwear enthusiasts", "urban style", "fast-fashion seekers", "trend followers", "young professionals", "college students"]
-
-# Extraction Configuration (Zara-Specialized)
-extraction_config:
-  spacy_model: "en_core_web_sm"
-  use_word_boundaries: true
-  case_insensitive_matching: true
-  remove_duplicates: true
-  position_aware_matching: true
-  longest_first_matching: true
-  multi_word_phrase_support: true
-  min_entity_length: 2
-  max_entities_per_query: 22
-  specialization_focus: "zara_fast_fashion"
-
-# Fallback and Error Handling
-error_handling:
-  spacy_unavailable: "Fall back to comprehensive Zara-specific dictionary matching"
-  empty_query: "Return empty entity lists"
-  processing_error: "Log error and return empty results with Zara context preserved"
-  unknown_language: "Default to Zara fast-fashion dictionary matching"
-
-# Resource Requirements
-infrastructure:
-  min_memory_mb: 155
-  recommended_memory_mb: 280
-  spacy_model_size_mb: 50
-  zara_keywords_size_mb: 20
-  disk_space_mb: 90
-  cpu_cores: 1
-
-# Brand Compatibility (4-Bucket Architecture)
-brand_compatibility:
-  zara: "PRIMARY OPTIMIZATION - Best performance on Zara fast-fashion and streetwear conversations"
-  gucci: "NOT RECOMMENDED - Use gucci_optimized_ner for luxury fashion terminology"
-  patagonia: "NOT RECOMMENDED - Use patagonia_optimized_ner for outdoor/sustainable terminology"
-  gap: "LIMITED COMPATIBILITY - Some overlap in casual wear, but patagonia_optimized_ner or generic recommended"
-  fast_fashion_brands: "POTENTIALLY USEFUL - May work for other fast-fashion brands with similar terminology"
-  generic_use: "NOT RECOMMENDED - Use generic_cross_brand_ner for brand-neutral conversations"
-
-# 4-Bucket Modular Architecture Integration
-modular_system:
-  architecture_type: "4-Bucket Brand-Specialized Variant"
-  complementary_components: ["generic_cross_brand_ner", "gucci_optimized_ner", "patagonia_optimized_ner"]
-  selection_logic: "Use for brand='zara' or fast-fashion contexts, otherwise use appropriate variant: generic (universal), gucci (luxury), patagonia (outdoor/sustainable)"
-  performance_trade_off: "Generic foundation + Zara fast-fashion specialization. Optimized for Zara conversations at cost of cross-brand compatibility"
-  deployment_strategy: "Deploy as part of 4-bucket system for comprehensive brand coverage"
-
-# Validation Results
-validation_results:
-  hypothesis_status: "EXPECTED"
-  specialization_focus: "Fast-fashion and streetwear terminology"
-  expected_performance_advantage: "Best on Zara conversations vs other variants"
-  cross_brand_deployment_recommendation: "Use other variants for non-Zara fast-fashion brands"
-  validation_date: "2025-01-31"
-  target_queries: "Zara fast-fashion, streetwear, TRF collections, trend-led fashion"
-  
-# Migration and Usage Notes
-usage_notes:
-  optimal_use_case: "Zara brand conversations focusing on fast-fashion and streetwear"
-  integration_pattern: "Use with brand detection logic to select appropriate NER variant"
-  complementary_deployment: "Deploy with other 3 variants for complete brand coverage"
-  performance_monitoring: "Monitor entity extraction rates - expect optimized performance for Zara terminology"
+    named_entities:
+      type: array
+      items:
+        type: string
+    categorized_entities:
+      type: object
+version: 1.0.0
+tags:
+- nlp
+- ner
+- zara
+- fast_fashion
+- streetwear
+- entity_extraction
+author: AMosaic Team
+component_path: workload/brand_concierge/components/ner.py
+semantic_features:
+  domain_vocabulary:
+  - zara_optimized_ner_term
+  - processing
+  - data
+  repeated_terms:
+  - __call__
+  entity_types:
+  - input_data
+  - output_data
+  - metadata
+  concept_patterns:
+  - data_processing
+  - component_execution
+  linguistic_markers:
+  - function_call
+  - method_invocation
+  semantic_clusters:
+  - core_functionality
+  - data_transformation
+  distinctive_phrases:
+  - zara_optimized_ner_processing
+  - component_execution
+  content_signatures:
+  - zara_optimized_ner_signature
+  - mock_component
+quantitative_metrics:
+  input_size_stats:
+    avg_input_length: 250
+    input_length_variance: 5.0
+    min_input_size: 1
+    max_input_size: 500
+  output_size_stats:
+    avg_output_length: 375
+    output_length_variance: 8.0
+    min_output_size: 1
+    max_output_size: 750
+  execution_frequency:
+    calls_per_timeframe: 25
+    peak_usage_periods:
+    - mock_period
+    usage_distribution: event_driven
+  data_distribution:
+    input_type_frequencies:
+      dict: 25
+    content_complexity_score: 0.5
+    data_variety_index: 0.3
+  success_metrics:
+    success_rate: 100.0
+    error_rate: 0.0
+    retry_frequency: 0
+input_analysis:
+  common_input_themes:
+  - data_processing
+  - component_execution
+  input_data_characteristics:
+  - structured_data
+  - method_calls
+  overlapping_interests:
+  - data_transformation
+  - processing
+  input_complexity_patterns: moderate
+  typical_input_sources:
+  - user_requests
+  - system_calls
+  input_content_types:
+  - dict
+  - object
+  input_structure_patterns:
+  - key_value_pairs
+  - nested_data
+  required_input_fields:
+  - method
+  - args
+output_analysis:
+  output_value_types:
+  - dict
+  - object
+  key_output_properties:
+  - structured_response
+  - processed_data
+  output_structure_patterns:
+  - result_dict
+  - status_response
+  generated_features:
+  - processed_result
+  - execution_status
+  output_confidence_indicators:
+  - success_flag
+  - completion_status
+  transformation_characteristics:
+  - data_processing
+  - format_conversion
+  output_schema_patterns:
+  - response_format
+  - result_structure
+  return_value_signatures:
+  - dict_response
+  - processed_output
+usage_context:
+  typical_usage_scenarios:
+  - data_processing
+  - component_execution
+  execution_triggers:
+  - method_call
+  - data_input
+  processing_stage: middle
+  workflow_dependencies:
+  - input_processing
+  - output_formatting
+  contextual_specialization: zara_optimized_ner_specific
+  usage_frequency_patterns: consistent
+  integration_patterns:
+  - pipeline_component
+  - standalone_processing
+  call_sequence_patterns:
+  - sequential_processing
+  - batch_execution
+data_processing_insights:
+  primary_data_operations:
+  - data_transformation
+  - processing
+  feature_extraction_capabilities:
+  - data_parsing
+  - result_generation
+  data_enrichment_aspects:
+  - metadata_addition
+  - format_standardization
+  processing_methodology: rule-based
+  accuracy_indicators:
+  - success_rate
+  - completion_rate
+  scalability_characteristics:
+  - moderate_throughput
+  - consistent_performance
+  data_transformation_types:
+  - format_conversion
+  - data_processing
+  algorithm_indicators:
+  - deterministic_processing
+  - rule_based_logic
+performance_profile:
+  avg_latency_ms: 0
+  latency_percentiles:
+    p50_ms: 0.0
+    p95_ms: 0.0
+    p99_ms: 0.0
+  execution_consistency: highly_consistent
+  resource_requirements: moderate
+  throughput_capacity: medium
+  error_resilience: robust
+  performance_stability:
+  - consistent_latency
+  - stable_throughput
+  memory_usage_pattern: constant
+  cpu_intensity: medium
+  io_characteristics:
+  - moderate_io
+  - consistent_access
+component_signature:
+  functional_category: processor
+  domain_expertise:
+  - zara_optimized_ner_domain
+  - data_processing
+  distinctive_capabilities:
+  - data_transformation
+  - zara_optimized_ner_processing
+  search_selection_criteria:
+  - performance
+  - reliability
+  component_maturity: stable
+  integration_complexity: moderate
+  specialization_level: domain_specific
+  interoperability_score: 0.8
+searchable_metadata:
+  primary_keywords:
+  - zara_optimized_ner
+  - processing
+  - data
+  domain_terms:
+  - zara_optimized_ner_domain
+  - component
+  functional_keywords:
+  - process
+  - transform
+  - execute
+  use_case_tags:
+  - data_processing
+  - component_execution
+  performance_tags:
+  - moderate_latency
+  - consistent_performance
+  capability_tags:
+  - data_transformation
+  - processing
+  context_tags:
+  - zara_optimized_ner_context
+  - execution
+  quality_indicators:
+  - reliable
+  - consistent
+  technology_tags:
+  - python
+  - component
+  input_output_tags:
+  - dict_input
+  - structured_output
+llm_analysis_timestamp: '2025-08-05T09:43:51.396765'
+llm_model: dummy_fallback
+event_count_analyzed: 50
+incremental_update: false

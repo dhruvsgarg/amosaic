@@ -1,0 +1,145 @@
+{
+  "timestamp": "2025-08-05T08:00:28.783545",
+  "brand": "gap",
+  "dry_run": false,
+  "strategies": {
+    "greedy_hybrid_similarity": {
+      "strategy_id": "greedy_hybrid_similarity",
+      "strategy_name": "Greedy Hybrid Similarity",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 253.27896213531494,
+          "success": true,
+          "f1_score": 0.861,
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "named_entity_recognition": "generic_cross_brand_ner",
+            "retrieval": "s1_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Iterative greedy search completed (8 iterations)"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "named_entity_recognition": "generic_cross_brand_ner",
+            "retrieval": "s1_retriever"
+          },
+          "performance": {
+            "f1_score": 0.861,
+            "precision": 0.861,
+            "recall": 0.861,
+            "exact_match_ratio": 0.139,
+            "jaccard_similarity": 0.081,
+            "intent_accuracy": 0.12,
+            "latency_s": 2.14,
+            "avg_cost_usd_per_workflow": 0.0015,
+            "total_test_cases": 75
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": {
+            "component_0_patagonia_intent_classifier": "patagonia_intent_classifier",
+            "component_1_generic_cross_brand_ner": "generic_cross_brand_ner",
+            "component_2_s1_retriever": "s1_retriever"
+          },
+          "component_metrics": {
+            "intent_classifier": {
+              "accuracy": 0.12
+            },
+            "ner": {
+              "avg_entities_extracted": 1.83
+            },
+            "retriever": {
+              "avg_products_retrieved": 5.0,
+              "precision": 0.139,
+              "recall": 0.139,
+              "f1_score": 0.139,
+              "exact_match_ratio": 0.139,
+              "jaccard_similarity": 0.081
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 8,
+        "total_possible_combinations": null,
+        "search_duration_seconds": 254.6846833229065,
+        "strategy_used": "GreedyHybridSimilarityStrategy"
+      }
+    },
+    "greedy_improved_hybrid_similarity": {
+      "strategy_id": "greedy_improved_hybrid_similarity",
+      "strategy_name": "Greedy Improved Hybrid Similarity",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 344.1989004611969,
+          "success": true,
+          "f1_score": 0.824,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "named_entity_recognition": "zara_optimized_ner",
+            "retrieval": "s2_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Enhanced iterative greedy search completed (12 iterations)"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "named_entity_recognition": "zara_optimized_ner",
+            "retrieval": "s2_retriever"
+          },
+          "performance": {
+            "f1_score": 0.824,
+            "precision": 0.875,
+            "recall": 0.778,
+            "exact_match_ratio": 0.15,
+            "jaccard_similarity": 0.09,
+            "intent_accuracy": 0.097,
+            "latency_s": 2.35,
+            "avg_cost_usd_per_workflow": 0.0015,
+            "total_test_cases": 72
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": {
+            "component_0_zara_intent_classifier": "zara_intent_classifier",
+            "component_1_zara_optimized_ner": "zara_optimized_ner",
+            "component_2_s2_retriever": "s2_retriever"
+          },
+          "component_metrics": {
+            "intent_classifier": {
+              "accuracy": 0.097
+            },
+            "ner": {
+              "avg_entities_extracted": 1.79
+            },
+            "retriever": {
+              "avg_products_retrieved": 5.0,
+              "precision": 0.15,
+              "recall": 0.15,
+              "f1_score": 0.15,
+              "exact_match_ratio": 0.15,
+              "jaccard_similarity": 0.09
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 12,
+        "total_possible_combinations": null,
+        "search_duration_seconds": 345.60226941108704,
+        "strategy_used": "GreedyImprovedHybridSimilarityStrategy"
+      }
+    }
+  }
+}

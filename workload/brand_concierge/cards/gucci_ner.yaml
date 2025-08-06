@@ -1,117 +1,238 @@
-id: "gucci_optimized_ner"
-version: "3.0.0"
-description: "Gucci-Specialized Named Entity Recognition component - 4-Bucket Modular Architecture"
-brand: "gucci"
-specialization: "Optimized for Gucci luxury fashion conversations. Built on generic foundation with Gucci-specific iconography (GG, Marmont, horsebit), Italian craftsmanship terms, and luxury exclusivity vocabulary. Part of 4-bucket modular NER system with generic, zara, and patagonia variants."
-capabilities: ["named_entity_recognition"]
-target_demographics: "Gucci customers - affluent professionals and luxury fashion enthusiasts discussing high-end leather goods, craftsmanship, exclusivity, and personalized services"
-brand_values: "Luxury, craftsmanship excellence, exclusivity, heritage artistry, personalized service, Italian savoir-faire"
-typical_entities: "Luxury materials (calfskin, leather, GG canvas), Gucci-specific terms (GG, Marmont, horsebit, interlocking G), craftsmanship terms (artisanal, hand-crafted, heritage), exclusivity terms (limited edition, capsule collection), personalization terms (customize, embossed, bespoke)"
-extraction_methods: "Luxury-optimized multi-word phrase recognition with Gucci-specialized keyword dictionaries, comprehensive luxury fashion terminology, SpaCy NLP with luxury fallback"
-performance_metrics: "5.7x performance advantage over generic variant on Gucci conversations (3.4 vs 0.6 avg entities/query). Specialized for luxury fashion but sub-optimal for other brands (0.8 vs 2.8 on Gap, 0.0 vs 2.4 on Patagonia)."
-fallback_strategy: "Extensive Gucci-specific keyword matching with luxury fashion terminology, Italian craftsmanship vocabulary, and exclusivity positioning terms"
-common_use_cases: "Gucci product search enhancement, luxury conversation understanding, craftsmanship inquiry processing, exclusivity request handling, personalization service queries"
-
+id: gucci_optimized_ner
+name: Gucci Optimized NER
+capabilities:
+- named_entity_recognition
 input_schema:
   type: object
   properties:
-    user_input: {type: string}
+    user_input:
+      type: string
 output_schema:
   type: object
   properties:
-    named_entities: {type: array, items: {type: string}}
-    categorized_entities: {type: object}
-
-component_path: "workload/brand_concierge/components/ner.py"
-class_name: "NERExtractor"
-initialization_params:
-  variant: "gucci"
-
-# Performance Statistics (Updated with modular system validation)
-performance_stats:
-  gucci_avg_entities_per_query: 3.4
-  generic_comparison_entities_per_query: 0.6
-  specialization_advantage_ratio: 5.7
-  gucci_entity_accuracy_percent: 100.0
-  processing_latency_ms: 15.2
-  memory_usage_mb: 180
-  multi_word_phrase_support: true
-  position_aware_matching: true
-  
-# Entity Categories (4-Bucket Architecture: Generic + Gucci-Specialized)
-entity_categories:
-  # Generic foundation (inherited)
-  material: ["cotton", "wool", "leather", "silk", "linen", "denim", "canvas", "polyester", "nylon", "spandex", "fleece", "organic", "recycled", "eco-friendly", "sustainable", "calfskin", "gg canvas", "gg supreme", "supreme canvas", "cashmere", "stainless steel", "gold", "silver"]
-  product_type: ["shirt", "t-shirt", "top", "sweater", "hoodie", "jacket", "coat", "pants", "jeans", "shorts", "skirt", "dress", "shoes", "sneakers", "boots", "sandals", "bag", "handbag", "backpack", "belt", "hat", "scarf", "watch", "belt", "shoulder bag", "crossbody bag", "clutch", "wallet", "card holder", "slipper", "small leather goods"]
-  color: ["black", "white", "gray", "brown", "navy", "blue", "red", "green", "yellow", "pink", "purple", "orange", "beige", "gold", "silver", "rose gold", "burgundy", "cream", "ivory"]
-  style: ["casual", "formal", "comfortable", "relaxed", "slim", "oversized", "vintage", "classic", "modern", "trendy", "athletic", "business", "luxury", "elegant", "sophisticated", "chic", "iconic", "timeless", "versatile", "structured", "professional", "refined"]
-  # Gucci-specific categories  
-  gucci_iconography: ["gg", "gg logo", "gg monogram", "gg pattern", "gg emblem", "gg supreme", "double g", "interlocking g", "marmont", "gg marmont", "horsebit", "horsebit detail", "bee embroidery", "gucci bee", "web stripe", "green red web", "bamboo handle", "princetown", "ace", "dionysus", "sylvie", "ophidia"]
-  luxury_craftsmanship: ["made in italy", "italian craftsmanship", "handmade", "hand-crafted", "artisanal", "heritage", "craftsmanship", "luxury", "premium quality", "attention to detail", "finest materials", "traditional techniques"]
-  luxury_exclusivity: ["exclusive", "limited edition", "collectible", "investment piece", "heritage", "iconic", "signature", "emblematic", "prestigious", "couture", "luxury fashion", "high luxury"]
-
-# Extraction Configuration (Gucci-Specialized)
-extraction_config:
-  spacy_model: "en_core_web_sm"
-  use_word_boundaries: true
-  case_insensitive_matching: true
-  remove_duplicates: true
-  position_aware_matching: true
-  longest_first_matching: true
-  multi_word_phrase_support: true
-  min_entity_length: 2
-  max_entities_per_query: 25
-  specialization_focus: "gucci_luxury"
-
-# Fallback and Error Handling
-error_handling:
-  spacy_unavailable: "Fall back to comprehensive Gucci-specific dictionary matching"
-  empty_query: "Return empty entity lists"
-  processing_error: "Log error and return empty results with Gucci context preserved"
-  unknown_language: "Default to Gucci luxury fashion dictionary matching"
-
-# Resource Requirements (Updated)
-infrastructure:
-  min_memory_mb: 180
-  recommended_memory_mb: 320
-  spacy_model_size_mb: 50
-  luxury_keywords_size_mb: 30
-  disk_space_mb: 100
-  cpu_cores: 1
-
-# Brand Compatibility (4-Bucket Architecture)
-brand_compatibility:
-  gucci: "PRIMARY OPTIMIZATION - Best performance on Gucci luxury fashion conversations"
-  zara: "NOT RECOMMENDED - Use zara_optimized_ner for fast-fashion and streetwear terminology"
-  patagonia: "NOT RECOMMENDED - Use patagonia_optimized_ner for outdoor/sustainable terminology"
-  gap: "NOT RECOMMENDED - Use patagonia_optimized_ner (Gap overlap) or generic_cross_brand_ner"
-  other_luxury_brands: "POTENTIALLY USEFUL - May work for other luxury fashion brands with similar terminology"
-  generic_use: "NOT RECOMMENDED - Use generic_cross_brand_ner for brand-neutral conversations"
-
-# 4-Bucket Modular Architecture Integration
-modular_system:
-  architecture_type: "4-Bucket Brand-Specialized Variant"
-  complementary_components: ["generic_cross_brand_ner", "zara_optimized_ner", "patagonia_optimized_ner"]
-  selection_logic: "Use for brand='gucci' or luxury fashion contexts, otherwise use appropriate variant: generic (universal), zara (fast-fashion), patagonia (outdoor/sustainable)"
-  performance_trade_off: "Generic foundation + Gucci luxury specialization. Optimized for Gucci conversations at cost of cross-brand compatibility"
-  deployment_strategy: "Deploy as part of 4-bucket system for comprehensive brand coverage"
-
-# Validation Results (From comprehensive testing)
-validation_results:
-  hypothesis_status: "CONFIRMED"
-  specialization_ratio_measured: 5.7
-  expected_specialization_ratio: 2.1
-  performance_vs_generic_on_gucci: "570% better (3.4 vs 0.6 entities/query)"
-  performance_vs_generic_on_other_brands: "Sub-optimal as expected"
-  cross_brand_deployment_recommendation: "Use generic_cross_brand_ner for non-Gucci brands"
-  validation_date: "2025-01-15"
-  test_queries_count: 20
-  brands_tested: ["gucci", "patagonia", "gap", "zara"]
-
-# Migration and Usage Notes
-usage_notes:
-  optimal_use_case: "Gucci brand conversations exclusively"
-  migration_from_v2_0: "Now part of modular system - update initialization to specify variant='gucci'"
-  integration_pattern: "Use with brand detection logic to select appropriate NER variant"
-  complementary_deployment: "Deploy with generic_cross_brand_ner for complete coverage"
-  performance_monitoring: "Monitor entity extraction rates - expect 3.4+ entities/query for Gucci conversations" 
+    named_entities:
+      type: array
+      items:
+        type: string
+    categorized_entities:
+      type: object
+version: 3.0.0
+tags:
+- nlp
+- ner
+- gucci
+- luxury
+- entity_extraction
+author: AMosaic Team
+component_path: workload/brand_concierge/components/ner.py
+semantic_features:
+  domain_vocabulary:
+  - gucci_optimized_ner_term
+  - processing
+  - data
+  repeated_terms:
+  - __call__
+  entity_types:
+  - input_data
+  - output_data
+  - metadata
+  concept_patterns:
+  - data_processing
+  - component_execution
+  linguistic_markers:
+  - function_call
+  - method_invocation
+  semantic_clusters:
+  - core_functionality
+  - data_transformation
+  distinctive_phrases:
+  - gucci_optimized_ner_processing
+  - component_execution
+  content_signatures:
+  - gucci_optimized_ner_signature
+  - mock_component
+quantitative_metrics:
+  input_size_stats:
+    avg_input_length: 250
+    input_length_variance: 5.0
+    min_input_size: 1
+    max_input_size: 500
+  output_size_stats:
+    avg_output_length: 375
+    output_length_variance: 8.0
+    min_output_size: 1
+    max_output_size: 750
+  execution_frequency:
+    calls_per_timeframe: 25
+    peak_usage_periods:
+    - mock_period
+    usage_distribution: event_driven
+  data_distribution:
+    input_type_frequencies:
+      dict: 25
+    content_complexity_score: 0.5
+    data_variety_index: 0.3
+  success_metrics:
+    success_rate: 100.0
+    error_rate: 0.0
+    retry_frequency: 0
+input_analysis:
+  common_input_themes:
+  - data_processing
+  - component_execution
+  input_data_characteristics:
+  - structured_data
+  - method_calls
+  overlapping_interests:
+  - data_transformation
+  - processing
+  input_complexity_patterns: moderate
+  typical_input_sources:
+  - user_requests
+  - system_calls
+  input_content_types:
+  - dict
+  - object
+  input_structure_patterns:
+  - key_value_pairs
+  - nested_data
+  required_input_fields:
+  - method
+  - args
+output_analysis:
+  output_value_types:
+  - dict
+  - object
+  key_output_properties:
+  - structured_response
+  - processed_data
+  output_structure_patterns:
+  - result_dict
+  - status_response
+  generated_features:
+  - processed_result
+  - execution_status
+  output_confidence_indicators:
+  - success_flag
+  - completion_status
+  transformation_characteristics:
+  - data_processing
+  - format_conversion
+  output_schema_patterns:
+  - response_format
+  - result_structure
+  return_value_signatures:
+  - dict_response
+  - processed_output
+usage_context:
+  typical_usage_scenarios:
+  - data_processing
+  - component_execution
+  execution_triggers:
+  - method_call
+  - data_input
+  processing_stage: middle
+  workflow_dependencies:
+  - input_processing
+  - output_formatting
+  contextual_specialization: gucci_optimized_ner_specific
+  usage_frequency_patterns: consistent
+  integration_patterns:
+  - pipeline_component
+  - standalone_processing
+  call_sequence_patterns:
+  - sequential_processing
+  - batch_execution
+data_processing_insights:
+  primary_data_operations:
+  - data_transformation
+  - processing
+  feature_extraction_capabilities:
+  - data_parsing
+  - result_generation
+  data_enrichment_aspects:
+  - metadata_addition
+  - format_standardization
+  processing_methodology: rule-based
+  accuracy_indicators:
+  - success_rate
+  - completion_rate
+  scalability_characteristics:
+  - moderate_throughput
+  - consistent_performance
+  data_transformation_types:
+  - format_conversion
+  - data_processing
+  algorithm_indicators:
+  - deterministic_processing
+  - rule_based_logic
+performance_profile:
+  avg_latency_ms: 0
+  latency_percentiles:
+    p50_ms: 0.0
+    p95_ms: 0.0
+    p99_ms: 0.0
+  execution_consistency: highly_consistent
+  resource_requirements: moderate
+  throughput_capacity: medium
+  error_resilience: robust
+  performance_stability:
+  - consistent_latency
+  - stable_throughput
+  memory_usage_pattern: constant
+  cpu_intensity: medium
+  io_characteristics:
+  - moderate_io
+  - consistent_access
+component_signature:
+  functional_category: processor
+  domain_expertise:
+  - gucci_optimized_ner_domain
+  - data_processing
+  distinctive_capabilities:
+  - data_transformation
+  - gucci_optimized_ner_processing
+  search_selection_criteria:
+  - performance
+  - reliability
+  component_maturity: stable
+  integration_complexity: moderate
+  specialization_level: domain_specific
+  interoperability_score: 0.8
+searchable_metadata:
+  primary_keywords:
+  - gucci_optimized_ner
+  - processing
+  - data
+  domain_terms:
+  - gucci_optimized_ner_domain
+  - component
+  functional_keywords:
+  - process
+  - transform
+  - execute
+  use_case_tags:
+  - data_processing
+  - component_execution
+  performance_tags:
+  - moderate_latency
+  - consistent_performance
+  capability_tags:
+  - data_transformation
+  - processing
+  context_tags:
+  - gucci_optimized_ner_context
+  - execution
+  quality_indicators:
+  - reliable
+  - consistent
+  technology_tags:
+  - python
+  - component
+  input_output_tags:
+  - dict_input
+  - structured_output
+llm_analysis_timestamp: '2025-08-05T09:41:22.514494'
+llm_model: dummy_fallback
+event_count_analyzed: 50
+incremental_update: false

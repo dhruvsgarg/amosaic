@@ -1,109 +1,238 @@
-id: "generic_cross_brand_ner"
-version: "2.0.0"
-description: "Generic Named Entity Recognition component - 4-Bucket Modular Architecture Foundation"
-brand: "generic"
-specialization: "Foundation layer for 4-bucket NER system. Streamlined, brand-neutral apparel terminology covering universal materials, product types, colors, and styles. Serves as base for specialized variants (gucci, zara, patagonia) and standalone for brand-agnostic conversations."
-capabilities: ["named_entity_recognition"]
-target_demographics: "Customers across diverse apparel brands discussing everyday fashion, sustainable clothing, casual wear, and affordable fashion"
-brand_values: "Accessibility, versatility, comfort, sustainability, practicality, everyday style"
-typical_entities: "Common materials (cotton, polyester, recycled materials), universal product types (t-shirt, jeans, jacket, bag), standard colors, comfort features (adjustable, breathable, machine washable), sustainability terms (organic, eco-friendly, recycled)"
-extraction_methods: "Balanced multi-word phrase recognition with cross-brand keyword dictionaries, comprehensive apparel terminology coverage, SpaCy NLP with generic fallback"
-performance_metrics: "Balanced performance across non-luxury brands, optimized for Gap (2.0 avg entities/query), Zara (1.8 avg entities/query), Patagonia (2.2 avg entities/query), vs. Gucci specialized variant which is sub-optimal for these brands"
-fallback_strategy: "Cross-brand keyword matching with multi-word phrase support covering common apparel terminology and brand-agnostic fashion language"
-common_use_cases: "Product search enhancement across multiple brands, casual fashion conversations, sustainability-focused queries, everyday wear recommendations, affordable fashion assistance"
-
+id: generic_cross_brand_ner
+name: Generic Cross-Brand NER
+capabilities:
+- named_entity_recognition
 input_schema:
   type: object
   properties:
-    user_input: {type: string}
+    user_input:
+      type: string
 output_schema:
   type: object
   properties:
-    named_entities: {type: array, items: {type: string}}
-    categorized_entities: {type: object}
-
-component_path: "workload/brand_concierge/components/ner.py"
-class_name: "NERExtractor"
-initialization_params:
-  variant: "generic"
-
-# Performance Statistics (Cross-brand testing)
-performance_stats:
-  gap_avg_entities_per_query: 2.0
-  zara_avg_entities_per_query: 1.8
-  patagonia_avg_entities_per_query: 2.2
-  cross_brand_avg_entities_per_query: 2.0
-  generic_entity_accuracy_percent: 85.5
-  processing_latency_ms: 12.8
-  memory_usage_mb: 140
-  multi_word_phrase_support: true
-  position_aware_matching: true
-  
-# Entity Categories (4-Bucket Architecture: Streamlined Generic Foundation)
-entity_categories:
-  # Core universal materials - brand-neutral foundation
-  material: ["cotton", "wool", "leather", "silk", "linen", "denim", "canvas", "polyester", "nylon", "spandex", "elastane", "fleece", "cotton blend", "stretch", "waterproof", "breathable", "organic", "recycled", "eco-friendly", "sustainable"]
-  # Universal product types - covering all apparel categories
-  product_type: ["shirt", "t-shirt", "top", "blouse", "sweater", "hoodie", "jacket", "coat", "pants", "jeans", "shorts", "skirt", "dress", "shoes", "sneakers", "boots", "sandals", "heels", "flats", "bag", "handbag", "backpack", "belt", "hat", "scarf", "watch"]
-  # Basic color palette - common across all brands
-  color: ["black", "white", "gray", "brown", "navy", "blue", "red", "green", "yellow", "pink", "purple", "orange", "beige", "khaki"]
-  # Universal style descriptors - brand-neutral
-  style: ["casual", "formal", "comfortable", "relaxed", "slim", "oversized", "vintage", "classic", "modern", "trendy", "athletic", "business"]
-  # Technical features - common across apparel
-  features: ["adjustable", "breathable", "moisture-wicking", "water-resistant", "machine washable", "quick-dry", "packable", "lightweight", "durable", "stretchy", "pockets", "zipper", "button", "velcro"]
-
-# Extraction Configuration (Generic)
-extraction_config:
-  spacy_model: "en_core_web_sm"
-  use_word_boundaries: true
-  case_insensitive_matching: true
-  remove_duplicates: true
-  position_aware_matching: true
-  longest_first_matching: true
-  multi_word_phrase_support: true
-  min_entity_length: 2
-  max_entities_per_query: 20
-  specialization_focus: "cross_brand"
-
-# Fallback and Error Handling
-error_handling:
-  spacy_unavailable: "Fall back to comprehensive cross-brand dictionary matching"
-  empty_query: "Return empty entity lists"
-  processing_error: "Log error and return empty results with generic context preserved"
-  unknown_language: "Default to common apparel terminology matching"
-
-# Resource Requirements
-infrastructure:
-  min_memory_mb: 140
-  recommended_memory_mb: 250
-  spacy_model_size_mb: 50
-  generic_keywords_size_mb: 15
-  disk_space_mb: 80
-  cpu_cores: 1
-
-# Brand Compatibility (4-Bucket Architecture Foundation)
-brand_compatibility:
-  generic_conversations: "PRIMARY USE - Universal apparel discussions without brand-specific context"
-  unknown_brands: "RECOMMENDED - Fallback for brands without specialized variants"
-  multi_brand_contexts: "EXCELLENT - Brand-neutral conversations covering multiple brands"
-  gucci: "USE SPECIALIZED - gucci_optimized_ner recommended for luxury fashion terminology"
-  zara: "USE SPECIALIZED - zara_optimized_ner recommended for fast-fashion and streetwear"
-  patagonia: "USE SPECIALIZED - patagonia_optimized_ner recommended for outdoor/sustainable terminology"
-  gap: "SUITABLE - Can use generic or patagonia_optimized_ner (Gap overlap features)"
-
-# 4-Bucket Architecture Integration
-modular_system:
-  architecture_type: "4-Bucket Generic Foundation"
-  specialized_variants: ["gucci_optimized_ner", "zara_optimized_ner", "patagonia_optimized_ner"]
-  selection_logic: "Use as standalone for brand-neutral conversations, or as foundation layer for specialized variants"
-  performance_advantage: "Streamlined, unbiased entity extraction suitable for universal apparel terminology"
-  deployment_strategy: "Deploy as part of 4-bucket system - serves as foundation and fallback component"
-
-# Hypothesis Validation Results
-validation_results:
-  hypothesis_confirmed: true
-  generic_wins_vs_gucci_on_other_brands: "3/3 brands (100%)"
-  gap_performance_advantage: "Generic NER outperforms Gucci NER by 1.3x on Gap queries"
-  zara_performance_advantage: "Generic NER outperforms Gucci NER by 1.2x on Zara queries"
-  patagonia_performance_advantage: "Generic NER outperforms Gucci NER by 1.4x on Patagonia queries"
-  cross_brand_consistency: "Maintains consistent performance across diverse brand vocabularies" 
+    named_entities:
+      type: array
+      items:
+        type: string
+    categorized_entities:
+      type: object
+version: 2.0.0
+tags:
+- nlp
+- ner
+- generic
+- cross_brand
+- entity_extraction
+author: AMosaic Team
+component_path: workload/brand_concierge/components/ner.py
+semantic_features:
+  domain_vocabulary:
+  - generic_cross_brand_ner_term
+  - processing
+  - data
+  repeated_terms:
+  - __call__
+  entity_types:
+  - input_data
+  - output_data
+  - metadata
+  concept_patterns:
+  - data_processing
+  - component_execution
+  linguistic_markers:
+  - function_call
+  - method_invocation
+  semantic_clusters:
+  - core_functionality
+  - data_transformation
+  distinctive_phrases:
+  - generic_cross_brand_ner_processing
+  - component_execution
+  content_signatures:
+  - generic_cross_brand_ner_signature
+  - mock_component
+quantitative_metrics:
+  input_size_stats:
+    avg_input_length: 350
+    input_length_variance: 5.0
+    min_input_size: 1
+    max_input_size: 700
+  output_size_stats:
+    avg_output_length: 525
+    output_length_variance: 8.0
+    min_output_size: 1
+    max_output_size: 1050
+  execution_frequency:
+    calls_per_timeframe: 35
+    peak_usage_periods:
+    - mock_period
+    usage_distribution: event_driven
+  data_distribution:
+    input_type_frequencies:
+      dict: 35
+    content_complexity_score: 0.5
+    data_variety_index: 0.3
+  success_metrics:
+    success_rate: 100.0
+    error_rate: 0.0
+    retry_frequency: 0
+input_analysis:
+  common_input_themes:
+  - data_processing
+  - component_execution
+  input_data_characteristics:
+  - structured_data
+  - method_calls
+  overlapping_interests:
+  - data_transformation
+  - processing
+  input_complexity_patterns: moderate
+  typical_input_sources:
+  - user_requests
+  - system_calls
+  input_content_types:
+  - dict
+  - object
+  input_structure_patterns:
+  - key_value_pairs
+  - nested_data
+  required_input_fields:
+  - method
+  - args
+output_analysis:
+  output_value_types:
+  - dict
+  - object
+  key_output_properties:
+  - structured_response
+  - processed_data
+  output_structure_patterns:
+  - result_dict
+  - status_response
+  generated_features:
+  - processed_result
+  - execution_status
+  output_confidence_indicators:
+  - success_flag
+  - completion_status
+  transformation_characteristics:
+  - data_processing
+  - format_conversion
+  output_schema_patterns:
+  - response_format
+  - result_structure
+  return_value_signatures:
+  - dict_response
+  - processed_output
+usage_context:
+  typical_usage_scenarios:
+  - data_processing
+  - component_execution
+  execution_triggers:
+  - method_call
+  - data_input
+  processing_stage: middle
+  workflow_dependencies:
+  - input_processing
+  - output_formatting
+  contextual_specialization: generic_cross_brand_ner_specific
+  usage_frequency_patterns: consistent
+  integration_patterns:
+  - pipeline_component
+  - standalone_processing
+  call_sequence_patterns:
+  - sequential_processing
+  - batch_execution
+data_processing_insights:
+  primary_data_operations:
+  - data_transformation
+  - processing
+  feature_extraction_capabilities:
+  - data_parsing
+  - result_generation
+  data_enrichment_aspects:
+  - metadata_addition
+  - format_standardization
+  processing_methodology: rule-based
+  accuracy_indicators:
+  - success_rate
+  - completion_rate
+  scalability_characteristics:
+  - moderate_throughput
+  - consistent_performance
+  data_transformation_types:
+  - format_conversion
+  - data_processing
+  algorithm_indicators:
+  - deterministic_processing
+  - rule_based_logic
+performance_profile:
+  avg_latency_ms: 0
+  latency_percentiles:
+    p50_ms: 0.0
+    p95_ms: 0.0
+    p99_ms: 0.0
+  execution_consistency: highly_consistent
+  resource_requirements: moderate
+  throughput_capacity: medium
+  error_resilience: robust
+  performance_stability:
+  - consistent_latency
+  - stable_throughput
+  memory_usage_pattern: constant
+  cpu_intensity: medium
+  io_characteristics:
+  - moderate_io
+  - consistent_access
+component_signature:
+  functional_category: processor
+  domain_expertise:
+  - generic_cross_brand_ner_domain
+  - data_processing
+  distinctive_capabilities:
+  - data_transformation
+  - generic_cross_brand_ner_processing
+  search_selection_criteria:
+  - performance
+  - reliability
+  component_maturity: stable
+  integration_complexity: moderate
+  specialization_level: domain_specific
+  interoperability_score: 0.8
+searchable_metadata:
+  primary_keywords:
+  - generic_cross_brand_ner
+  - processing
+  - data
+  domain_terms:
+  - generic_cross_brand_ner_domain
+  - component
+  functional_keywords:
+  - process
+  - transform
+  - execute
+  use_case_tags:
+  - data_processing
+  - component_execution
+  performance_tags:
+  - moderate_latency
+  - consistent_performance
+  capability_tags:
+  - data_transformation
+  - processing
+  context_tags:
+  - generic_cross_brand_ner_context
+  - execution
+  quality_indicators:
+  - reliable
+  - consistent
+  technology_tags:
+  - python
+  - component
+  input_output_tags:
+  - dict_input
+  - structured_output
+llm_analysis_timestamp: '2025-08-05T09:42:22.150845'
+llm_model: dummy_fallback
+event_count_analyzed: 70
+incremental_update: false

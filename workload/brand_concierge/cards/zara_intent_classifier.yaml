@@ -1,85 +1,25 @@
-id: "zara_intent_classifier"
-version: "1.0.0"
-description: "BERT-based 23-way intent classifier fine-tuned for Zara brand"
-brand: "zara"
-capabilities: ["intent_classifier"]
-specialization: "Fast fashion, trendy styles, contemporary clothing, runway-inspired pieces, affordable fashion-forward designs"
-target_demographics: "Fashion-conscious millennials, Gen Z consumers, trend followers, urban professionals, style-savvy shoppers"
-brand_values: "Accessibility to fashion trends, rapid design cycles, contemporary aesthetics, global style inspiration, democratic luxury"
-typical_products: "Dresses, blazers, trendy tops, stylish pants, fashion accessories, shoes, outerwear, seasonal collections, limited editions"
-seasonal_focus: "Rapid trend cycles with new collections every 2-3 weeks, seasonal runway interpretations, holiday capsules"
-price_range: "Affordable-premium ($25-$150 per item), positioned as accessible fashion-forward clothing"
-geographic_markets: "Global fast-fashion leader with presence in major cities worldwide, strong online presence"
-fashion_metrics: "15-20 new collections per year, 3-week design-to-shelf cycle, trend adoption speed leadership"
-customer_sentiment: "Associated with current trends, style accessibility, frequent new arrivals, fashion democratization"
-common_intents: "Trend inquiries, size availability, new arrivals, styling suggestions, seasonal collections, online/store stock"
+id: zara_intent_classifier
+name: Zara Intent Classifier
+capabilities:
+- intent_classifier
 input_schema:
   type: object
   properties:
-    user_input: {type: string}
+    user_input:
+      type: string
 output_schema:
   type: object
   properties:
-    intent: {type: integer}
-component_path: "workload/brand_concierge/components/intent_classifier.py"
-model_path: "workload/brand_concierge/models/roberta_intent_zara/best_model"
-
-# Performance Metrics and Statistics
-performance_stats:
-  accuracy: 0.907
-  precision: 0.901
-  recall: 0.904
-  f1_score: 0.902
-  training_time_hours: 13.4
-  inference_latency_ms: 41.6
-  model_size_mb: 439.8
-  throughput_requests_per_second: 195
-  memory_usage_mb: 876
-
-# Detailed Error Analysis
-error_patterns:
-  common_misclassifications:
-    - "Styling advice confused with size recommendations (7.8% error rate)"
-    - "New arrivals mixed with seasonal collection inquiries (6.9% error rate)"
-    - "Trend questions overlap with product availability (5.7% error rate)"
-  challenging_intents:
-    - intent_9: "Fashion trends overlap with specific product searches"
-    - intent_16: "Styling combinations mixed with individual item queries"  
-    - intent_22: "Seasonal availability confused with regular stock"
-
-# Historical Performance Data
-performance_history:
-  last_7_days:
-    avg_latency_ms: 39.8
-    error_rate_percent: 2.5
-    total_requests: 28472
-    successful_predictions: 27761
-  last_30_days:
-    avg_latency_ms: 40.9
-    error_rate_percent: 2.6
-    total_requests: 119834
-    successful_predictions: 116716
-  last_90_days:
-    avg_latency_ms: 42.1
-    error_rate_percent: 2.7
-    total_requests: 394719
-    successful_predictions: 384050
-
-# Resource Requirements
-infrastructure:
-  min_cpu_cores: 2
-  min_memory_gb: 5
-  recommended_cpu_cores: 4
-  recommended_memory_gb: 10
-  gpu_acceleration: "Recommended for peak traffic, provides 2.8x speedup"
-  disk_space_gb: 1.9
-  network_bandwidth_mbps: 12
-
-# Learned Metadata (filled in by IR retrain)
-mu_plus: [0.15, 0.08, 0.42, 0.61, 0.28, 0.84, 0.19, 0.37, 0.53, 0.72, 0.31, 0.66, 0.22, 0.48, 0.74, 0.38, 0.55, 0.81, 0.17, 0.43, 0.69, 0.34, 0.77]
-cluster_weights: {planning: 0.25, reasoning: 0.25, classification: 0.5}
-confidence_thresholds:
-  high_confidence: 0.82
-  medium_confidence: 0.68
-  low_confidence: 0.54
-  rejection_threshold: 0.42 
+    intent:
+      type: integer
+version: 1.0.0
+tags:
+- nlp
+- intent_classification
+- zara
+- fast_fashion
+- streetwear
+author: AMosaic Team
+static_params:
+  model_path: workload/brand_concierge/models/roberta_intent_zara/best_model/
+component_path: workload/brand_concierge/components/intent_classifier.py

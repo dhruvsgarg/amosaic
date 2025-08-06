@@ -168,6 +168,8 @@ class ConfigurationTemplates(Protocol):
 class SearchStrategy(ABC):
     """Abstract base class for search strategies"""
 
+    execution_mode: str = "static"  # Default to static for backward compatibility
+
     @abstractmethod
     def search(
         self,

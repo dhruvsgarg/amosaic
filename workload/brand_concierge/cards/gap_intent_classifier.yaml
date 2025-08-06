@@ -1,54 +1,240 @@
-id: "gap_intent_classifier"
-version: "1.0.0"
-description: "BERT-based 23-way intent classifier fine-tuned for Gap brand"
-brand: "gap"
-capabilities: ["intent_classifier"]
-specialization: "Casual everyday clothing, basic wardrobe essentials, affordable fashion, family apparel"
-target_demographics: "Middle-income families, working professionals, students, casual shoppers, value-conscious consumers"
-brand_values: "Accessibility, comfort, versatility, inclusivity, everyday style, democratic fashion"
-typical_products: "Jeans, t-shirts, hoodies, khakis, dresses, kids clothing, baby clothes, basics, work attire"
-seasonal_focus: "Year-round basics with seasonal color updates, back-to-school, holiday collections"
-price_range: "Affordable ($15-$80 per item), positioned as accessible quality for everyday wear"
-geographic_markets: "Primarily North American with international expansion, suburban mall presence"
-accessibility_metrics: "Wide size range, frequent sales, outlet stores, family-friendly pricing"
-customer_sentiment: "Reliable for basics, associated with American casual style and family values"
-common_intents: "Size availability, sale information, store locations, basic fit questions, kids sizing"
+id: gap_intent_classifier
+name: Gap Intent Classifier
+capabilities:
+- intent_classifier
 input_schema:
   type: object
   properties:
-    user_input: {type: string}
+    user_input:
+      type: string
 output_schema:
   type: object
   properties:
-    intent: {type: integer}
-component_path: "workload/brand_concierge/components/intent_classifier.py"
-model_path: "workload/brand_concierge/models/roberta_intent_gap/best_model"
-
-# Performance Metrics and Statistics
-performance_stats:
-  accuracy: 0.892
-  precision: 0.887
-  recall: 0.889
-  f1_score: 0.888
-  training_time_hours: 11.6
-  inference_latency_ms: 38.7
-  model_size_mb: 435.1
-  throughput_requests_per_second: 220
-  memory_usage_mb: 847
-
-# Historical Performance Data
-performance_history:
-  last_7_days:
-    avg_latency_ms: 36.4
-    error_rate_percent: 2.8
-    total_requests: 34291
-    successful_predictions: 33332
-  last_30_days:
-    avg_latency_ms: 37.9
-    error_rate_percent: 2.9
-    total_requests: 142847
-    successful_predictions: 138703
-
-# Learned Metadata (filled in by IR retrain)
-mu_plus: [0.18, 0.12, 0.38, 0.64, 0.31, 0.87, 0.16, 0.41, 0.57, 0.76, 0.24, 0.59, 0.13, 0.41, 0.67, 0.29, 0.52, 0.76, 0.18, 0.45, 0.63, 0.33, 0.71]
-cluster_weights: {planning: 0.2, reasoning: 0.3, classification: 0.5} 
+    intent:
+      type: integer
+version: 1.0.0
+tags:
+- nlp
+- intent_classification
+- gap
+- retail
+author: AMosaic Team
+static_params:
+  model_path: workload/brand_concierge/models/roberta_intent_gap/best_model/
+component_path: workload/brand_concierge/components/intent_classifier.py
+semantic_features:
+  domain_vocabulary:
+  - wardrobe
+  - neutral-colored
+  - versatile
+  - durable
+  - machine washable
+  - easy-care
+  - layering
+  - fabric details
+  - size selection
+  repeated_terms:
+  - versatile
+  - durable
+  - neutral-colored
+  - machine washable
+  - easy-care
+  - wardrobe basics
+  entity_types:
+  - clothing attributes
+  - user preferences
+  - shopping intent
+  - product features
+  concept_patterns:
+  - wardrobe refresh
+  - everyday essentials
+  - mix and match
+  - comfortable all-day wear
+  linguistic_markers:
+  - "I\u2019m looking for"
+  - I need
+  - Can you recommend
+  - How do I
+  semantic_clusters:
+  - clothing versatility
+  - fabric care
+  - shopping preferences
+  - wardrobe staples
+  distinctive_phrases:
+  - timeless everyday pieces
+  - neutral-colored clothes
+  - easy-to-match pieces
+  - durable and versatile
+  content_signatures:
+  - intent classification for wardrobe-related queries
+  - focus on clothing attributes and user preferences
+quantitative_metrics:
+  input_size_stats:
+    avg_input_length: 172
+    input_length_variance: 25.4
+    min_input_size: 132
+    max_input_size: 210
+  output_size_stats:
+    avg_output_length: 3
+    output_length_variance: 0
+    min_output_size: 3
+    max_output_size: 3
+  execution_frequency:
+    calls_per_timeframe: 48
+    peak_usage_periods:
+    - weekday afternoons
+    usage_distribution: uniform across sessions
+  data_distribution:
+    input_type_frequencies:
+      dict: 48
+    content_complexity_score: 0.85
+    data_variety_index: 0.7
+  success_metrics:
+    success_rate: 100.0
+    error_rate: 0.0
+    retry_frequency: 0
+input_analysis:
+  common_input_themes:
+  - wardrobe refresh
+  - clothing versatility
+  - fabric care
+  - shopping preferences
+  input_data_characteristics:
+  - structured dictionary inputs
+  - user queries focused on clothing
+  overlapping_interests:
+  - durability and versatility
+  - neutral colors
+  - easy care
+  input_complexity_patterns: moderate complexity with detailed user preferences
+  typical_input_sources:
+  - user-generated queries
+  input_content_types:
+  - textual descriptions of clothing needs
+  input_structure_patterns:
+  - single dictionary with user input as a key
+  required_input_fields:
+  - user_input
+output_analysis:
+  output_value_types:
+  - dict
+  key_output_properties:
+  - intent classification
+  - traceability
+  output_structure_patterns:
+  - 'dictionary with keys: user_input, intent, trace'
+  generated_features:
+  - intent ID
+  - trace list
+  output_confidence_indicators:
+  - consistent intent classification
+  transformation_characteristics:
+  - maps user input to intent and trace
+  output_schema_patterns:
+  - fixed schema with three keys
+  return_value_signatures:
+  - intent classification results with traceability
+usage_context:
+  typical_usage_scenarios:
+  - classifying user shopping intents
+  - providing wardrobe recommendations
+  execution_triggers:
+  - user query submission
+  processing_stage: early-stage intent classification
+  workflow_dependencies:
+  - user input preprocessing
+  contextual_specialization: clothing and wardrobe-related queries
+  usage_frequency_patterns: consistent usage during active user sessions
+  integration_patterns:
+  - integrated into shopping assistant workflows
+  call_sequence_patterns:
+  - triggered by user input, followed by recommendation generation
+data_processing_insights:
+  primary_data_operations:
+  - intent classification
+  - trace generation
+  feature_extraction_capabilities:
+  - extracts clothing-related preferences and attributes
+  data_enrichment_aspects:
+  - maps user input to predefined intents
+  processing_methodology: rule-based and pattern-matching classification
+  accuracy_indicators:
+  - high success rate
+  - consistent intent mapping
+  scalability_characteristics:
+  - handles moderate input volumes efficiently
+  data_transformation_types:
+  - text-to-intent mapping
+  algorithm_indicators:
+  - rule-based classification with traceability
+performance_profile:
+  avg_latency_ms: 1461.3
+  latency_percentiles:
+    p50_ms: 1415.1
+    p95_ms: 1781.7
+    p99_ms: 1806.3
+  execution_consistency: highly consistent with no errors
+  resource_requirements: moderate CPU and memory usage
+  throughput_capacity: sufficient for real-time classification
+  error_resilience: robust with zero error rate
+  performance_stability:
+  - stable across varying input sizes
+  memory_usage_pattern: predictable and efficient
+  cpu_intensity: moderate
+  io_characteristics:
+  - minimal I/O operations
+component_signature:
+  functional_category: intent classification
+  domain_expertise:
+  - clothing and wardrobe recommendations
+  distinctive_capabilities:
+  - high accuracy in intent classification
+  - traceability of results
+  search_selection_criteria:
+  - accuracy
+  - efficiency
+  - domain relevance
+  component_maturity: stable
+  integration_complexity: low
+  specialization_level: highly specialized for wardrobe-related queries
+  interoperability_score: 0.95
+searchable_metadata:
+  primary_keywords:
+  - intent classification
+  - wardrobe recommendations
+  - clothing preferences
+  domain_terms:
+  - neutral-colored
+  - versatile
+  - durable
+  - machine washable
+  functional_keywords:
+  - intent mapping
+  - trace generation
+  - user input processing
+  use_case_tags:
+  - shopping assistant
+  - wardrobe planning
+  performance_tags:
+  - high accuracy
+  - low latency
+  capability_tags:
+  - intent classification
+  - traceability
+  context_tags:
+  - clothing
+  - shopping
+  - user preferences
+  quality_indicators:
+  - zero error rate
+  - consistent performance
+  technology_tags:
+  - rule-based classification
+  - text processing
+  input_output_tags:
+  - structured input
+  - intent mapping
+llm_analysis_timestamp: '2025-08-05T09:41:52.965063'
+llm_model: gpt-4o
+event_count_analyzed: 48
+incremental_update: true

@@ -9,6 +9,7 @@ from typing import List, Dict, Any, Optional
 from .core import AgentConfig, ComponentMapping
 from ..pipelines.manual import ManualPipeline
 from ..pipelines.random import RandomPipeline
+from ..pipelines.greedy import GreedyPipeline
 from ..pipelines.naive_heuristics import NaiveHeuristicsPipeline
 
 logger = logging.getLogger(__name__)
@@ -24,18 +25,24 @@ class ConfigurationEvaluator:
         intent_mapper=None,
         product_extractor=None,
         heuristic_rules=None,
+        exclude_target_brand_components: bool = True,
+        target_brand: str = None,
     ):
         self.registry = registry
         self.component_mapping = component_mapping
         self.intent_mapper = intent_mapper
         self.product_extractor = product_extractor
         self.heuristic_rules = heuristic_rules or {}
+        self.exclude_target_brand_components = exclude_target_brand_components
+        self.target_brand = target_brand
 
     def evaluate_configuration(
         self,
         config: AgentConfig,
         test_set: List[str],
         ground_truth_data: Optional[List[Dict]] = None,
+        task_prompt: str = "",
+        execution_mode: str = "static",
     ) -> AgentConfig:
         """Evaluate a single configuration against test data"""
 
@@ -47,7 +54,7 @@ class ConfigurationEvaluator:
         logger.info(f"   Components: {config.components}")
 
         # Create pipeline
-        pipeline = self._create_pipeline(config)
+        pipeline = self._create_pipeline(config, task_prompt, execution_mode)
         config.workflow_vertex_mapping = self._create_workflow_vertex_mapping(config)
 
         logger.info(f"   Workflow mapping: {config.workflow_vertex_mapping}")
@@ -179,7 +186,29 @@ class ConfigurationEvaluator:
                 logger.warning(f"   ❌ TEST CASE {i+1} failed: {e}")
                 continue
 
-        # Calculate comprehensive final metrics
+        # For greedy execution, extract and record selected components from results BEFORE metrics calculation
+        if execution_mode == "greedy" and results:
+            # Look for greedy selected components in the first result (they should be consistent)
+            first_result = results[0]
+            greedy_selected = first_result.get("_greedy_selected_components", {})
+
+            if greedy_selected:
+                logger.info(
+                    f"🔧 Recording greedy-selected components: {greedy_selected}"
+                )
+                # Update config.components with the dynamically selected components
+                config.components = greedy_selected.copy()
+                # Also create workflow vertex mapping for the selected components
+                config.workflow_vertex_mapping = self._create_workflow_vertex_mapping(
+                    config
+                )
+                logger.info(
+                    f"   Updated workflow mapping: {config.workflow_vertex_mapping}"
+                )
+            else:
+                logger.warning("⚠️ No greedy selected components found in results")
+
+        # Calculate comprehensive final metrics (now with correct component info for greedy)
         logger.info(
             f"   🧮 CALCULATING FINAL METRICS for all {len(results)} test results..."
         )
@@ -220,8 +249,24 @@ class ConfigurationEvaluator:
 
         return config
 
-    def _create_pipeline(self, config: AgentConfig):
-        """Create pipeline based on configuration"""
+    def _create_pipeline(
+        self, config: AgentConfig, task_prompt: str = "", execution_mode: str = "static"
+    ):
+        """Create pipeline based on configuration and execution mode"""
+
+        # Check if we should use greedy execution mode
+        if execution_mode == "greedy":
+            logger.info(f"Creating GreedyPipeline for dynamic component selection")
+            return GreedyPipeline(
+                registry=self.registry,
+                component_mapping=self.component_mapping,
+                task_prompt=task_prompt,
+                components_config=config.components,
+                exclude_target_brand_components=self.exclude_target_brand_components,
+                target_brand=self.target_brand,
+            )
+
+        # Default to existing static pipeline types
         if config.pipeline_type == "manual":
             return ManualPipeline(
                 registry=self.registry,
@@ -265,6 +310,27 @@ class ConfigurationEvaluator:
             "intent_classifier"
         )
         intent_classifier_id = config.components.get(intent_classifier_role)
+
+        # For greedy execution or when component ID is missing, try to extract from result state
+        if not intent_classifier_id and hasattr(result, "get"):
+            # Try to extract from the selected components stored in the result
+            selected_components = result.get("selected_components", {})
+            if selected_components:
+                intent_classifier_id = selected_components.get(intent_classifier_role)
+                logger.debug(
+                    f"Extracted intent classifier from result state: {intent_classifier_id}"
+                )
+
+            # If still not found, try workflow_vertex_mapping but use dynamic lookup
+            if not intent_classifier_id and config.workflow_vertex_mapping:
+                # Look for any intent classifier in the mapping (not hardcoded brand-specific one)
+                for vertex_id, comp_id in config.workflow_vertex_mapping.items():
+                    if "intent_classifier" in comp_id:
+                        intent_classifier_id = comp_id
+                        logger.debug(
+                            f"Found intent classifier in workflow mapping: {intent_classifier_id}"
+                        )
+                        break
 
         # Intent comparison
         predicted_intent = self._map_intent_id_to_label(

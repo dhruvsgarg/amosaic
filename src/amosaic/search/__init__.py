@@ -28,6 +28,11 @@ from .strategies import (
     SimilarityBasedSearchStrategy,
     HybridSimilaritySearchStrategy,
 )
+from .new_strategies import (
+    LLMAgentSquareStrategy,
+    LLMDynamicRegistryStrategy,
+    ImprovedHybridSimilarityStrategy,
+)
 from .searcher import AgentConfigSearcher, search_agent_config
 
 __all__ = [
@@ -51,6 +56,9 @@ __all__ = [
     "InputSemanticSimilarityStrategy",
     "SimilarityBasedSearchStrategy",
     "HybridSimilaritySearchStrategy",
+    "LLMAgentSquareStrategy",
+    "LLMDynamicRegistryStrategy",
+    "ImprovedHybridSimilarityStrategy",
     "AgentConfigSearcher",
     "search_agent_config",
 ]

@@ -1,0 +1,40 @@
+id: gucci_agent
+name: Gucci Brand Concierge Agent
+capabilities:
+- brand_concierge
+- luxury_retail
+- product_recommendation
+input_schema:
+  type: object
+  properties:
+    user_query:
+      type: string
+      description: Customer query about Gucci products
+output_schema:
+  type: object
+  properties:
+    products:
+      type: array
+      items:
+        type: object
+        properties:
+          product_name:
+            type: string
+          product_id:
+            type: string
+          price:
+            type: number
+          description:
+            type: string
+version: 1.0.0
+tags:
+- luxury
+- fashion
+- gucci
+- brand_concierge
+- agent_workflow
+author: AMosaic Team
+workflow_components:
+- gucci_intent_classifier
+- gucci_optimized_ner
+- s2_retriever

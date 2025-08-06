@@ -125,6 +125,29 @@ class MetricsCalculator:
             result = results[i]
             gt = ground_truth_data[i]
 
+            # For greedy execution or when component ID is missing, try to extract from result state
+            if not intent_classifier_id and hasattr(result, "get"):
+                # Try to extract from the selected components stored in the result
+                selected_components = result.get("selected_components", {})
+                if selected_components:
+                    intent_classifier_id = selected_components.get(
+                        intent_classifier_role
+                    )
+                    logger.debug(
+                        f"Extracted intent classifier from result state: {intent_classifier_id}"
+                    )
+
+                # If still not found, try workflow_vertex_mapping but use dynamic lookup
+                if not intent_classifier_id and config.workflow_vertex_mapping:
+                    # Look for any intent classifier in the mapping (not hardcoded brand-specific one)
+                    for vertex_id, comp_id in config.workflow_vertex_mapping.items():
+                        if "intent_classifier" in comp_id:
+                            intent_classifier_id = comp_id
+                            logger.debug(
+                                f"Found intent classifier in workflow mapping: {intent_classifier_id}"
+                            )
+                            break
+
             # Component-level: Intent classifier accuracy
             if intent_classifier_id:
                 predicted_intent = self._map_intent_id_to_label(
