@@ -22,4 +22,4 @@ tags:
 author: AMosaic Team
 static_params:
   model_path: workload/brand_concierge/models/roberta_intent_zara/best_model/
-component_path: workload/brand_concierge/components/intent_classifier.py
+component_path: workload/brand_concierge/components/intent_classifier_component.py

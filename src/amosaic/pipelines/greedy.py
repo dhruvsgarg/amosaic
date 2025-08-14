@@ -1,10 +1,13 @@
 # src/amosaic/pipelines/greedy.py
 
 from .base import Pipeline
-from ..registry import Registry
-from ..logging import log_execution_context, log_data_flow, log_performance
-from ..search.workflow_executor import GreedyWorkflowExecutor
-from ..search.core import ComponentMapping
+from ..core.components import ComponentRegistry as Registry
+from ..core.monitoring import log_execution_context, log_data_flow, log_performance
+from ..core.orchestration.greedy_executor import (
+    GreedyWorkflowExecutor,
+    StaticWorkflowExecutor,
+)
+from ..core.search.interfaces import ComponentMapping
 import logging
 import time
 from typing import List, Dict, Optional
@@ -21,18 +24,18 @@ class GreedyPipeline(Pipeline):
     def __init__(
         self,
         registry: Registry,
-        component_mapping: ComponentMapping,
+        component_capabilities_needed: List[str],
         task_prompt: str = "General brand assistant",
         components_config: Optional[Dict[str, str]] = None,
         exclude_target_brand_components: bool = True,
         target_brand: str = None,
     ):
         """
-        Initialize GreedyPipeline with component mapping and task prompt.
+        Initialize GreedyPipeline with component capabilities and task prompt.
 
         Args:
             registry: Component registry containing available components
-            component_mapping: ComponentMapping defining required capabilities
+            component_capabilities_needed: List of required capabilities
             task_prompt: Task description for similarity-based selection
             components_config: Optional initial component hints (mostly ignored in greedy mode)
         """
@@ -43,19 +46,26 @@ class GreedyPipeline(Pipeline):
             )
 
         self.registry = registry
-        self.component_mapping = component_mapping
+        self.component_capabilities_needed = component_capabilities_needed
         self.task_prompt = task_prompt
         self.components_config = components_config
         self.exclude_target_brand_components = exclude_target_brand_components
         self.target_brand = target_brand
 
+        # Create ComponentMapping for compatibility
+        component_mapping = ComponentMapping(
+            required_capabilities=component_capabilities_needed
+        )
+
         log_execution_context(
             "GreedyPipeline initialization",
             total_components=len(registry.components) if registry else 0,
             available_components=(
-                [c.id for c in registry.components] if registry else []
+                [c.get_metadata().id for c in registry.components.values()]
+                if registry
+                else []
             ),
-            required_capabilities=component_mapping.required_capabilities,
+            required_capabilities=component_capabilities_needed,
             task_prompt=task_prompt,
         )
 
@@ -83,7 +93,7 @@ class GreedyPipeline(Pipeline):
             "Greedy pipeline execution start",
             user_input_length=len(user_input),
             user_input=user_input,
-            required_capabilities=self.component_mapping.required_capabilities,
+            required_capabilities=self.component_capabilities_needed,
             task_prompt=self.task_prompt,
         )
 
@@ -97,11 +107,10 @@ class GreedyPipeline(Pipeline):
                 f"Executing CONTROLLED workflow with preset components: {self.components_config}"
             )
             # When components are preset, use static execution to test exact configuration
-            from ..search.workflow_executor import StaticWorkflowExecutor
-
-            static_executor = StaticWorkflowExecutor(
-                self.registry, self.component_mapping
+            component_mapping = ComponentMapping(
+                required_capabilities=self.component_capabilities_needed
             )
+            static_executor = StaticWorkflowExecutor(self.registry, component_mapping)
             final_state = static_executor.execute_workflow(
                 components=self.components_config,
                 initial_state=state,
@@ -146,7 +155,7 @@ class GreedyPipeline(Pipeline):
         logger.info("GreedyPipeline execution completed")
         log_performance(
             f"GreedyPipeline",
-            execution_time,
+            execution_time=execution_time,
             selected_components=(
                 list(selected_components.values()) if selected_components else "none"
             ),

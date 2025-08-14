@@ -35,4 +35,6 @@ tags:
 - product_search
 - s1
 author: AMosaic Team
-component_path: workload/brand_concierge/components/retrievers.py
+static_params:
+  strategy: s1
+component_path: workload/brand_concierge/components/product_retriever_component.py

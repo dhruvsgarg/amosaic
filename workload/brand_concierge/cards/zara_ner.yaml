@@ -25,7 +25,9 @@ tags:
 - streetwear
 - entity_extraction
 author: AMosaic Team
-component_path: workload/brand_concierge/components/ner.py
+static_params:
+  brand: zara
+component_path: workload/brand_concierge/components/ner_processor_component.py
 semantic_features:
   domain_vocabulary:
   - zara_optimized_ner_term

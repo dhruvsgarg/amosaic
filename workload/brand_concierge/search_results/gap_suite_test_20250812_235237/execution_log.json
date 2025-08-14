@@ -1,0 +1,12 @@
+[
+  {
+    "strategy_id": "input_similarity",
+    "strategy_name": "Input Semantic Similarity",
+    "start_time": 1755067989.9007528,
+    "duration": 6.898038387298584,
+    "configs_found": 1,
+    "total_evaluations": 1,
+    "best_f1_score": 0.2,
+    "success": true
+  }
+]

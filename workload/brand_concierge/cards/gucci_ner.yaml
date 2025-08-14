@@ -24,7 +24,9 @@ tags:
 - luxury
 - entity_extraction
 author: AMosaic Team
-component_path: workload/brand_concierge/components/ner.py
+static_params:
+  brand: gucci
+component_path: workload/brand_concierge/components/ner_processor_component.py
 semantic_features:
   domain_vocabulary:
   - gucci_optimized_ner_term

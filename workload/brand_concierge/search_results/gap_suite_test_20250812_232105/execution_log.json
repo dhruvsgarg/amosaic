@@ -1,0 +1,42 @@
+[
+  {
+    "strategy_id": "exhaustive",
+    "strategy_name": "Exhaustive Search",
+    "start_time": 1755066113.8469071,
+    "duration": 5.4778196811676025,
+    "configs_found": 8,
+    "total_evaluations": 8,
+    "best_f1_score": 0.2,
+    "success": true
+  },
+  {
+    "strategy_id": "input_similarity",
+    "strategy_name": "Input Semantic Similarity",
+    "start_time": 1755066119.336386,
+    "duration": 7.1980836391448975,
+    "configs_found": 1,
+    "total_evaluations": 1,
+    "best_f1_score": 0.2,
+    "success": true
+  },
+  {
+    "strategy_id": "iterative_greedy",
+    "strategy_name": "Iterative Greedy Search",
+    "start_time": 1755066126.5464184,
+    "duration": 0.4162783622741699,
+    "configs_found": 10,
+    "total_evaluations": 10,
+    "best_f1_score": 0.2,
+    "success": true
+  },
+  {
+    "strategy_id": "improved_iterative_greedy",
+    "strategy_name": "Improved Iterative Greedy Search",
+    "start_time": 1755066126.9756708,
+    "duration": 4.161295413970947,
+    "configs_found": 12,
+    "total_evaluations": 12,
+    "best_f1_score": 0.16,
+    "success": true
+  }
+]

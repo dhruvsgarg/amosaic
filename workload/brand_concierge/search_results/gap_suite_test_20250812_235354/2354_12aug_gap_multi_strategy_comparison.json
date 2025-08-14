@@ -1,0 +1,1179 @@
+{
+  "timestamp": "2025-08-12T23:54:47.772427",
+  "brand": "gap",
+  "dry_run": false,
+  "strategies": {
+    "exhaustive": {
+      "strategy_id": "exhaustive",
+      "strategy_name": "Exhaustive Search",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 0.6823878884315491,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 1,
+          "cumulative_time_s": 1.3647757768630981,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 2,
+          "cumulative_time_s": 2.047163665294647,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 3,
+          "cumulative_time_s": 2.7295515537261963,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 4,
+          "cumulative_time_s": 3.4119394421577454,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 5,
+          "cumulative_time_s": 4.094327330589294,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 6,
+          "cumulative_time_s": 4.7767152190208435,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 7,
+          "cumulative_time_s": 5.459103107452393,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 8,
+        "total_possible_combinations": 0,
+        "search_duration_seconds": 5.458360433578491,
+        "strategy_used": "exhaustive"
+      }
+    },
+    "input_similarity": {
+      "strategy_id": "input_similarity",
+      "strategy_name": "Input Semantic Similarity",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 6.778881549835205,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Initial configuration"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": null,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.2,
+            "recall": 0.2,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 1,
+        "total_possible_combinations": 0,
+        "search_duration_seconds": 5.390735387802124,
+        "strategy_used": "input_similarity"
+      }
+    },
+    "iterative_greedy": {
+      "strategy_id": "iterative_greedy",
+      "strategy_name": "Iterative Greedy Search",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 0.03961725234985351,
+          "success": true,
+          "f1_score": 0.2,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s1_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 1,
+          "cumulative_time_s": 0.07923450469970703,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 2,
+          "cumulative_time_s": 0.11885175704956054,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 3,
+          "cumulative_time_s": 0.15846900939941405,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s3_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 4,
+          "cumulative_time_s": 0.19808626174926758,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 5,
+          "cumulative_time_s": 0.2377035140991211,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 6,
+          "cumulative_time_s": 0.27732076644897463,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 7,
+          "cumulative_time_s": 0.31693801879882816,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s2_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 8,
+          "cumulative_time_s": 0.3565552711486817,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 9,
+          "cumulative_time_s": 0.3961725234985352,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s1_retriever"
+          },
+          "performance": {
+            "f1_score": 0.2,
+            "precision": 0.19999999999999998,
+            "recall": 0.19999999999999998,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s3_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s2_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 10,
+        "total_possible_combinations": 0,
+        "search_duration_seconds": 0.39564943313598633,
+        "strategy_used": "iterative_greedy"
+      }
+    },
+    "improved_iterative_greedy": {
+      "strategy_id": "improved_iterative_greedy",
+      "strategy_name": "Improved Iterative Greedy Search",
+      "search_trajectory": [
+        {
+          "config_index": 0,
+          "cumulative_time_s": 0.3561231295267741,
+          "success": true,
+          "f1_score": 0.16,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "zara_optimized_ner",
+            "retriever": "s2_retriever"
+          },
+          "is_f1_improvement": true,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 1,
+          "cumulative_time_s": 0.7122462590535482,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "zara_optimized_ner",
+            "retriever": "s2_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 2,
+          "cumulative_time_s": 1.0683693885803223,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s2_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 3,
+          "cumulative_time_s": 1.4244925181070964,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 4,
+          "cumulative_time_s": 1.7806156476338706,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 5,
+          "cumulative_time_s": 2.1367387771606445,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 6,
+          "cumulative_time_s": 2.4928619066874185,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 7,
+          "cumulative_time_s": 2.8489850362141924,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 8,
+          "cumulative_time_s": 3.2051081657409664,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 9,
+          "cumulative_time_s": 3.5612312952677403,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 10,
+          "cumulative_time_s": 3.9173544247945142,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s3_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        },
+        {
+          "config_index": 11,
+          "cumulative_time_s": 4.273477554321288,
+          "success": true,
+          "f1_score": 0,
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "is_f1_improvement": false,
+          "improvement_reason": "Initial configuration"
+        }
+      ],
+      "configurations": [
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "zara_optimized_ner",
+            "retriever": "s2_retriever"
+          },
+          "performance": {
+            "f1_score": 0.16,
+            "precision": 0.15999999999999998,
+            "recall": 0.15999999999999998,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "generic_intent_classifier",
+            "ner": "zara_optimized_ner",
+            "retriever": "s2_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s2_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "zara_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "patagonia_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "gucci_optimized_ner",
+            "retriever": "s3_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        },
+        {
+          "pipeline_type": "manual",
+          "brand": "gap",
+          "components": {
+            "intent_classifier": "gucci_intent_classifier",
+            "ner": "generic_cross_brand_ner",
+            "retriever": "s4_retriever"
+          },
+          "performance": {
+            "f1_score": null,
+            "precision": null,
+            "recall": null,
+            "exact_match_ratio": null,
+            "jaccard_similarity": null,
+            "intent_accuracy": null,
+            "latency_s": null,
+            "avg_cost_usd_per_workflow": null,
+            "total_test_cases": null
+          },
+          "similarity_score": null,
+          "workflow_vertex_mapping": null,
+          "component_metrics": {}
+        }
+      ],
+      "metadata": {
+        "total_configurations_tried": 12,
+        "total_possible_combinations": 0,
+        "search_duration_seconds": 4.272947072982788,
+        "strategy_used": "improved_iterative_greedy"
+      }
+    }
+  }
+}

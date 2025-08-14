@@ -1,8 +1,8 @@
 from .base import Pipeline
 from ..planner import HeuristicPlanner
-from ..orchestrator import Orchestrator
-from ..registry import Registry
-from ..logging import log_execution_context, log_data_flow, log_performance
+from ..core.orchestration import Orchestrator
+from ..core.components import ComponentRegistry as Registry
+from ..core.monitoring import log_execution_context, log_data_flow, log_performance
 import logging
 import time
 from typing import List, Dict
@@ -43,7 +43,9 @@ class NaiveHeuristicsPipeline(Pipeline):
         log_execution_context(
             "NaiveHeuristicsPipeline initialization",
             total_components=len(registry.components),
-            available_components=[c.id for c in registry.components],
+            available_components=[
+                c.get_metadata().id for c in registry.components.values()
+            ],
             required_capabilities=component_capabilities_needed,
             heuristic_rules_count=len(heuristic_rules),
             rule_keywords=sum(len(keywords) for keywords in heuristic_rules.values()),
@@ -113,7 +115,7 @@ class NaiveHeuristicsPipeline(Pipeline):
         logger.info("NaiveHeuristicsPipeline execution completed")
         log_performance(
             "NaiveHeuristicsPipeline",
-            execution_time,
+            execution_time=execution_time,
             selected_components=plan if plan else "None",
             selected_brand=final_state.get("selected_brand", "unknown"),
             final_intent=final_state.get("intent", "Not set"),

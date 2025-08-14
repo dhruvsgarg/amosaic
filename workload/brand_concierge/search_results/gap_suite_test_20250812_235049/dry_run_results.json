@@ -1,0 +1,11 @@
+{
+  "timestamp": "20250812_235049",
+  "brand": "gap",
+  "overall_success": false,
+  "strategy_results": {
+    "input_similarity": {
+      "success": false,
+      "error": "ConfigurationEvaluator.__init__() got an unexpected keyword argument 'component_selector'"
+    }
+  }
+}

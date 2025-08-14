@@ -1,9 +1,17 @@
 # Registry configuration for brand concierge workload
+registry:
+  component_paths:
+    - "workload/brand_concierge/cards"
+  auto_discovery: true
+  recursive_discovery: true
+  validate_on_load: true
+  strict_validation: false
+
+# Additional configuration for the brand concierge workload
 card_directory: "workload/brand_concierge/cards"
 component_directory: "workload/brand_concierge/components"
 model_directory: "workload/brand_concierge/models"
 
-# Additional configuration for the brand concierge
 brands:
   - "zara"
   - "patagonia"

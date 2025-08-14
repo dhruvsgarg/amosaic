@@ -36,7 +36,9 @@ tags:
 - product_search
 - s3
 author: AMosaic Team
-component_path: workload/brand_concierge/components/retrievers.py
+static_params:
+  strategy: s3
+component_path: workload/brand_concierge/components/product_retriever_component.py
 semantic_features:
   domain_vocabulary:
   - s3_retriever_term

@@ -1,7 +1,7 @@
 from .base import Pipeline
-from ..orchestrator import Orchestrator
-from ..registry import Registry
-from ..logging import log_execution_context, log_data_flow, log_performance
+from ..core.orchestration import Orchestrator
+from ..core.components import ComponentRegistry as Registry
+from ..core.monitoring import log_execution_context, log_data_flow, log_performance
 import logging
 import time
 import json

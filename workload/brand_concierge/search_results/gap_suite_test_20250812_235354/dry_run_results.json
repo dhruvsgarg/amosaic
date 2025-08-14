@@ -1,0 +1,51 @@
+{
+  "timestamp": "20250812_235354",
+  "brand": "gap",
+  "overall_success": true,
+  "strategy_results": {
+    "exhaustive": {
+      "success": true,
+      "duration": 16.235878467559814,
+      "configs_generated": 8,
+      "expected_configs": 8,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 8,
+        "strategy_used": "exhaustive"
+      }
+    },
+    "input_similarity": {
+      "success": true,
+      "duration": 7.142362117767334,
+      "configs_generated": 1,
+      "expected_configs": 1,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 1,
+        "strategy_used": "input_similarity"
+      }
+    },
+    "iterative_greedy": {
+      "success": true,
+      "duration": 7.320979118347168,
+      "configs_generated": 10,
+      "expected_configs": 1,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 10,
+        "strategy_used": "iterative_greedy"
+      }
+    },
+    "improved_iterative_greedy": {
+      "success": true,
+      "duration": 1.0393638610839844,
+      "configs_generated": 12,
+      "expected_configs": 1,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 12,
+        "strategy_used": "improved_iterative_greedy"
+      }
+    }
+  }
+}

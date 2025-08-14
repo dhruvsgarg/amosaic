@@ -1,0 +1,273 @@
+{
+  "strategy_id": "exhaustive",
+  "strategy_name": "Exhaustive Search",
+  "description": "Systematic evaluation of all possible combinations",
+  "focus": "Complete exploration",
+  "budget": null,
+  "success": true,
+  "duration_seconds": 5.459103107452393,
+  "timestamp": "2025-08-12T23:54:36.257161",
+  "brand": "gap",
+  "task_prompt": "Casual everyday clothing and family apparel assistant for Gap brand",
+  "test_set": [
+    "I\u2019m looking to add some practical everyday pieces to my closet. I\u2019m especially interested in items that are versatile and provide a good balance of quality and price. Can you recommend classic, easy-care basics that work well for layering or pairing with different outfits?",
+    "I\u2019m looking for easy-to-match pieces that I can mix and match for different occasions. I need neutral-colored clothes that are comfortable and work well for both casual and slightly formal settings. Could you suggest wardrobe staples that are durable, versatile, and machine washable?",
+    "I\u2019m looking to refresh my wardrobe with some basics that work for both workdays and weekends. I\u2019d like pieces that are versatile, durable, and easy to care for since I wear them often. Do you have any promotions or discounts running on everyday essentials like tees or jeans right now?",
+    "I need help finding clothes that are comfortable enough for all-day wear. I prefer clothing with breathable fabrics and fits that don\u2019t feel restrictive. How do I navigate your site to check fabric details and ensure I\u2019m selecting the right size?",
+    "I need to refresh my wardrobe with timeless everyday pieces that can work in different situations. I'm looking for items that are easy to care for and versatile enough for both work and casual settings. What core wardrobe basics do you recommend that are durable, neutral-colored, and machine washable?",
+    "I\u2019m browsing for items to add to my fall wardrobe. I\u2019d like practical, warm options that are easy to mix and match for layering. Are there any sales on sweaters, hats, or other cold-weather basics right now?",
+    "I'm trying to refresh my wardrobe for everyday wear\u2014something functional but stylish. I\u2019d like pieces that are easy to mix and match for casual and semi-formal occasions. Could you suggest outfit combinations that balance versatility and polished looks, especially for casual Fridays at work?",
+    "I\u2019m trying to find reliable, everyday basics for an updated look. I\u2019m looking for pieces that work for both casual weekends and office days. Are there bundle discounts on pants, shirts, or accessories right now?",
+    "I\u2019m looking for everyday pieces that are comfortable and easy to wear. I need basics that I can pair with anything and that don\u2019t require much upkeep. Can you suggest versatile staples that are machine washable and fit different styles?",
+    "I need wardrobe staples that can transition easily from casual to slightly dressy occasions. Durability is important since I want them to hold up after repeated use and washes. What do you recommend for versatile basics that still look polished?"
+  ],
+  "summary": {
+    "total_configurations": 8,
+    "total_evaluations": 8,
+    "best_f1_score": 0.2,
+    "search_duration": 5.458360433578491,
+    "strategy_used": "exhaustive"
+  },
+  "configurations": [
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    },
+    {
+      "pipeline_type": "manual",
+      "brand": null,
+      "components": {
+        "intent_classifier": "zara_intent_classifier",
+        "ner": "generic_cross_brand_ner",
+        "retriever": "s4_retriever"
+      },
+      "performance": {
+        "f1_score": 0.2,
+        "precision": 0.2,
+        "recall": 0.2,
+        "exact_match_ratio": null,
+        "jaccard_similarity": null,
+        "intent_accuracy": null,
+        "latency_s": null,
+        "avg_cost_usd_per_workflow": null,
+        "total_test_cases": null
+      },
+      "similarity_score": null,
+      "workflow_vertex_mapping": null,
+      "component_metrics": {}
+    }
+  ],
+  "metrics": {
+    "strategy_used": "exhaustive",
+    "total_configurations_tried": 8,
+    "total_possible_combinations": 0,
+    "best_accuracy": 0.2,
+    "best_config_index": null,
+    "search_duration_seconds": 5.458360433578491,
+    "duplicate_configs_skipped": null,
+    "component_usage_stats": {
+      "total_usage_count": 24,
+      "unique_components_used": 3,
+      "usage_counts": {
+        "zara_intent_classifier": 8,
+        "generic_cross_brand_ner": 8,
+        "s4_retriever": 8
+      },
+      "usage_percentages": {
+        "zara_intent_classifier": 33.33333333333333,
+        "generic_cross_brand_ner": 33.33333333333333,
+        "s4_retriever": 33.33333333333333
+      },
+      "most_used_component": {
+        "id": "zara_intent_classifier",
+        "count": 8
+      },
+      "least_used_component": {
+        "id": "zara_intent_classifier",
+        "count": 8
+      },
+      "performance_stats": {
+        "zara_intent_classifier": {
+          "avg_performance": 0.19999999999999998,
+          "max_performance": 0.2,
+          "min_performance": 0.2,
+          "evaluation_count": 8
+        },
+        "generic_cross_brand_ner": {
+          "avg_performance": 0.19999999999999998,
+          "max_performance": 0.2,
+          "min_performance": 0.2,
+          "evaluation_count": 8
+        },
+        "s4_retriever": {
+          "avg_performance": 0.19999999999999998,
+          "max_performance": 0.2,
+          "min_performance": 0.2,
+          "evaluation_count": 8
+        }
+      },
+      "available_components": {
+        "intent_classifier": 4,
+        "named_entity_recognition": 4,
+        "retrieval": 4
+      }
+    }
+  }
+}

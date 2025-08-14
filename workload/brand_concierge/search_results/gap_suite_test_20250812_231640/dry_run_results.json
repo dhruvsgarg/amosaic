@@ -1,0 +1,18 @@
+{
+  "timestamp": "20250812_231640",
+  "brand": "gap",
+  "overall_success": true,
+  "strategy_results": {
+    "improved_iterative_greedy": {
+      "success": true,
+      "duration": 18.48706340789795,
+      "configs_generated": 12,
+      "expected_configs": 1,
+      "issues": [],
+      "metrics": {
+        "total_configurations_tried": 12,
+        "strategy_used": "improved_iterative_greedy"
+      }
+    }
+  }
+}

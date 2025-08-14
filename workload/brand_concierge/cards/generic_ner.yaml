@@ -24,7 +24,9 @@ tags:
 - cross_brand
 - entity_extraction
 author: AMosaic Team
-component_path: workload/brand_concierge/components/ner.py
+static_params:
+  brand: generic
+component_path: workload/brand_concierge/components/ner_processor_component.py
 semantic_features:
   domain_vocabulary:
   - generic_cross_brand_ner_term

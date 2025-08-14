@@ -176,6 +176,104 @@ class BrandConciergeProductExtractor:
             return product.get("Name", product.get("name", str(product)))
         return str(product).strip()
 
+    def extract_products(self, result) -> List[str]:
+        """Extract list of product names from pipeline execution result
+
+        Implements ProductExtractor interface for metrics calculation.
+        Uses standardized data extraction utilities for consistency.
+
+        Args:
+            result: Pipeline execution result containing retrieved products
+
+        Returns:
+            List of product names extracted from the result
+        """
+        # Import workload-specific utilities
+        try:
+            from .data_utils import BrandConciergePipelineDataExtractor
+        except ImportError:
+            # Fallback to legacy extraction if utils not available
+            return self._legacy_extract_products(result)
+
+        # Determine if this is ground truth data using workload-specific logic
+        is_ground_truth = BrandConciergePipelineDataExtractor.is_ground_truth_data(
+            result
+        )
+
+        # Use workload-specific extraction
+        raw_products = BrandConciergePipelineDataExtractor.extract_products(
+            result, is_ground_truth=is_ground_truth
+        )
+
+        # Extract product names using existing logic
+        products = []
+        for product in raw_products:
+            name = self.extract_product_name(product)
+            if name and name.strip():
+                products.append(name.strip())
+
+        return products
+
+    def _legacy_extract_products(self, result) -> List[str]:
+        """Legacy product extraction method - kept for backward compatibility"""
+        products = []
+
+        # Handle different result formats
+        if isinstance(result, dict):
+            # First, try to navigate to the actual pipeline state
+            # New pipeline format: result['final_state']['final_state']['products']
+            inner_state = result
+
+            # Navigate through nested final_state structures
+            if "final_state" in result:
+                final_state = result["final_state"]
+
+                # Handle PipelineResult object or dict
+                if hasattr(final_state, "final_state"):
+                    inner_state = final_state.final_state
+                elif isinstance(final_state, dict) and "final_state" in final_state:
+                    inner_state = final_state["final_state"]
+                else:
+                    inner_state = final_state
+
+            # Now look for products in the inner state
+            product_list = None
+            if isinstance(inner_state, dict):
+                # Look for products in common keys
+                if "products" in inner_state:
+                    product_list = inner_state["products"]
+                elif "retrieved_products" in inner_state:
+                    product_list = inner_state["retrieved_products"]
+                elif "recommendations" in inner_state:
+                    product_list = inner_state["recommendations"]
+                elif "product_results" in inner_state:
+                    product_list = inner_state["product_results"]
+                elif "items" in inner_state:  # Ground truth format
+                    product_list = inner_state["items"]
+
+            # Fallback to top-level keys if nothing found in nested state
+            if product_list is None:
+                if "products" in result:
+                    product_list = result["products"]
+                elif "retrieved_products" in result:
+                    product_list = result["retrieved_products"]
+                elif "recommendations" in result:
+                    product_list = result["recommendations"]
+                elif "items" in result:  # Ground truth format
+                    product_list = result["items"]
+                else:
+                    # If no clear product list, return empty
+                    return []
+
+            # Extract names from each product
+            if isinstance(product_list, list):
+                for product in product_list:
+                    name = self.extract_product_name(product)
+                    if name and name.strip():
+                        products.append(name.strip())
+
+        return products
+
 
 class BrandConciergeComponentSelector:
     """Component selection logic specific to brand concierge use case

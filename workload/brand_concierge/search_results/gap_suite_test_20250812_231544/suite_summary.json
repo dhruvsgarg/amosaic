@@ -1,0 +1,83 @@
+{
+  "session_info": {
+    "timestamp": "20250812_231544",
+    "brand": "gap",
+    "total_duration_seconds": 0.9891893863677979,
+    "session_directory": "workload/brand_concierge/search_results/gap_suite_test_20250812_231544"
+  },
+  "execution_summary": {
+    "total_strategies": 4,
+    "successful_strategies": 1,
+    "failed_strategies": 0,
+    "success_rate": 0.25
+  },
+  "strategy_results": {
+    "successful": [
+      "iterative_greedy"
+    ],
+    "failed": [],
+    "best_configurations": {
+      "iterative_greedy": {
+        "strategy_name": "Iterative Greedy Search",
+        "f1_score": 0.20000000000000004,
+        "latency_s": null,
+        "avg_cost_usd": null,
+        "components": {
+          "intent_classifier": "generic_intent_classifier",
+          "ner": "patagonia_optimized_ner",
+          "retriever": "s1_retriever"
+        },
+        "similarity_score": null
+      }
+    },
+    "overall_best": {
+      "strategy_id": "iterative_greedy",
+      "strategy_name": "Iterative Greedy Search",
+      "f1_score": 0.20000000000000004,
+      "latency_s": null,
+      "avg_cost_usd": null,
+      "components": {
+        "intent_classifier": "generic_intent_classifier",
+        "ner": "patagonia_optimized_ner",
+        "retriever": "s1_retriever"
+      },
+      "similarity_score": null
+    }
+  },
+  "execution_log": [
+    {
+      "strategy_id": "iterative_greedy",
+      "strategy_name": "Iterative Greedy Search",
+      "start_time": 1755065767.6716192,
+      "duration": 0.9787468910217285,
+      "configs_found": 10,
+      "total_evaluations": 10,
+      "best_f1_score": 0.20000000000000004,
+      "success": true
+    }
+  ],
+  "detailed_results": {
+    "iterative_greedy": {
+      "strategy_name": "Iterative Greedy Search",
+      "description": "Dynamic component selection with greedy optimization",
+      "focus": "Dynamic greedy selection",
+      "budget": null,
+      "success": true,
+      "duration_seconds": 0.9787468910217285,
+      "configurations": [
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'generic_intent_classifier', 'ner': 'patagonia_optimized_ner', 'retriever': 's1_retriever'}, id=None, precision=0.19999999999999998, recall=0.19999999999999998, f1_score=0.20000000000000004, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_1', search_iteration=None, evaluation_timestamp=1755065767.6724567, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'generic_intent_classifier', 'ner': 'patagonia_optimized_ner', 'retriever': 's1_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_2', search_iteration=None, evaluation_timestamp=1755065768.6491823, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'gucci_intent_classifier', 'ner': 'patagonia_optimized_ner', 'retriever': 's2_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_3', search_iteration=None, evaluation_timestamp=1755065768.6493034, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'gucci_intent_classifier', 'ner': 'patagonia_optimized_ner', 'retriever': 's2_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_4', search_iteration=None, evaluation_timestamp=1755065768.6494172, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'gucci_intent_classifier', 'ner': 'patagonia_optimized_ner', 'retriever': 's2_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_5', search_iteration=None, evaluation_timestamp=1755065768.649522, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'zara_intent_classifier', 'ner': 'zara_optimized_ner', 'retriever': 's2_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_6', search_iteration=None, evaluation_timestamp=1755065768.6496203, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'patagonia_intent_classifier', 'ner': 'patagonia_optimized_ner', 'retriever': 's1_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_7', search_iteration=None, evaluation_timestamp=1755065768.649722, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'patagonia_intent_classifier', 'ner': 'zara_optimized_ner', 'retriever': 's2_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_8', search_iteration=None, evaluation_timestamp=1755065768.6498318, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'gucci_intent_classifier', 'ner': 'zara_optimized_ner', 'retriever': 's4_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_9', search_iteration=None, evaluation_timestamp=1755065768.6499324, evaluation_context=None)",
+        "AgentConfig(pipeline_type='manual', brand='gap', components={'intent_classifier': 'gucci_intent_classifier', 'ner': 'zara_optimized_ner', 'retriever': 's4_retriever'}, id=None, precision=None, recall=None, f1_score=None, exact_match_ratio=None, jaccard_similarity=None, intent_accuracy=None, total_test_cases=None, latency_s=None, avg_cost_usd_per_workflow=None, component_metrics={}, search_strategy='iterative_greedy_iteration_10', search_iteration=None, evaluation_timestamp=1755065768.6500428, evaluation_context=None)"
+      ],
+      "metrics": "SearchMetrics(total_configurations_tried=10, total_configurations_generated=10, total_possible_combinations=0, search_duration_seconds=0.978236198425293, best_accuracy=0.20000000000000004, average_accuracy=0.2, worst_accuracy=0.20000000000000004, strategy_name='iterative_greedy', strategy_version='2.0.0', strategy_config={}, peak_memory_usage_mb=0.0, cpu_time_seconds=0.0, configurations_per_second=0.0, improvement_rate=0.0, iterations_completed=10, exploration_rate=0.3, learning_improvement=0.20000000000000004, search_completeness=1.0, duplicate_configs_skipped=None, similar_brand=None, similarity_score=None, encoder_type=None, similarity_calculations=None, component_usage_stats={'total_usage_count': 30, 'unique_components_used': 9, 'usage_counts': {'generic_intent_classifier': 2, 'patagonia_optimized_ner': 6, 's1_retriever': 3, 'gucci_intent_classifier': 5, 's2_retriever': 5, 'zara_intent_classifier': 1, 'zara_optimized_ner': 4, 'patagonia_intent_classifier': 2, 's4_retriever': 2}, 'usage_percentages': {'generic_intent_classifier': 6.666666666666667, 'patagonia_optimized_ner': 20.0, 's1_retriever': 10.0, 'gucci_intent_classifier': 16.666666666666664, 's2_retriever': 16.666666666666664, 'zara_intent_classifier': 3.3333333333333335, 'zara_optimized_ner': 13.333333333333334, 'patagonia_intent_classifier': 6.666666666666667, 's4_retriever': 6.666666666666667}, 'most_used_component': {'id': 'patagonia_optimized_ner', 'count': 6}, 'least_used_component': {'id': 'zara_intent_classifier', 'count': 1}, 'performance_stats': {'generic_intent_classifier': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 2}, 'patagonia_optimized_ner': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 6}, 's1_retriever': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 3}, 'gucci_intent_classifier': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 5}, 's2_retriever': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 5}, 'zara_intent_classifier': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 1}, 'zara_optimized_ner': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 4}, 'patagonia_intent_classifier': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 2}, 's4_retriever': {'avg_performance': 0.20000000000000004, 'max_performance': 0.20000000000000004, 'min_performance': 0.20000000000000004, 'evaluation_count': 2}}, 'available_components': {'intent_classifier': 4, 'named_entity_recognition': 4, 'retrieval': 4}}, timing_stats={'avg_generation_time': 0, 'avg_evaluation_time': 0, 'total_generation_calls': 0, 'total_evaluation_calls': 0}, use_dynamic_properties=None, best_config_index=None)",
+      "timestamp": "2025-08-12T23:16:08.650368"
+    }
+  }
+}

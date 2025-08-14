@@ -1,32 +1,22 @@
 """
 Enhanced NER Module for Brand Concierge - 4-Bucket Modular Architecture
 
-UPDATED MODULAR ARCHITECTURE:
-============================
+⚠️  ARCHITECTURAL NOTE: 
+This module provides the core NER logic that is used by NERProcessorComponent.
+The new architecture uses NERProcessorComponent (which implements ComponentInterface) 
+as the primary interface, while this module provides the underlying NER algorithms.
+
+REFACTORING STATUS:
+- ✅ Core NER logic consolidated here
+- ✅ NERProcessorComponent uses this for ComponentInterface compliance  
+- ✅ Maintains backward compatibility for notebooks/scripts
+- 🔄 Deprecated: Direct use of classes in this file (use NERProcessorComponent instead)
 
 🏗️ FOUR VARIANTS:
-- Generic NER: Optimized for common apparel terminology across all brands (sparse, unbiased)
+- Generic NER: Optimized for common apparel terminology across all brands
 - Gucci-Specialized NER: Generic + luxury fashion terminology for Gucci conversations
 - Zara-Specialized NER: Generic + fast-fashion terminology for Zara conversations  
 - Patagonia-Specialized NER: Generic + outdoor/sustainable terminology for Patagonia (+ Gap overlap)
-
-🎯 GENERIC NER FEATURES:
-- Common materials (cotton, leather, polyester, wool, etc.)
-- Universal product types (shirt, pants, bag, shoes, etc.)  
-- Standard colors and styles
-- Basic features (comfortable, adjustable, pockets, etc.)
-- Balanced, brand-neutral vocabulary
-
-🎯 BRAND-SPECIALIZED NER FEATURES:
-- Gucci: GG motifs, luxury craftsmanship, Italian heritage, exclusivity terms
-- Zara: TRF collections, streetwear, fast-fashion, trend-led terminology
-- Patagonia: Outdoor technical terms, sustainability, recycled materials (+ Gap basics)
-
-📊 UPDATED PERFORMANCE HYPOTHESIS:
-- Gucci NER: Best for Gucci, outperforms generic/zara/patagonia variants
-- Zara NER: Best for Zara, outperforms other variants
-- Patagonia NER: Best for Patagonia, outperforms other variants  
-- Gap: TBD which variant performs best (likely generic or patagonia due to overlap)
 
 This 4-bucket approach enables optimal brand-specific NER selection while maintaining
 comprehensive coverage across all major apparel categories and brand positioning.
@@ -1863,6 +1853,13 @@ def extract_compound_entities(query: str, keywords: Dict[str, List[str]]) -> Lis
 
 
 if __name__ == "__main__":
+    print("⚠️  DEPRECATION NOTICE")
+    print("=" * 50)
+    print("This script is deprecated in the new architecture.")
+    print("Use NERProcessorComponent for ComponentInterface compliance.")
+    print("For testing, use: python test_ner_refactoring.py")
+    print("=" * 50)
+
     # Run comprehensive tests for the 4-bucket NER system using real conversation data
     print("🚀 COMPREHENSIVE 4-BUCKET NER TESTING SUITE (REAL CONVERSATIONS)")
     print("=" * 75)

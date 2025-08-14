@@ -1,0 +1,12 @@
+[
+  {
+    "strategy_id": "iterative_greedy",
+    "strategy_name": "Iterative Greedy Search",
+    "start_time": 1755065767.6716192,
+    "duration": 0.9787468910217285,
+    "configs_found": 10,
+    "total_evaluations": 10,
+    "best_f1_score": 0.20000000000000004,
+    "success": true
+  }
+]

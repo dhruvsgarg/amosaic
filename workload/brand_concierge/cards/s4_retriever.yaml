@@ -37,7 +37,9 @@ tags:
 - product_search
 - s4
 author: AMosaic Team
-component_path: workload/brand_concierge/components/retrievers.py
+static_params:
+  strategy: s4
+component_path: workload/brand_concierge/components/product_retriever_component.py
 semantic_features:
   domain_vocabulary:
   - s4_retriever_term

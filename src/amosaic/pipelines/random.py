@@ -2,9 +2,9 @@
 
 from .base import Pipeline
 from ..planner import RandomPlanner
-from ..orchestrator import Orchestrator
-from ..registry import Registry
-from ..logging import log_execution_context, log_data_flow, log_performance
+from ..core.orchestration import Orchestrator
+from ..core.components import ComponentRegistry as Registry
+from ..core.monitoring import log_execution_context, log_data_flow, log_performance
 import logging
 import time
 from typing import List
@@ -35,7 +35,7 @@ class RandomPipeline(Pipeline):
         log_execution_context(
             "RandomPipeline initialization",
             total_components=len(registry.components),
-            available_components=[c.id for c in registry.components],
+            available_components=list(registry.components.keys()),
             required_capabilities=component_capabilities_needed,
         )
 
@@ -80,8 +80,8 @@ class RandomPipeline(Pipeline):
 
         logger.info("RandomPipeline execution completed")
         log_performance(
-            "RandomPipeline",
-            execution_time,
+            "RandomPipeline execution",
+            execution_time=execution_time,
             selected_components=plan if plan else "None",
             final_intent=final_state.get("intent", "Not set"),
             trace_length=len(final_state.get("trace", [])),

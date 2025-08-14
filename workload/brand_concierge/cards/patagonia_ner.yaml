@@ -25,7 +25,9 @@ tags:
 - sustainability
 - entity_extraction
 author: AMosaic Team
-component_path: workload/brand_concierge/components/ner.py
+static_params:
+  brand: patagonia
+component_path: workload/brand_concierge/components/ner_processor_component.py
 semantic_features:
   domain_vocabulary:
   - patagonia_optimized_ner_term

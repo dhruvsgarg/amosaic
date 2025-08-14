@@ -1,0 +1,12 @@
+[
+  {
+    "strategy_id": "exhaustive",
+    "strategy_name": "Exhaustive Search",
+    "start_time": 1755064867.5870485,
+    "duration": 5.400228261947632,
+    "configs_found": 8,
+    "total_evaluations": 8,
+    "best_f1_score": 0,
+    "success": true
+  }
+]
